@@ -273,6 +273,7 @@ All numbers can also be determiner; like in the example "three dogs": three is a
 2. zōc: "zōc" is a conjunction that list alternatives where one, all or any sequence can be possible; similar to the inclusive "or" in english.
 3. cōz: "cōz" works similar to zōc with the difference being cōz is exclusive instead if inclusive; that means only *one* element (word, phrase, clause) can be possible.
 4. deŋ: "deŋ" is a conjunction that contrasts the preceding element (word, phrase, clause); similar to "but" in english.
+5. jep: "jep" is a conjunction which introduces an clause and states that clause happened after the previous one in a sequential order.
 
 ### Preposition
 
@@ -728,3 +729,15 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 14. kis̹pa: cyan
 15. delos: small/little/tiny/minuscule
 16. hilfo: big/gigantic/enormous/huge
+
+# Affixes
+
+Note that Magvo-Stellarean doesn't use hyphens to mark affixes, they just group them with the root word.
+
+1. mela-: makes the noun have the male gender.
+2. fila-: makes the noun have the female gender.
+3. pye-: says that the root is good in the view of the speaker; whether that be in quality, quantity, morality, ethics, methods or in any other way
+4. ban-: says that the root is bad in the view of the speaker; whether that be in quality, quantity, morality, ethics, methods or in any other way
+5. -ōn (from loh**ōn**): says that a noun is a place; used in country names, city names, town names or in any place name.
+6. -ko (from æ**ko**): turns a root into a noun, a noun that does the root word; for example savartko means "teacher" from savart (to teach) and -ko
+7. -mi (from fi**mi**): turns a root into a noun, a noun that exists with the quality of the root word; for example fimimi means "being/thing' from fimi (to be/exist) and -mi
