@@ -382,8 +382,8 @@ As stated previously, Magvo-Stellarean only has *one* negation particle which is
 8. vunu: "vunu" is a question particle that asks the reason of an action ("why" in english).
 9. vanat̪: "vanat̪" is a question particle that signals the speaker is confused and wants clarification ("what" in english, they are different).
 10. vista: "vista" is a question particle that asks who/what owns the thing/entity stated ("whose" in english).
-12. vlos: "vlos" is a question particle that asks with who/what the action was done ("with who" in english).
-13. vkaf: "vkaf" is a question particle that asks with what (instrument) the action was done ("with what" in english).
+11. vlos: "vlos" is a question particle that asks with who/what the action was done ("with who" in english).
+12. vkaf: "vkaf" is a question particle that asks with what (instrument) the action was done ("with what" in english).
 
 ## Inflectional Morphemes
 
@@ -640,76 +640,78 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 56. z̹adðo: color
 57. sepica: mass/matter
 58. bxūce: insect/bug
-59. fīæml: metal
-60. dapŋōt: land
-61. husfla: space/region; as in the area where things can exist and move.
-62. ibin: time
-63. kdo: day
-64. gesce: hour
-65. jytkil: minute
-66. vanta: second
-67. ŋiogpa: week
-68. mīroyi: month
-69. cʰæōvz: year
-70. kwer: bird
-71. d̪lof: fish
-72. xupek: muscle
-73. n̹ipola: chicken/hen/rooster
-74. muqiw: cow/bull
-75. sozoib: goat
-76. otoyi: pig
-77. hiadlæ: bread
-78. fīgan: rice
-79. wōlnze: salt
-80. hyame: flower
-81. z̪wiket: monkey
-82. tegec: gorilla
-83. psæld: chimpanzee
-84. ekdsa: blood
-85. jūla: tiger
-86. θobki: lion
-87. cʰumb: panther
-88. ŋībōs: cheetah
-89. l̹ojre: jaguar
-90. pricn: leopard
-91. ymawe: elephant
-92. sūzxe: snake
-93. wimlo: lizard
-94. tyeki: crocodile
-95. carg: alligator
-96. ninfe: frog
-97. ouqem: crab
-98. vult: hippopotamus
-99. cejis: rhinoceros
-100. līmpsta: rabbit/bunny
-101. huŋrpe: wolf
-102. kiyt̪: fox
-103. ez̪il: whale
-104. uace: shark
-105. plærf: dolphin
-106. īŋyōl: squid
-107. r̹ūmpe: octopus
-108. qwu: shrimp
-109. s̹ez̹n̹: lobster
-110. flya: apple
-111. caher: banana
-112. θimat: orange, as in the fruit
-113. yūkej: watermelon
-114. targī: grape
-115. ŋefsæ: pear
-116. klpa: nut
-117. wōje: pumpkin
-118. luz̪: meat
-119. yuirl: music/song
-120. kurutsi: carrot
-121. simsa: onion
-122. von̹tlī: potato
-123. pʰim: fruit
-124. kulsk: vegetable
-125. yot̪ʰarpas: system
-126. entlodl: idea
-127. kemcʰjahyu: lie; the opposite of the truth
-128. ūnvyefz̪o: truth
+59. dapŋōt: land
+60. husfla: space/region; as in the area where things can exist and move.
+61. ibin: time
+62. kdo: day
+63. gesce: hour
+64. jytkil: minute
+65. vanta: second
+66. ŋiogpa: week
+67. mīroyi: month
+68. cʰæōvz: year
+69. kwer: bird
+70. d̪lof: fish
+71. xupek: muscle
+72. n̹ipola: chicken/hen/rooster
+73. muqiw: cow/bull
+74. sozoib: goat
+75. otoyi: pig
+76. hiadlæ: bread
+77. fīgan: rice
+78. wōlnze: salt
+79. hyame: flower
+80. z̪wiket: monkey
+81. tegec: gorilla
+82. psæld: chimpanzee
+83. ekdsa: blood
+84. jūla: tiger
+85. θobki: lion
+86. cʰumb: panther
+87. ŋībōs: cheetah
+88. l̹ojre: jaguar
+89. pricn: leopard
+90. ymawe: elephant
+91. sūzxe: snake
+92. wimlo: lizard
+93. tyeki: crocodile
+94. carg: alligator
+95. ninfe: frog
+96. ouqem: crab
+97. vult: hippopotamus
+98. cejis: rhinoceros
+99. līmpsta: rabbit/bunny
+100. huŋrpe: wolf
+101. kiyt̪: fox
+102. ez̪il: whale
+103. uace: shark
+104. plærf: dolphin
+105. īŋyōl: squid
+106. r̹ūmpe: octopus
+107. qwu: shrimp
+108. s̹ez̹n̹: lobster
+109. flya: apple
+110. caher: banana
+111. θimat: orange, as in the fruit
+112. yūkej: watermelon
+113. targī: grape
+114. ŋefsæ: pear
+115. klpa: nut
+116. wōje: pumpkin
+117. luz̪: meat
+118. yuirl: music/song
+119. kurutsi: carrot
+120. simsa: onion
+121. von̹tlī: potato
+122. pʰim: fruit
+123. kulsk: vegetable
+124. yot̪ʰarpas: system
+125. entlodl: idea
+126. kemcʰjahyu: lie; the opposite of the truth
+127. ūnvyefz̪o: truth
+128. byand: shape
+129. s̪gip: size
+130. opva: age
 
 ## Adjectives
 
@@ -729,8 +731,28 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 14. kis̹pa: cyan
 15. delos: small/little/tiny/minuscule
 16. hilfo: big/gigantic/enormous/huge
+17. glis: gassy/gaseous; the space between atoms are wide
+18. weqī: liquid; the space between atoms are narrow
+19. uyot: solid; the space between atoms are near-absent
+20. ūpjn: elderly old, looks old (like a grandparent)
+21. evlt: middle-aged old, around like 40+
+22. fet: adult old, around 25+
+23. pōce: young adult old, around 18+
+24. kipo: teenage young, around 13+
+25. pemp: kid young, around 5+
+26. īlkūt: baby young
+27. mnb: tall
+28. glæ: short
+29. pjaer: circular/round
+30. swikepz: triangular
+31. s̹īpa: rectangular
+32. hagvūc: square
+33. yibjad: hot
+34. okno: cold
+35. hyōl: medium temperature
+36. fīæml: metal
 
-# Affixes
+# Derivational Morphemes (Affixes)
 
 Note that Magvo-Stellarean doesn't use hyphens to mark affixes, they just group them with the root word.
 
@@ -741,3 +763,6 @@ Note that Magvo-Stellarean doesn't use hyphens to mark affixes, they just group 
 5. -ōn (from loh**ōn**): says that a noun is a place; used in country names, city names, town names or in any place name.
 6. -ko (from æ**ko**): turns a root into a noun, a noun that does the root word; for example savartko means "teacher" from savart (to teach) and -ko
 7. -mi (from fi**mi**): turns a root into a noun, a noun that exists with the quality of the root word; for example fimimi means "being/thing' from fimi (to be/exist) and -mi
+8. -vi (from pʰlū**vi**): turns a root into a verb; for example: yuirlvi means to sing from yuirl (music) and -vi
+9. -iq (from wyan**iq**): turns a root into an adjective; for example luz̪iq means "fleshy" from luz̪ (meat) and -iq
+10. -ne (from vinf**ne**): turns a root into an adverb; for example: hæopīcne means "increasingly" from hæopīc (grow/increase) and -ne
