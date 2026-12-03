@@ -15,7 +15,7 @@ However, the Magvo-Stellarean Marked Alphabet (as of yet) is not included in uni
 ## Vowels
 
 a: /a/  
-æ: /æ/  
+ā: /æ/  
 e: /e/  
 i: /i/  
 ī: /ɪ/  
@@ -109,18 +109,18 @@ Along with word order, Magvo-Stellarean has a strict phrase structure rule. A ph
 S →  (CP) NP (Mod) \[Conj Mod]* VP \[Conj S]* (Q)  
 NP →  N' \[Conj N']* PP* (CP)  
 N' →  (D) N (AdjP) \[Conj AdjP]* PP*  
-AdjP →  (Deg) Adj  
+AdjP →  Adj (DegAdv)  
 VP →  V' \[Conj V']* PP* (CP)  
 V' →  (Neg) V (AdvP) \[Conj AdvP]* (AdjP) \[Conj AdjP]* (NP)² \[Conj NP]* PP*  
-AdvP →  (Deg) Adv  
-PP →  P {VP, NP}  
+AdvP →  Adv (DegAdv)  
+PP →  P {VP, NP, Q}  
 CP →  C S
 
 Let's go over what this means. S means "Sentence" and the arrow states the rules of how a sentence should be structured. Let's first look at CP. CP means "Complimentizer Phrase"; a complimentizer links a clause to another one and also marks the type of a clause (like: that, if, whether, etc). A Complimentizer Phrase (here) means: the sentence (clause) is preceded by the complimentizer to put in the sentence (as you can see above at the end, C means the complimentizer). The sentence-level CP must be placed first as by the rule. Note that all subordinating conjunctions in Magvo-Stellarean are complimentizers.
  
 Now NP. NP means "Noun Phrase"; it means a phrase that is headed/determined by a noun but think of it as a noun with all of it's modifiers. N' (N-bar) points to the noun with it's closer modifiers; while the NP has looser modifiers. The \[Conj N']* means after the first noun: there can be zero or more nouns—with it's closer modifiers—connected by a conjunction (like: and, or, etc). PP means "Prepositional Phrase"; we will get to them later. The asterisk (*) means there can be zero or more PP. The (CP) means there can optionally be a CP inside the NP (used for relative clauses). Note that anything inside parenthesis are optional.
 
-Now N'. The (D) means there can optionally be a determiner before the noun (N means noun); a determiner specifies (determines) the noun; for example: the noun "dog" on it's own is ambiguous but the determiner "my" before dog ("my dog") specifies that among all the dogs out there, my dog is being talked about. AdjP means "Adjective Phrase"; it means a phrase headed by an adjective but thunk of it as a adjective with it's degree; degree means how "intense" the adjective is.
+Now N'. The (D) means there can optionally be a determiner before the noun (N means noun); a determiner specifies (determines) the noun; for example: the noun "dog" on it's own is ambiguous but the determiner "my" before dog ("my dog") specifies that among all the dogs out there, my dog is being talked about. AdjP means "Adjective Phrase"; it means a phrase headed by an adjective but think of it as a adjective with it's degree adverb; degree adverb means how "intense" the adjective is.
 
 Going back to S, Mod. Mod means modal; a modal is a clause-level marker that expresses the speaker's attitude about the clause (necessity, possibility, obligation, permission, ability); you should know about them if you learned auxiliary verbs. \[Conj Mod]* means the same thing as \[Conj N']* but replace noun with modals. Note that \[Conj X]* means anything inside X can be zero or more combined with conjunctions.
 
@@ -128,11 +128,27 @@ Now VP. VP means "Verb Phrase"; it means a phrase headed by a verb but think of 
 
 Now V' (V-bar). V-bar points to verbs with it's closer modifiers. Neg just means a negation particle/word that negates the verb. Magvo-Stellarean only has *one* negation particle (nīr). "AdvP" means "Adverb Phrase"; it means a phrase headed by an adverb but think of it as an adverb with it's degree. You might be wondering why an AdjP* is followed right after, don't adjectives modify nouns? The adjective here is a **"Predicate Adjective"**; an adjective inside the predicate/followed by a verb; for example: in the sentence "I feel happy": happy is the predicate adjective. The (NP)² and \[Conj NP]\* is the object; (NP)² accounts for both direct and indirect objects.
 
-Now PP. PP means a phrase headed by a preposition but think of it as a preposition with it's NP or VP. {VP, NP} means there can either be an VP or NP; there can't be no VP/NP after a preposition (or both at the same time; if the NP is outside VP that is). You might be wondering why there is PP inside both NP, N', VP and V'. This is because prepositions closer to the noun/verb are put inside the PP inside N'/V' and looser prepositions are put inside the PP inside NP/VP.
+Now PP. PP means a phrase headed by a preposition but think of it as a preposition with it's NP or VP. {VP, NP, Q} means there can either be an VP, NP or Q (Question particle, see further). You might be wondering why there is PP inside both NP, N', VP and V'. This is because prepositions closer to the noun/verb are put inside the PP inside N'/V' and looser prepositions are put inside the PP inside NP/VP.
 
 Going back to S, \[Conj S]* means sentences can be linked together by a coordinate conjunction.
 
 Now Q. Q means a question particle (in Magvo-Stellarean), it turns the sentence into a question and also asks the type/content (asking for a type of information).
+
+That is the standard PS (phase structure) rule for Magvo-Stellarean. However, there is exceptions to this, let's look at them:
+
+**Q-particle Sentence**:
+
+S →  Q
+
+Q-particle sentences makes the question particle the entire sentence, only taking a question particle.
+
+**Impersonal Sentence**:
+
+S →  NP
+
+Impersonal sentences mean there is no subject/not referring to a subject; usually says an event is happening/has happened/will happen (like: "it's raining"/"it rained"/"it will rain). The NP here is the event.
+
+---
 
 Magvo-Stellarean also follows a strict order on preposition order, adjective order and adverb order. The order of prepositions are:
 
@@ -186,7 +202,9 @@ Age > Material > Origin > Shape > Size > State > Color > Opinion
 
 The order of adverbs:
 
-Manner > Place > Time > Frequency > Subject-Oriented > Modal > Pragmatic > Opinion
+Degree > Manner > Place > Time > Frequency > Subject-Oriented > Modal > Pragmatic > Opinion
+
+*Degree* shows intensity in a verb/adjectice/adverb; for example: "he runs *very* quickly", "she likes him *very* much".
 
 *Manner* means in what way the action was done; for example: "He ran *quickly*", "She sleeps *peacefully*", "John ate *steadily*".
 
@@ -243,7 +261,7 @@ Most question particle (excluding: vyīn and vanat̪. See [Question Particle](#q
 
 ### Determiners
 
-1. pæxo: "pæxo" is a determiner that expresses the noun is close to the speaker; similar to "this" in english.
+1. pāxo: "pāxo" is a determiner that expresses the noun is close to the speaker; similar to "this" in english.
 2. vōnj: "vōnj" is a determiner that expresses the noun is far *but* not to far—mid range—from the speaker.
 3. mīūn: "mīūn" is a determiner that expresses the noun is far from the speaker; similar to "that" in english (like: "that dog").
 4. ūn: "ūn" is a determiner that refers to a noun that has been previously mentioned (aforementioned); similar to "that" in english (like: "that (aforementioned) man". That does a lot of things in english).
@@ -285,12 +303,12 @@ All numbers can also be determiner; like in the example "three dogs": three is a
 6. īzc: comitative preposition ("with" in english, they are different).
 7. virto: difference comparative preposition ("than" in english).
 8. oθiv: same comparative preposition ("as" in english).
-9. yaæj: goal directional preposition ("to" in english).
+9. yaāj: goal directional preposition ("to" in english).
 10. hīz̹: source directional preposition ("from" in english).
 11. eqil: in-and-out directional preposition ("through" in english).
 12. nior: side-to-side directional preposition ("across" in english).
-13. bæken: parallel directional preposition ("along" in english).
-14. wæxo: above directional/place preposition ("over" in english).
+13. bāken: parallel directional preposition ("along" in english).
+14. wāxo: above directional/place preposition ("over" in english).
 15. fav: below directional/place preposition ("under" in english).
 16. t̪ism: by-and-beyond directional preposition ("past" in english like "he walked past her").
 17. kyr: circular directional/place preposition ("around" in english).
@@ -300,7 +318,7 @@ All numbers can also be determiner; like in the example "three dogs": three is a
 21. yanto: right horizontal directional/place preposition ("right"/"right of" in english).
 22. ŋus: front depth directional/place preposition ("front"/"front of" in english).
 23. svir: behind depth directional/place preposition ("behind"/"behind of" in english).
-24. æj: point place preposition ("at" in english).
+24. āj: point place preposition ("at" in english).
 25. ŋōl: enclosed place preposition ("in" in english).
 26. wek: surface place preposition ("on" in english).
 27. īvs: near place preposition ("near" in english).
@@ -317,30 +335,15 @@ All numbers can also be determiner; like in the example "three dogs": three is a
 3. kīūg: possibility modal ("may" in english).
 4. koag: possibility modal with lower confidence.
 5. kiug: possibility modal with higher confidence.
-6. qæŋ: ability modal ("can" in english).
+6. qāŋ: ability modal ("can" in english).
 7. eiθig: obligation-not-required modal ("don't have to" in english).
 8. zobe: sight evidentiality modal (the speaker saw).
 9. zacīs: audible evidentiality modal (the speaker heard).
 10. zoap: feeling evidentiality modal (the speaker felt).
 11. uyls: inferred evidentiality modal (the speaker inferred from evidence).
 12. kūlk: reported/hearsay evidentiality modal (the speaker heard from another source).
-13. ræf: assumptive evidentiality modal (the speaker assumes).
+13. rāf: assumptive evidentiality modal (the speaker assumes).
 14. hej: hypothetical modal ("would"/"would have" in english).
-
-### Degrees
-
-1. dukis: "dukis" is a degree that makes the adj/adv too little in intensity.
-2. ofsan: "ofsan" is a degree that makes the adj/adv barely enough in intensity.
-3. yep: "yep" is a degree that makes the adj/adv low in intensity.
-4. bæŋī: "bæŋī" is a degree that makes the adj/adv mid in intensity.
-5. zerito: "zerito" is a degree that makes the adj/adv high in intensity.
-6. exaiv: "exaiv" is a degree that makes the adj/adv extremely high in intensity.
-7. hlas: "hlas" is a degree that makes the adj/adv full in intensity
-8. cʰisl: "cʰisl" is a degree that makes the adj/adv excessive in intensity.
-9. vaz̹: "vaz̹" is a degree that makes the adj/adv sufficient/enough intensity.
-10. wel: "wel" is a comparative degree (commonly not used when there is virto).
-11. θīno: "θīno" is a equative degree (commonly not used when there is oθiv).
-12. wūsyil: "wūsyil" is a superlative degree.
 
 ### Pronouns
 
@@ -373,8 +376,8 @@ As stated previously, Magvo-Stellarean only has *one* negation particle which is
 ### Question Particles
 
 1. vyīn: "vyīn" is a question particle where the speaker expects a yes or no answer.
-2. væmo: "væmo" is a question particle that asks the identification of a person ("who" in english).
-3. væko: "væko" is a question particle that asks the identification of a non-person/thing (object, event, content, etc. "what" in english).
+2. vāmo: "vāmo" is a question particle that asks the identification of a person ("who" in english).
+3. vāko: "vāko" is a question particle that asks the identification of a non-person/thing (object, event, content, etc. "what" in english).
 4. vūst: "vūst" is a question particle that asks the method of an action ("how" in english).
 5. vid: "vid" is a question particle that asks the manner of an action ("how" in english, they are different).
 6. vōl: "vōl" is a question particle that asks the place of an action ("where" in english).
@@ -443,10 +446,10 @@ The image shows the name of the said numbers but I'll still list them here:
 - opes: three.
 - nac: four.
 - wifen: five.
-- ætqaz: six.
+- ātqaz: six.
 - yejōs: seven.
 - fūhīr: eight.
-- mæval: nine
+- māval: nine
 
 For numbers greater than nine: Magvo-Stellarean uses scientific notation to count their numbers, that is: $n\times 10^m+x$. The suffix "-uzi" indicates the number is being multiplied by ten; so to say 10 in Magvo-Stellarean, you say: "unuzi"; to say 12, you say: "unuzi sa"; to say 58, you say: "wifenuzi fūhīr". Remember the format being: n + -uzi (+ x).
 
@@ -468,11 +471,11 @@ This section will show the root words of Magvo-Stellarean.
 
 Before going into the list of verbs, each verb has a subcategory which tells if a verb is transitive, intransitive, ditransitive or takes other arguments. The notation for that is written as: V (__ XP) where V is the verb, __ is where the verb is placed and XP are any additional/required arguments. Also note that verbs with (__ NP) also means (__ AdvP)/(__ PP) until stated otherwise and (__ NP) verbs can drop the NP if there is a modal before it, if it's habitual or if it refers back to the subject. 
 
-1. fæs: eat/drink/consume (__ NP)
+1. fās: eat/drink/consume (__ NP)
 2. tʰapos: asleep (__)
 3. θība: trying to sleep but not yet fallen asleep (__)
 4. fimi: exist; sometimes used in the modal slot as the copula "to be" for emphasis. Also used as a copula verb in the V slot when there is no apparent verb; like "Charlie *is* red" (__)
-5. æko: act, as in committing an action (__ NP)
+5. āko: act, as in committing an action (__ NP)
 6. yahūl: live, as in to be alive (__)
 7. yamīr: die (__)
 8. leŋf: live, as in to live in a place (__ PP). (__ AdvP) and (__ PP) do not apply here.
@@ -488,10 +491,10 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 18. caz̹ul: put (__ NP PP)
 19. rūq: pull (__ NP)
 20. rūx: push (__ NP)
-21. fæfur: fight (__ NP)
+21. fāfur: fight (__ NP)
 22. mirja: kill/murder (__ NP)
 23. kuris: create/build (__ NP)
-24. θazæx: destroy/break (__ NP)
+24. θazāx: destroy/break (__ NP)
 25. mot: control/rule/govern (__ NP)
 26. nvalīpk: go/move (__)
 27. zekʰyupl: know (__ NP/CP)
@@ -505,7 +508,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 35. fūvas: jump (__)
 36. pīson: wander/roam (__)
 37. goōni: sit (__)
-38. elŋæzu: stand (__)
+38. elŋāzu: stand (__)
 39. leyfa: lean (__ AdvP)
 40. piosc: hold/carry (__ NP)
 41. ðajama: drop (__ NP)
@@ -515,16 +518,16 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 45. abies: close (__ NP)
 46. wumīlŋe: cover (__ NP)
 47. vikom: uncover (__ NP)
-48. æges: see/look/watch/ (__ NP)
+48. āges: see/look/watch/ (__ NP)
 49. fsares: hear/listen (__ NP)
 50. nomeŋ: smell (__ NP)
-51. lūgæmi: taste (__ NP)
+51. lūgāmi: taste (__ NP)
 52. kegat: touch (__ NP)
 53. kōgset: think (__ NP/CP)
 54. tlafos̹ec: believe (__ NP/CP)
-55. θyæxcu: understand (__ NP/CP)
-56. favæse: remember (__ NP/CP)
-57. savæfe: forget (__ NP/CP)
+55. θyāxcu: understand (__ NP/CP)
+56. favāse: remember (__ NP/CP)
+57. savāfe: forget (__ NP/CP)
 58. hōjīs: doubt (__ NP/CP)
 59. gyavp: guess (__ NP/CP)
 60. fede: decide (__ NP/CP)
@@ -532,19 +535,19 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 62. būsdec: dream (__ PP/CP)
 63. reða: read (__ NP/CP)
 64. face: promise (__ NP/CP)
-65. l̹uæs: show (__ NP/CP)
+65. l̹uās: show (__ NP/CP)
 66. puven: warn (__ NP/CP) 
 67. feðla: want/desire/hope/wish (__ NP/PP/CP)
 68. ecol: need (__ NP/PP/CP)
 69. ŋeya: enjoy (__ NP)
 70. ayeŋ: suffer (__ NP)
 71. imis̹: laugh (__)
-72. d̪ijīcʰæ: cry/weep (__)
+72. d̪ijīcʰā: cry/weep (__)
 73. zice: smile (__)
 74. cize: frown (__)
 75. itʰōk: work (__)
 76. yadi: play (__)
-77. væsklo: rest (__)
+77. vāsklo: rest (__)
 78. hempīs: try/attempt (__)
 79. an̹θes: start/begin (__ NP)
 80. ōmðes: end/stop/finish (__ NP)
@@ -562,7 +565,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 92. klūsa: obey (__ NP)
 93. begʰa: wake/wake up (__)
 94. fofira: breathe (__ NP)
-95. hæopīc: grow/increase (__)
+95. hāopīc: grow/increase (__)
 96. zōrtl̹ej: hunger/thirst (__)
 97. pesca: use (__ NP)
 98. sŋujeva: spit (__ PP)
@@ -574,7 +577,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 104. leiŋx: prepare (__ NP)
 105. īloux: mix (__ NP (PP) )
 106. debour: fill/complete (__ NP)
-107. æt̹ole: empty (__ NP)
+107. āt̹ole: empty (__ NP)
 108. meoilc: decrease (__ NP)
 109. vīepθo: cause/reason (__ NP)
 110. wiqe: allow/permit (__ NP)
@@ -588,7 +591,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 4. miyas̪: cat
 5. alŋo: human
 6. gehifsk: animal
-7. rīncæ: noun
+7. rīncā: noun
 8. pʰlūvi: verb
 9. wyaniq: adjective
 10. vinfne: adverb
@@ -606,20 +609,20 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 22. impel: sibling
 23. kyogūg: grandparent from father's side
 24. gūmet̪ʰi: grandparent from mother's side
-25. kæŋert: biological aunt/uncle from father's side (blood-related to your father—and by extension—you)
+25. kāŋert: biological aunt/uncle from father's side (blood-related to your father—and by extension—you)
 26. n̹amīo: biological aunt/uncle from mother's side (blood-related to your mother—and by extension—you)
 27. kekufil: non-biological aunt/uncle from father's side (married to/in a relationship with your father's aunt/uncle)
 28. cōqaŋp: non-biological aunt/uncle from mother's side (married to/in a relationship with your mother's aunt/uncle)
 29. plsov: cousin from father's side
 30. ufiwn: cousin from mother's side
 31. yt̪ʰeg: sister's child
-32. jʰæmæpk: brother's child
+32. jʰāmāpk: brother's child
 33. kus̹o: child/kid
 34. l̪oufag: teenager
 35. yapīlyo: family
 36. cecek: friend
 37. r̹ūkem: head
-38. æpc: neck
+38. āpc: neck
 39. dokhō: torso
 40. iyat: hand
 41. himla: arm
@@ -649,7 +652,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 65. vanta: second
 66. ŋiogpa: week
 67. mīroyi: month
-68. cʰæōvz: year
+68. cʰāōvz: year
 69. kwer: bird
 70. d̪lof: fish
 71. xupek: muscle
@@ -657,13 +660,13 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 73. muqiw: cow/bull
 74. sozoib: goat
 75. otoyi: pig
-76. hiadlæ: bread
+76. hiadlā: bread
 77. fīgan: rice
 78. wōlnze: salt
 79. hyame: flower
 80. z̪wiket: monkey
 81. tegec: gorilla
-82. psæld: chimpanzee
+82. psāld: chimpanzee
 83. ekdsa: blood
 84. jūla: tiger
 85. θobki: lion
@@ -685,7 +688,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 101. kiyt̪: fox
 102. ez̪il: whale
 103. uace: shark
-104. plærf: dolphin
+104. plārf: dolphin
 105. īŋyōl: squid
 106. r̹ūmpe: octopus
 107. qwu: shrimp
@@ -695,7 +698,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 111. θimat: orange, as in the fruit
 112. yūkej: watermelon
 113. targī: grape
-114. ŋefsæ: pear
+114. ŋefsā: pear
 115. klpa: nut
 116. wōje: pumpkin
 117. luz̪: meat
@@ -712,6 +715,8 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 128. byand: shape
 129. s̪gip: size
 130. opva: age
+131. kiā: symbol/letter
+132. yāz: word
 
 ## Adjectives
 
@@ -730,7 +735,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 13. bīrdf: yellow-green (seen as a different color than green \[huem] and yellow \[wilo] in Magvo-Stellarean)
 14. kis̹pa: cyan
 15. delos: small/little/tiny/minuscule
-16. hilfo: big/gigantic/enormous/huge
+16. hilo: big/gigantic/enormous/huge
 17. glis: gassy/gaseous; the space between atoms are wide
 18. weqī: liquid; the space between atoms are narrow
 19. uyot: solid; the space between atoms are near-absent
@@ -742,7 +747,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 25. pemp: kid young, around 5+
 26. īlkūt: baby young
 27. mnb: tall
-28. glæ: short
+28. glā: short
 29. pjaer: circular/round
 30. swikepz: triangular
 31. s̹īpa: rectangular
@@ -750,7 +755,32 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 33. yibjad: hot
 34. okno: cold
 35. hyōl: medium temperature
-36. fīæml: metal
+36. fīāml: metal
+37. pipo: cute/adorable
+38. sito: stone
+39. pyām: wood
+40. yopik: ancient
+41. jʰed: modern
+42. vāpānā: futuristic
+43. plo: feeling neither happy nor sad; neutral. With "pye-" and "ban-": "pyeplo" means happy and "banplo" means sad
+44. s̪it̪i: scared
+45. ŋware: angry
+46. āt̪ʰūz: surprised
+
+## Adverb
+
+1. dukis: degree adverb that makes the verb/adj/adv too little in intensity.
+2. ofsan: degree adverb that makes the verb/adj/adv barely enough in intensity.
+3. yep: degree adverb that makes the verb/adj/adv low in intensity.
+4. bāŋī: degree adverb that makes the verb/adj/adv mid in intensity.
+5. zerito: degree adverb that makes the verb/adj/adv high in intensity.
+6. exaiv: degree that makes the verb/adj/adv extremely high in intensity.
+7. hlas: degree adverb that makes the verb/adj/adv full in intensity
+8. cʰisl: degree that makes the verb/adj/adv excessive in intensity.
+9. vaz̹: degree adverb that makes the verb/adj/adv sufficient/enough intensity.
+10. wel: comparative degree adverb (commonly not used when there is virto).
+11. θīno: equative degree adverb (commonly not used when there is oθiv).
+12. wūsyil: superlative degree adverb.
 
 # Derivational Morphemes (Affixes)
 
@@ -761,8 +791,8 @@ Note that Magvo-Stellarean doesn't use hyphens to mark affixes, they just group 
 3. pye-: says that the root is good in the view of the speaker; whether that be in quality, quantity, morality, ethics, methods or in any other way
 4. ban-: says that the root is bad in the view of the speaker; whether that be in quality, quantity, morality, ethics, methods or in any other way
 5. -ōn (from loh**ōn**): says that a noun is a place; used in country names, city names, town names or in any place name.
-6. -ko (from æ**ko**): turns a root into a noun, a noun that does the root word; for example savartko means "teacher" from savart (to teach) and -ko
+6. -ko (from ā**ko**): turns a root into a noun, a noun that does the root word; for example savartko means "teacher" from savart (to teach) and -ko
 7. -mi (from fi**mi**): turns a root into a noun, a noun that exists with the quality of the root word; for example fimimi means "being/thing' from fimi (to be/exist) and -mi
 8. -vi (from pʰlū**vi**): turns a root into a verb; for example: yuirlvi means to sing from yuirl (music) and -vi
 9. -iq (from wyan**iq**): turns a root into an adjective; for example luz̪iq means "fleshy" from luz̪ (meat) and -iq
-10. -ne (from vinf**ne**): turns a root into an adverb; for example: hæopīcne means "increasingly" from hæopīc (grow/increase) and -ne
+10. -ne (from vinf**ne**): turns a root into an adverb; for example: hāopīcne means "increasingly" from hāopīc (grow/increase) and -ne
