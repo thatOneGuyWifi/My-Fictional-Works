@@ -49,6 +49,8 @@ f: /f/
 v: /v/  
 s: /s/  
 z: /z/  
+x: /x/  
+q: /ɣ/  
 h: /h/
 
 ### Approximants
@@ -65,8 +67,6 @@ j: /dʒ/
 
 ### Reverse Digraph (1 letter = 2 consonants)
 
-x: /ks/  
-q: /gz/
 θ: /tɹ/
 ð: /dɹ/
 
