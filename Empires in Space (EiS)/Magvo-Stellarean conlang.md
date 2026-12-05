@@ -202,9 +202,7 @@ Age > Material > Origin > Shape > Size > State > Color > Opinion
 
 The order of adverbs:
 
-Degree > Manner > Place > Time > Frequency > Subject-Oriented > Modal > Pragmatic > Opinion
-
-*Degree* shows intensity in a verb/adjectice/adverb; for example: "he runs *very* quickly", "she likes him *very* much".
+Manner > Place > Time > Frequency > Subject-Oriented > Modal > Pragmatic > Opinion > Degree
 
 *Manner* means in what way the action was done; for example: "He ran *quickly*", "She sleeps *peacefully*", "John ate *steadily*".
 
@@ -221,6 +219,8 @@ Degree > Manner > Place > Time > Frequency > Subject-Oriented > Modal > Pragmati
 *Pragmatic* means how the speaker frames their own utterance; for example: "I forgot, *honestly*", "We need to talk, *seriously*", "I apologize, *sincerely*".
 
 *Opinion* means the speaker's opinion about the action; for example: "Daniel was saved, *fortunately*", "The vase broke, *sadly*", "She agreed, *surprisingly*".
+
+*Degree* shows intensity in a verb/adjective/adverb; for example: "he runs *very* quickly", "she likes him *very* much".
 
 # Affix Order (Morphotactics)
 
@@ -766,6 +766,9 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 44. s̪it̪i: scared
 45. ŋware: angry
 46. āt̪ʰūz: surprised
+47. xāsʰe: smart
+48. l̪ūqa: dumb/stupid/idiot
+49. d̪ʰoem: average intelligent
 
 ## Adverb
 
@@ -790,9 +793,10 @@ Note that Magvo-Stellarean doesn't use hyphens to mark affixes, they just group 
 2. fila-: makes the noun have the female gender.
 3. pye-: says that the root is good in the view of the speaker; whether that be in quality, quantity, morality, ethics, methods or in any other way
 4. ban-: says that the root is bad in the view of the speaker; whether that be in quality, quantity, morality, ethics, methods or in any other way
-5. -ōn (from loh**ōn**): says that a noun is a place; used in country names, city names, town names or in any place name.
+5. -ōn (from loh**ōn**): indicates that a noun is a place; used in country names, city names, town names or in any place name.
 6. -ko (from ā**ko**): turns a root into a noun, a noun that does the root word; for example savartko means "teacher" from savart (to teach) and -ko
 7. -mi (from fi**mi**): turns a root into a noun, a noun that exists with the quality of the root word; for example fimimi means "being/thing' from fimi (to be/exist) and -mi
 8. -vi (from pʰlū**vi**): turns a root into a verb; for example: yuirlvi means to sing from yuirl (music) and -vi
 9. -iq (from wyan**iq**): turns a root into an adjective; for example luz̪iq means "fleshy" from luz̪ (meat) and -iq
 10. -ne (from vinf**ne**): turns a root into an adverb; for example: hāopīcne means "increasingly" from hāopīc (grow/increase) and -ne
+11. -odl (from entl**odl**): indicates that a noun is an ideology
