@@ -717,6 +717,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 130. opva: age
 131. kiā: symbol/letter
 132. yāz: word
+133. fircū: moon/natural satellite
 
 ## Adjectives
 
@@ -769,6 +770,19 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 47. xāsʰe: smart
 48. l̪ūqa: dumb/stupid/idiot
 49. d̪ʰoem: average intelligent
+50. wiyon: pretty/beautiful/good looking
+51. xavlū: ugly
+52. ðīdgi: average looking
+53. θeōc: interesting
+54. gokzʰa: boring
+55. māojkce: important
+56. cūhaskxo: unimportant
+57. yeqa: easy
+58. bilenf: hard, as in difficulty
+59. oθo: not easy nor hard, somewhere in the middle
+60. ulna: gold
+61. bavstyi: copper
+62. qenti: silver
 
 ## Adverb
 
@@ -784,6 +798,9 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 10. wel: comparative degree adverb (commonly not used when there is virto).
 11. θīno: equative degree adverb (commonly not used when there is oθiv).
 12. wūsyil: superlative degree adverb.
+13. yagir: quickly
+14. l̪ʰahin: slowly
+15. xaj: medium-paced/medium-speed
 
 # Derivational Morphemes (Affixes)
 
