@@ -152,15 +152,13 @@ Impersonal sentences mean there is no subject/not referring to a subject; usuall
 
 Magvo-Stellarean also follows a strict order on preposition order, adjective order and adverb order. The order of prepositions are:
 
-Agent > Means > Manner > Instrument > Reason > Comitative > Comparative > Directional > Place > Time
+Agent > Means > Instrument > Reason > Comitative > Comparative > Directional > Place > Time
 
 Let's go what each means.
 
 *Agent* comes first; agent means who is the doer of action/experiencer of an experience/creator of a creation; for example: "The cake was eaten *by* the man", "love is felt *by* Maria", "Judas *by* Lady Gaga".
 
 *Means* come next; means mean the method of the action/how it was done; for example: "She made the food *by* cooking", "He went to the store *by* car". 
-
-*Manner* means the style/quality of the action; for example: "He had to leave *in* a hurry", "She handled the children *with* care".
 
 *Instrument* means by what tools was the action done; for example: "He cut the carrots *with* a knife", "He framed the picture *with* nails and hammer".
 
@@ -297,36 +295,35 @@ All numbers can also be determiner; like in the example "three dogs": three is a
 
 1. ðaf: agent preposition ("by" in english).
 2. vīs̹: means preposition ("by" in english, they are different).
-3. stōn: manner preposition.
-4. wūz: instrument preposition ("with" in english).
-5. wenpʰri: reason preposition ("to"/"for" in english).
-6. īzc: comitative preposition ("with" in english, they are different).
-7. virto: difference comparative preposition ("than" in english).
-8. oθiv: same comparative preposition ("as" in english).
-9. yaāj: goal directional preposition ("to" in english).
-10. hīz̹: source directional preposition ("from" in english).
-11. eqil: in-and-out directional preposition ("through" in english).
-12. nior: side-to-side directional preposition ("across" in english).
-13. bāken: parallel directional preposition ("along" in english).
-14. wāxo: above directional/place preposition ("over" in english).
-15. fav: below directional/place preposition ("under" in english).
-16. t̪ism: by-and-beyond directional preposition ("past" in english like "he walked past her").
-17. kyr: circular directional/place preposition ("around" in english).
-18. hōns: up vertical directional preposition ("up" in english).
-19. psr: down vertical directional preposition ("down" in english).
-20. rīvs: left horizontal directional/place preposition ("left"/"left of" in english).
-21. yanto: right horizontal directional/place preposition ("right"/"right of" in english).
-22. ŋus: front depth directional/place preposition ("front"/"front of" in english).
-23. svir: behind depth directional/place preposition ("behind"/"behind of" in english).
-24. āj: point place preposition ("at" in english).
-25. ŋōl: enclosed place preposition ("in" in english).
-26. wek: surface place preposition ("on" in english).
-27. īvs: near place preposition ("near" in english).
-28. cʰog: mid-range place preposition.
-29. udsa: far place preposition ("far from" in english).
-30. podom: between place preposition ("between" in english).
-31. jax: beyond place preposition ("beyond" in english).
-32. vyic: time preposition ("at" in english, they are different).
+3. wūz: instrument preposition ("with" in english).
+4. wenpʰri: reason preposition ("to"/"for" in english).
+5. īzc: comitative preposition ("with" in english, they are different).
+6. virto: difference comparative preposition ("than" in english).
+7. oθiv: same comparative preposition ("as" in english).
+8. yaāj: goal directional preposition ("to" in english).
+9. hīz̹: source directional preposition ("from" in english).
+10. eqil: in-and-out directional preposition ("through" in english).
+11. nior: side-to-side directional preposition ("across" in english).
+12. bāken: parallel directional preposition ("along" in english).
+13. wāxo: above directional/place preposition ("over" in english).
+14. fav: below directional/place preposition ("under" in english).
+15. t̪ism: by-and-beyond directional preposition ("past" in english like "he walked past her").
+16. kyr: circular directional/place preposition ("around" in english).
+17. hōns: up vertical directional preposition ("up" in english).
+18. psr: down vertical directional preposition ("down" in english).
+19. rīvs: left horizontal directional/place preposition ("left"/"left of" in english).
+20. yanto: right horizontal directional/place preposition ("right"/"right of" in english).
+21. ŋus: front depth directional/place preposition ("front"/"front of" in english).
+22. svir: behind depth directional/place preposition ("behind"/"behind of" in english).
+23. āj: point place preposition ("at" in english).
+24. ŋōl: enclosed place preposition ("in" in english).
+25. wek: surface place preposition ("on" in english).
+26. īvs: near place preposition ("near" in english).
+27. cʰog: mid-range place preposition.
+28. udsa: far place preposition ("far from" in english).
+29. podom: between place preposition ("between" in english).
+30. jax: beyond place preposition ("beyond" in english).
+31. vyic: time preposition ("at" in english, they are different).
 
 ### Modal Verbs
 
@@ -718,6 +715,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 131. kiā: symbol/letter
 132. yāz: word
 133. fircū: moon/natural satellite
+134. atanva: peace
 
 ## Adjectives
 
@@ -779,28 +777,46 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 56. cūhaskxo: unimportant
 57. yeqa: easy
 58. bilenf: hard, as in difficulty
-59. oθo: not easy nor hard, somewhere in the middle
+59. oθo: not easy nor hard; somewhere in the middle
 60. ulna: gold
 61. bavstyi: copper
 62. qenti: silver
+63. t̪inag: north
+64. ðōta: south
+65. ūfda: east
+66. bevpīzʰe: west
+67. stōn: clean
+68. cībha: messy
+69. wmūq: neither clean nor messy; somewhere bewteen
 
 ## Adverb
 
-1. dukis: degree adverb that makes the verb/adj/adv too little in intensity.
-2. ofsan: degree adverb that makes the verb/adj/adv barely enough in intensity.
-3. yep: degree adverb that makes the verb/adj/adv low in intensity.
-4. bāŋī: degree adverb that makes the verb/adj/adv mid in intensity.
-5. zerito: degree adverb that makes the verb/adj/adv high in intensity.
-6. exaiv: degree that makes the verb/adj/adv extremely high in intensity.
+1. dukis: degree adverb that makes the verb/adj/adv too little in intensity
+2. ofsan: degree adverb that makes the verb/adj/adv barely enough in intensity
+3. yep: degree adverb that makes the verb/adj/adv low in intensity
+4. bāŋī: degree adverb that makes the verb/adj/adv mid in intensity
+5. zerito: degree adverb that makes the verb/adj/adv high in intensity
+6. exaiv: degree that makes the verb/adj/adv extremely high in intensity
 7. hlas: degree adverb that makes the verb/adj/adv full in intensity
-8. cʰisl: degree that makes the verb/adj/adv excessive in intensity.
-9. vaz̹: degree adverb that makes the verb/adj/adv sufficient/enough intensity.
-10. wel: comparative degree adverb (commonly not used when there is virto).
-11. θīno: equative degree adverb (commonly not used when there is oθiv).
+8. cʰisl: degree that makes the verb/adj/adv excessive in intensity
+9. vaz̹: degree adverb that makes the verb/adj/adv sufficient/enough intensity
+10. wel: comparative degree adverb (commonly not used when there is virto)
+11. θīno: equative degree adverb (commonly not used when there is oθiv)
 12. wūsyil: superlative degree adverb.
 13. yagir: quickly
 14. l̪ʰahin: slowly
 15. xaj: medium-paced/medium-speed
+16. ksal̹: says that the verb/adjective/adverb happened just recently ("now" in english)
+17. eyð: says that the verb/adjectives/adverb happened not very recently/a long time ago.
+18. d̪ʰācqo: says that the speaker is certain about the verb happening
+19. fiwozr: says that the speaker is uncertain about the verb happening
+20. egt̪ix: recklessly
+21. n̪asevj: carefully
+22. pepiari: neither recklessly nor carefully; somewhere between 
+23. rʰop: suddenly
+24. bimōŋ: loudly
+25. māts̹is: quietly
+26. ejen: neither loudly nor quietly, somewhere in between
 
 # Derivational Morphemes (Affixes)
 
