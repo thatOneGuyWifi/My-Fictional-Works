@@ -100,6 +100,8 @@ Base Magvo-Stellarean also has 2 phonotactic constraint, they are:
 
 *Constraint #2*: Two consonants whose only difference is voicing cannot appear in adjacent within a syllable; for example: /pb/ or /bp/ is not permitted but /pk/ and /kp/ are. A word like /ekgi/ (two consonants who only differ in voicing are put in adjacent; kg) is permitted as long /ek/ and /gi/ are within different syllables.
 
+Magvo-Stellarean also typically doesn't have sound lengthening.
+
 # Syntax
 
 *Word Order*: Subject-Verb-Object (SVO). What this means means is that the subject comes first, then verb and finally the object. English also follows the same word order aswell. A sentence like "Manin eats ice-cream" is allowed but "Manin ice-cream eat" or "Eat Manin ice-cream" or any other order is *not*. Magvo-Stellarean's syntax has strict order placement and breaking them can either change the meaning (the man eats the cake vs the cake eats the man) or make the sentence ungrammatical (eat the man the cake).
@@ -716,6 +718,8 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 132. yāz: word
 133. fircū: moon/natural satellite
 134. atanva: peace
+135. hyolvu: energy
+136. mut̪ʰon: method
 
 ## Adjectives
 
@@ -787,7 +791,12 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 66. bevpīzʰe: west
 67. stōn: clean
 68. cībha: messy
-69. wmūq: neither clean nor messy; somewhere bewteen
+69. wmūq: neither clean nor messy; somewhere between
+70. zlūkope: opposite
+71. mupul: same
+72. cʰiql̪e: strong
+73. juvg: weak
+74. tanter: averaged-strength
 
 ## Adverb
 
@@ -817,6 +826,9 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 24. bimōŋ: loudly
 25. māts̹is: quietly
 26. ejen: neither loudly nor quietly, somewhere in between
+27. ðitʰu: hesitantly
+28. gʰīŋ: confidently (opposite of ðitʰu)
+29. ūlfʰa: neither hesitantly nor confidently, somewhere between
 
 # Derivational Morphemes (Affixes)
 
@@ -833,3 +845,21 @@ Note that Magvo-Stellarean doesn't use hyphens to mark affixes, they just group 
 9. -iq (from wyan**iq**): turns a root into an adjective; for example luz̪iq means "fleshy" from luz̪ (meat) and -iq
 10. -ne (from vinf**ne**): turns a root into an adverb; for example: hāopīcne means "increasingly" from hāopīc (grow/increase) and -ne
 11. -odl (from entl**odl**): indicates that a noun is an ideology
+12. zlū- (from **zlū**kope): turns the root the opposite meaning of said root.
+13. xek-: says that the root is the same but lacks some qualities so it isn't fully the root.
+
+# Interjections
+
+Interjections are extra-syntactical words; they do not fit into any slot given in Magvo-Stellarean's PS rules and is either it's own sentence or within another sentence. Magvo-Stellarean's interjection has it's own syntax and it varies by interjection.
+
+1. yīr: confirms a statement is true (within the speaker's knowledge); for example: "t̪ʰed̪a nīr fās gōazī vyīn?" "yīr, t̪ʰed̪a nīr fās gōazī", "dar leŋf ŋōl parisōn vyīn?" "yīr, es leŋf ŋōl parisōn" ("yes" in english). Comes before a sentence
+2. nīr: says a statement is false (within the speaker's knowledge); for example: "t̪ʰed̪a nīr fās gōazī vyīn?" "nīr, t̪ʰed̪a fās gōazī", "dar leŋf ŋōl parisōn vyīn?" "nīr, es leŋf ŋōl lōndōn" ("no" in english). Comes before a sentence
+3. θove: greeting/welcoming someone you just met currently; regardless of knowing them ("hello"/"hi" in english). Comes before a sentence
+4. cesu: makes the sentence (usually imperative) softer/polite; usually not required but polite to add ("please" in english). Comes before or after a sentence
+5. kelxa: expresses gratitude over someone else's action ("thank you/thanks" in english. Comes before a sentence
+6. qōge: response particle. Shows that the speaker is listening to the listener (the one who is talking) or agrees to do what the listener told them to do ("okay" in english). Comes before a sentence
+7. xōnc: opposite of qōge in the agreeing sense; disagrees to do what the listener told them to do. Comes before a sentence
+8. io (can be repeated over and over): shows that the speaker is laughing ("ha"/"haha" in english). Comes before or after a sentence.
+9. ekūc: hesitation marker ("um/uh" in english)
+10. peŋia: shows joy or satisfaction
+11. ŋart: shows sadness, dissatisfaction or frustration
