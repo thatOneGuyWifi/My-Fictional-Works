@@ -2,13 +2,13 @@ I'd decided I'll have my own rule on how to use punctuation mark. I made this do
 
 ---
 
-**Comma (,)**: Use it when two or more clauses (independent of type) are related in a sub-topic, in lists or list-like sentences or when directly addressing someone.
+**Comma (,)**: Use it when two or more clauses (independent of type) in a sentence, in lists or list-like sentences or when directly addressing someone.
 
-**Semicolon (;)**: Use it when adding supplementary/optional information that is related to the sub-topic at the end or in sub-lists (a list inside a list: A,B,C;D,E,F;G,H,I 3 sub-list inside one list separated by two semicolons).
+**Semicolon (;)**: Use it when adding supplementary/optional information that is related at the end of a sentence or in sub-lists (a list inside a list: A,B,C;D,E,F;G,H,I 3 sub-list inside one list separated by two semicolons).
 
-**Colon (:)**: Use it when two clauses follow "cause and effect", conditional statements (if/when/for/etc x:), when listing characteristics/properties of a subject/object or when introducing something
+**Colon (:)**: Use it when two clauses follow "cause and effect", conditional statements (if/when/for/etc x:), when listing characteristics/properties of a subject/object or when introducing something.
 
-**Period (.)**: Use it when ending a sub-topic (but the main topic continues), main topic or for initials.
+**Period (.)**: Use it when ending a sentence or for initials.
 
 **Ellipsis (...)**: Use it when in need of a long pause (that doesn't end the sub-topic) or when leaving out information.
 
@@ -39,6 +39,3 @@ I'd decided I'll have my own rule on how to use punctuation mark. I made this do
 **Tilde (~)**: Use it when a word(s) is an approximation or in dialogue/monologue to indicate a sing-song/playful/teasing/flirty tone.
 
 **Asterisk (\*)**: Use it before a word(s), clause or sentence to imply that there are important caveats to that word, clause or sentence.
-
-> [!Note]
-> Sub-topics can be defined loosely (in parameters) but generally they are topics inside a main topic
