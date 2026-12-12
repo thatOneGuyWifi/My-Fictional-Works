@@ -619,7 +619,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 33. kus̹o: child/kid
 34. l̪oufag: teenager
 35. yapīlyo: family
-36. cecek: friend
+36. cek: have a relationship with someone. With "pye": it's "pyecek" which means friend. With "ban": it's "bancek" which is enemy. Cek on it's own means a neutral relationship with someone
 37. r̹ūkem: head
 38. āpc: neck
 39. dokhō: torso
@@ -720,6 +720,7 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 134. atanva: peace
 135. hyolvu: energy
 136. mut̪ʰon: method
+137. fyane: fairness
 
 ## Adjectives
 
@@ -751,52 +752,49 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 26. īlkūt: baby young
 27. mnb: tall
 28. glā: short
-29. pjaer: circular/round
-30. swikepz: triangular
-31. s̹īpa: rectangular
-32. hagvūc: square
-33. yibjad: hot
-34. okno: cold
-35. hyōl: medium temperature
-36. fīāml: metal
-37. pipo: cute/adorable
-38. sito: stone
-39. pyām: wood
-40. yopik: ancient
-41. jʰed: modern
-42. vāpānā: futuristic
-43. plo: feeling neither happy nor sad; neutral. With "pye-" and "ban-": "pyeplo" means happy and "banplo" means sad
-44. s̪it̪i: scared
-45. ŋware: angry
-46. āt̪ʰūz: surprised
-47. xāsʰe: smart
-48. l̪ūqa: dumb/stupid/idiot
-49. d̪ʰoem: average intelligent
-50. wiyon: pretty/beautiful/good looking
-51. xavlū: ugly
-52. ðīdgi: average looking
-53. θeōc: interesting
-54. gokzʰa: boring
-55. māojkce: important
-56. cūhaskxo: unimportant
-57. yeqa: easy
-58. bilenf: hard, as in difficulty
-59. oθo: not easy nor hard; somewhere in the middle
-60. ulna: gold
-61. bavstyi: copper
-62. qenti: silver
-63. t̪inag: north
-64. ðōta: south
-65. ūfda: east
-66. bevpīzʰe: west
-67. stōn: clean
-68. cībha: messy
-69. wmūq: neither clean nor messy; somewhere between
-70. zlūkope: opposite
-71. mupul: same
-72. cʰiql̪e: strong
-73. juvg: weak
-74. tanter: averaged-strength
+29. pjaer: curvy
+30. yibjad: hot
+31. okno: cold
+32. hyōl: medium temperature
+33. fīāml: metal
+34. pipo: cute/adorable
+35. sito: stone
+36. pyām: wood
+37. yopik: ancient
+38. jʰed: modern
+39. vāpānā: futuristic
+40. plo: feeling neither happy nor sad; neutral. With "pye-" and "ban-": "pyeplo" means happy and "banplo" means sad
+41. s̪it̪i: scared
+42. ŋware: angry
+43. āt̪ʰūz: surprised
+44. xāsʰe: smart
+45. l̪ūqa: dumb/stupid/idiot
+46. d̪ʰoem: average intelligent
+47. wiyon: pretty/beautiful/good looking
+48. xavlū: ugly
+49. ðīdgi: average looking
+50. θeōc: interesting
+51. gokzʰa: boring
+52. māojkce: important
+53. cūhaskxo: unimportant
+54. yeqa: easy
+55. bilenf: hard, as in difficulty
+56. oθo: not easy nor hard; somewhere in the middle
+57. ulna: gold
+58. bavstyi: copper
+59. qenti: silver
+60. t̪inag: north
+61. ðōta: south
+62. ūfda: east
+63. bevpīzʰe: west
+64. stōn: clean
+65. cībha: messy
+66. wmūq: neither clean nor messy; somewhere between
+67. zlūkope: opposite
+68. mupul: same
+69. cʰiql̪e: strong
+70. juvg: weak
+71. tanter: averaged-strength
 
 ## Adverb
 
@@ -829,6 +827,13 @@ Before going into the list of verbs, each verb has a subcategory which tells if 
 27. ðitʰu: hesitantly
 28. gʰīŋ: confidently (opposite of ðitʰu)
 29. ūlfʰa: neither hesitantly nor confidently, somewhere between
+30. hdel: never
+31. tyoji: very rarely
+32. koxkʰi: rarely, more than tyoji
+33. ŋʰepʰi: occasionally/sometimes
+34. lūpek: commonly/usually
+35. ocʰi: more than commonly
+36. pint: always
 
 # Derivational Morphemes (Affixes)
 
@@ -863,3 +868,16 @@ Interjections are extra-syntactical words; they do not fit into any slot given i
 9. ekūc: hesitation marker ("um/uh" in english)
 10. peŋia: shows joy or satisfaction
 11. ŋart: shows sadness, dissatisfaction or frustration
+
+# Compound Words
+
+# Continent Names
+
+1. esiōn: Asia
+2. yuropōn: Europe
+3. āfrikōn: Africa
+4. amerikon: America
+5. os̹iāniōn: Australia/Oceania
+6. āntartikōn: Antarctica
+
+# Country Names
