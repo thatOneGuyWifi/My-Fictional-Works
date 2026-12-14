@@ -86,19 +86,21 @@
 
 ## [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)
 
-### [Ansof](Kandra.md#ansof)
+### [Ansofilya Made Understandable (AMU)](Kandra.md#ansofilya-made-understandable-amu)
 
-### [Kandra Manipulation Abstraction Language](Kandra.md#kandra-manipulation-abstraction-language)
+### [List Of Universal Ansofs](Kandra.md#list-of-universal-ansofs)
 
-#### [List Of Keywords](Kandra.md#list-of-keywords)
+#### [Special Classes](Kandra.md#special-classes)
 
-### [English In Ansof](Kandra.md#english-in-ansof)
+#### [Universal Roots](Kandra.md#universal-roots)
+
+#### [Universal Affixes](Kandra.md#universal-affixes)
 
 ### [Makespace](Kandra.md#makespace)
 
 ### [Public And Private Factors](Kandra.md#public-and-private-factors)
 
-## [Factor Hub](Kandra.md#factor-hub)
+## [FactorIndex](Kandra.md#factorindex)
 
 ## [Running A Kandra Factor](Kandra.md#running-a-kandra-factor)
 

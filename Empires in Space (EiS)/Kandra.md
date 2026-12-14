@@ -1696,910 +1696,510 @@ Stability and familiarity is stored in the soul so when someone dies: they don't
 
 ## Creating A Kandra Factor
 
-Now that we know what stability is and how someone can gain it, let's learn how we can create a kandra factor. If it isn't obvious: you need stability to make one.
+Now that we know what stability is and how someone can gain it, let's learn how someone can create a kandra factor. If it isn't obvious: stability is needed to make one. Let's know about the structure of a factor's content; it's "code" you can say.
 
-Let's first begin by understanding what an **ansof** is:
+The content/code of a factor is called **"Ansofilya"**. Ansofilya's structure is similar to a language; a "semi-language" if you will. Ansofilya also has a logographic script; a logographic script is a writing script where each character/letter represents a word/idea (Chinese uses a logographic writing script). Ansofilya has it's own script called **"Ansofilya Logographic Script (ALS)"**; ALS differs from other logographic scripts because... It's used to write a factor that can manipulate kandra and not communicate. Ansofilya is more of a instruction/programming language with the disguise of an "actual" language. In ALS: a single character/letter is called an **"Ansof"**.
 
-### Ansof
+In ansofilya: there is the *root*, *affixes* and *dependencies*; let's go over what each mean. The root is an ansof that does something on its own or after getting modified by affixes; it's basically the main word/core concept affixes and dependencies latch on to. Roots that do nothing on their own and needs affixes to make them do something are called **"Passive Roots"**, roots that actively do something (often requiring dependencies) without any affixes are called **"Active Roots"**. Roots that has an affix are called **"Affixed Roots"** and roots that has no affixes are called **"Pure Roots"**.
 
-What is an ansof? Basically: ansofs are symbols you can write with stability. What do I mean? You can use your stability to write symbols called ansofs like how you can write letters with your pen or pencil, you need to write ansofs to create kandra factors; think of them as binary code, computers cannot read human language, they can only understand 1s and 0s, similarly kandra factors cannot read human language, they can understand ansof. You could also think of ansofs as letters, each ansof is a letter.
+Affixes are ansofs that come before/after the root and modifies the root in some way. Sometimes: the affixed root can have dependencies. Affixes can be stacked onto a root word and each affix modifies the affixed root and forms their own affixed root. When a root has multiple affixes: *affix scope* applies; what do I mean? It means the closer the affix is to the root: then that affix + root becomes the innermost affixed root, the next closest affix modifies that affixed root and forms it's own affixed root and so on. Affixes that come before a root is called **"Prefixes"** and a affix that comes after a root is called **"Suffixes"**.
 
-Writing ansofs cost stability and different ansofs costs different amounts of stability.
+Dependencies are ansofs that come at the (right) end of a root/affixed root. They are values that the root/affixed root takes, they can either be required or optional. A dependency can have *arguments* inside them, arguments are the values taken by the root/affixed root. A root/affixed root can also have multiple dependencies.
 
-Here is a list of all the ansofs:
+The root, its affixes and dependencies together are called **"Ansofate"**; think of ansofate as a word. So it's inaccurate to say that ansofilya is made of roots, affixes and dependencies. It's accurate to say ansofilya is made of ansofates interacting with eachother.
 
-| Ansof | Name | Short Name | Desc | Cost |
-|-------|------|:------------:|------|------|
-|<img src="images/Kandra/Ansof/line.png">|Line|L|A straight horizontal line|1 stb|
-|<img src="images/Kandra/Ansof/single_loop.png">|Single Loop|Q|A single curled loop|1 stb|
-|<img src="images/Kandra/Ansof/double_loop.png">|Double Loop|Y|Loop with two curls|2 stb|
-|<img src="images/Kandra/Ansof/triple_loop.png">|Triple Loop|W|Loop with three curls|3 stb|
-|<img src="images/Kandra/Ansof/single_up_loop.png">|Single Up Loop|G|A single loop that is faced up|2 stb|
-|<img src="images/Kandra/Ansof/double_up_loop.png">|Double Up Loop|B|An up loop with two curls|3 stb|
-|<img src="images/Kandra/Ansof/triple_up_loop.png">|Triple Up Loop|E|An up loop with three curls|4 stb|
-|<img src="images/Kandra/Ansof/circle.png">|Circle|O|A circle|2 stb|
-|<img src="images/Kandra/Ansof/triangle.png">|Triangle|A|A triangle|3 stb|
-|<img src="images/Kandra/Ansof/leaf.png">|Leaf|D|It can be described as looking like a leaf or an lowercase e with the tail shortening and the upper part being angled back/open|2 stb|
-|<img src="images/Kandra/Ansof/left_bracket.png">|Left Bracket|F|Looks like "["|1 stb|
-|<img src="images/Kandra/Ansof/right_bracket.png">|Right Bracket|R|Looks like "]"|1 stb|
-|<img src="images/Kandra/Ansof/up_bracket.png">|Up Bracket|P|Looks like "Π"|2 stb|
-|<img src="images/Kandra/Ansof/cross.png">|Cross|X|Looks like "X"|2 stb|
-|<img src="images/Kandra/Ansof/cup.png">|Cup|U|Looks like a wide U with a line on it's right side or like an upside down lowercase h|3 stb|
-|<img src="images/Kandra/Ansof/round_h.png">|Round H|H|Looks like a flipped lowercase h with the handle being separated, connected by a curved line|2 stb|
-|<img src="images/Kandra/Ansof/wave_n.png">|Wave N|N|Looks like an uppercase N that is round, looking like a wave|2 stb|
-|<img src="images/Kandra/Ansof/umbrella_t.png">|Umbrella T|T|Looks like an uppercase T with the top part being curved|3 stb|
-|<img src="images/Kandra/Ansof/straight_z.png">|Straight Z|Z|Looks like an uppercase Z with the diagonal line is a vertical one|1 stb|
-|<img src="images/Kandra/Ansof/up_straight_z.png">|Up Straight Z|M|Straight z but pointed up|2 stb|
+If it isn't already obvious: stability is required to write ansofs (MBE, what each ansof means comes instinctively). Every ansof costs 0.01 stb or 1 cstb.
 
+*(Fun Fact: "Ansof" means "symbol/letter" in Combine, "Ansofate" means "word" and "Ansofilya" means "paragraph")*
 
-There are also numbers in ansof form, each ansof is a different number (it uses base-10 like ours), Here is the list:
+### Ansofilya Made Understandable (AMU)
 
-|Ansof|Number|Desc|Cost|
-|-----|------|----|----|
-|<img src="images/Kandra/Ansof/af_0.png" width="100" height="100">|0|Looks like a 0 with a horizontal line inside it|1 stb|
-|<img src="images/Kandra/Ansof/af_1.png" width="100" height="100">|1|Looks like a diagonal "P" with another curved line behind and bottom the first one; looks like the infinity symbol|1 stb|
-|<img src="images/Kandra/Ansof/af_2.png" width="100" height="100">|2|Looks like the Aries zodiac symbol|1 stb|
-|<img src="images/Kandra/Ansof/af_3.png" width="100" height="100">|3|Looks like a diagonal z with the top and bottom lines being shortened|1 stb|
-|<img src="images/Kandra/Ansof/af_4.png" width="100" height="100">|4|Looks like two diamond shapes touching eachother with the far sides being erased and a vertical line in the middle|1 stb|
-|<img src="images/Kandra/Ansof/af_5.png" width="100" height="100">|5|Looks like a diamond shape with two diagonal lines coming out from the side corners|1 stb|
-|<img src="images/Kandra/Ansof/af_6.png" width="100" height="100">|6|Looks like an X with a horizontal line on the top|1 stb|
-|<img src="images/Kandra/Ansof/af_7.png" width="100" height="100">|7|Looks like an hook or the question mark symbol without the dot|1 stb|
-|<img src="images/Kandra/Ansof/af_8.png" width="100" height="100">|8|Looks like an uppercase C with a vertical line on the bottom|1 stb|
-|<img src="images/Kandra/Ansof/af_9.png" width="100" height="100">|9|Looks like an simplified trident symbol|1 stb|
+Ansofilya Made Understandable (AMU) is a pseudo-language that translates ansofilya to human readable words/code. AMU is called an abstraction language because it abstracts (make ansofilya simpler, i.e: turn them into human readable text) ansofilya.
+
+AMU is most commonly used to: first write out ansofilya, experiment on them—making the ansofilya use the least stability, making them most efficient as possible, etc—before actually making the kandra factor. AMU is also commonly used to read kandra factor's ansofilya as AMU is easier to read than ALS.
+
+Ansofilya Made Understandable was made by Molven Faz, a kandra researcher in The Combine. Molven Faz also made **"RealityeEditor"**, RealityeEditor is a dedicated IDE/editor made for AMU. It shows the stability cost to make a factor, the stability cost to run a factor and shows errors/warnings; there are other editors for AMU but RealityeEditor is the most popular one. Why it's called RealityeEditor instead of RealityEditor is because Molven found the extra e at the end of Realitye to be more fancy. Molven Faz also made **"AMUIndex"**: a list of all natural factors and most public artificial ones written in AMU. Most people when they make a public artificial factor publishes it to AMUIndex. AMUIndex also has a list of most if not all the kandra forces. Files that end in .amu means it's AMU file.
+
+AMU basically follows ansofilya's syntax with only the words being replaced (sort of) and there being comments (see further). In AMU: roots are written in ALL CAPS, affixes are written in lowercase, prefixes and suffixes stacked together are separated by an hyphen and dependencies are written as brackets with it's arguments inside the brackets and each dependency being a brackets, required dependencies are written in square brackets and optional ones are written in parenthesis; "prefix-prefixROOTsuffix-suffix\[a, b, c](d, e, f)" is how would write an ansofate.
+
+Comments in AMU are made to explain what a piece of ansofilya does; similar to comments in programming. Comments do not exist in ansofilya itself. Comments start and end with double slashes (//).
+
+Many roots and affixes belong to specific kandra force(s); if a user has stability with the kandra-spatial force and tries to write the ansof for gravity: they can't because the ansof lies in a completely different force and the stability doesn't have access to that ansof. However, there are a list of ansofs (roots and affixes) that is available for all forces; *universal ansofs* if you will.
+
+I will be listing only the universal ansofs.
+
+### List Of Universal Ansofs
+
+#### Special Classes
+
+**Numbers**:
+
+Numbers are a special class of ansofs, they are not roots or affixes; they are usually placed in arguments of dependencies
 
 
-There is also mathematical operations in ansof form, here is the list:
-
-|Ansof|Operation|Desc|Cost|
-|-----|---------|----|----|
-|<img src="images/Kandra/Ansof/addition.png">|addition (+)|Looks like a wavy plus sign|1 stb|
-|<img src="images/Kandra/Ansof/subtraction.png">|subtraction (-)|Looks like a wavy minus sign| 1 stb|
-|<img src="images/Kandra/Ansof/multiplication.png">|multiplication (×)|Looks like a triangle without the horizontal line and a dot in the middle|2 stb|
-|<img src="images/Kandra/Ansof/division.png">|division (÷)|Looks like a cane/candy cane|2 stb|
-|<img src="images/Kandra/Ansof/equal.png">|equal (=)|Looks like ":"|1 stb|
-|<img src="images/Kandra/Ansof/exponent.png">|exponent/power of (^)|Looks like an upside down capital E|3 stb|
-|<img src="images/Kandra/Ansof/root.png">|root (√), root with no number defaults to a square root|Looks like a flipped root symbol|3 stb|
-|<img src="images/Kandra/Ansof/greater_than.png">|greater than (>)|Looks like a right triangle without the horiztonal line pointed right|1 stb|
-|<img src="images/Kandra/Ansof/less_than.png">|less than (<)|Looks like a right triangle without the horiztonal line pointed left|1 stb|
-|<img src="images/Kandra/Ansof/gte.png">|greater than or equal (≥)|greater than ansof symbol + equal ansof symbol inside|2 stb|
-|<img src="images/Kandra/Ansof/lte.png">|less than or equal (≤)|less than ansof symbol + equal ansof symbol inside|2 stb|
+|Ansof|Number|Desc|
+|-----|------|----|
+|<img src="images/Kandra/Ansof/af_0.png" width="100" height="100">|0|Looks like a 0 with a horizontal line inside it|
+|<img src="images/Kandra/Ansof/af_1.png" width="100" height="100">|1|Looks like a diagonal "P" with another curved line behind and bottom the first one; looks like the infinity symbol|
+|<img src="images/Kandra/Ansof/af_2.png" width="100" height="100">|2|Looks like the Aries zodiac symbol|
+|<img src="images/Kandra/Ansof/af_3.png" width="100" height="100">|3|Looks like a diagonal z with the top and bottom lines being shortened|
+|<img src="images/Kandra/Ansof/af_4.png" width="100" height="100">|4|Looks like two diamond shapes touching eachother with the far sides being erased and a vertical line in the middle|
+|<img src="images/Kandra/Ansof/af_5.png" width="100" height="100">|5|Looks like a diamond shape with two diagonal lines coming out from the side corners|
+|<img src="images/Kandra/Ansof/af_6.png" width="100" height="100">|6|Looks like an X with a horizontal line on the top|
+|<img src="images/Kandra/Ansof/af_7.png" width="100" height="100">|7|Looks like an hook or the question mark symbol without the dot|
+|<img src="images/Kandra/Ansof/af_8.png" width="100" height="100">|8|Looks like an uppercase C with a vertical line on the bottom|
+|<img src="images/Kandra/Ansof/af_9.png" width="100" height="100">|9|Looks like an simplified trident symbol|
 
 
-If you are wondering how negative numbers are written, it's written as: ansof subtraction sign [ansof number; so how we write them.
+**Mathematical Operations**:
 
-There is also an ansof symbol for grouping things (like parenthesis) but there is only 1 instead of the 3 grouping symbols ((), [], {}) and even it only has one symbol (no pairs like ( and )). Here is it's table:
+Mathematical Operations are a special class of ansofs, used for mathematical operations
 
-|Ansof|Name|Desc|Cost|
-|-----|----|----|----|
-|<img src="images/Kandra/Ansof/grouper.png">|Grouper|Looks like a flipped elonged S|1 stb|
+|Ansof|Operation|Desc|
+|-----|---------|----|
+|<img src="images/Kandra/Ansof/addition.png">|addition (+)|Looks like a wavy plus sign|
+|<img src="images/Kandra/Ansof/subtraction.png">|subtraction (-)|Looks like a wavy minus sign|
+|<img src="images/Kandra/Ansof/multiplication.png">|multiplication (×)|Looks like a triangle without the horizontal line and a dot in the middle|
+|<img src="images/Kandra/Ansof/division.png">|division (÷)|Looks like a cane/candy cane|
+|<img src="images/Kandra/Ansof/equal.png">|equal (=)|Looks like ":"|
+|<img src="images/Kandra/Ansof/exponent.png">|exponent/power of (^)|Looks like an upside down capital E|
+|<img src="images/Kandra/Ansof/root.png">|root (√), root with no number defaults to a square root|Looks like a flipped root symbol|
+|<img src="images/Kandra/Ansof/greater_than.png">|greater than (>)|Looks like a right triangle without the horiztonal line pointed right|
+|<img src="images/Kandra/Ansof/less_than.png">|less than (<)|Looks like a right triangle without the horizontal line pointed left|
+|<img src="images/Kandra/Ansof/gte.png">|greater than or equal (≥)|greater than ansof symbol + equal ansof symbol inside|
+|<img src="images/Kandra/Ansof/lte.png">|less than or equal (≤)|less than ansof symbol + equal ansof symbol inside|
+|<img src="images/Kandra/Ansof/grouper.png">|Grouper ((), [], {}). Whatever inside them ia done first|Looks like a flipped elonged S|
 
+Negative numbers are written as: subtraction ansof + \[ansof number]; pretty much how we write negative numbers.
 
-There is also an ansof symbol for making strings; in programming: you use single/double quotes to write a string, a string is basically a piece of text. In ansof there is a dedicated symbol for it. Here is the table:
+**Kanket**:
 
-|Ansof|Name|Desc|Cost|
-|-----|----|----|----|
-|<img src="images/Kandra/Ansof/stringer.png">|Stringer|A vertical line with a small circle in the middle| 3 stb|
+*Ansof*: <img src="images/Kandra/Ansof/kanket.png" width="30" height="30">
 
+*Ansof Description*: Looks like with "Π" connected with a short horizontal line on the bottom; the line is also present for the second "Π"
 
-The special thing about strings is no matter how long or short a string is: it will always cost 3 stb.
+Kanket is a special class ansof. It makes the **"Ansofilya Border"/"Factor Border"**. The Ansofilya Border/Factor border defines the space of factor; aka how many ansofs/ansofate can be inside a factor, it is the first thing a user makes when writing a factor.
 
-(Apologies for my drawings, just pretend they are good)
+More kankets in the horizontal axis means more ansofs per line (1 ansof per kanket), more kankets in the vertical axis means more lines (1 line per kanket); ansofilya is 2D if it wasn't clear. The smallest a factor border can be is of 4 kankets: one on the left and right vertical axis and one on the top and bottom horizontal axis, being able to hold only one ansof. A factor border must closed in all sides by a kanket (that's why the smallest factor border is 4 kankets); open borders simply cannot exist.
 
-A group of ansofs arranged like a word (that does something like: keywords, datatypes, names, etc) is called an **"Ansofate"** (ˈæn.sɔf.ˌeit). Ansofates are separated by spaces.
+**Space**:
 
-There is also another ansof called the "decimal" which looks like the decimal dot and it's function is the same; costing 0.5 stb.
+Space is a special class ansof. When I mean "space" here, I mean the spaces between words (ansofates in this case), separating ansofates; the space is considered an ansof.
 
-But how does someone even write ansofs? We know they need stability but what's the process? Writing ansofs is another must be experienced thing that is not fully describable. Think of stability as like a pen/pencil you have; without a pen/pencil: you cannot write and stability is the special type of pen/pencil that lets you write these ansofs. Each ansof comes instinctively to someone when they gain stability so they know how to write different ansofs.
+**ArgSep**:
 
-Okay but what are ansofs exactly? Like what are they made of? Ansofs are properties of kandra factors (which are properties of kandra forces) so they really aren't made up of anything; like how color isn't "made up" of anything but they both have lasting physical effects.
+*Ansof*: <img src="images/Kandra/Ansof/argsep.png" width="30" height="30">
 
-The "code" of a kandra factor (all the ansofs inside the kandra factor) is called the **"Ansofilya"** (ˈæn.sɔf.ˌɪl.jaː).
+*Ansof Description*: A vertical line with a small circle in the middle
 
-There is another special ansof called the **"Kanket"** (ˈkæn.ˌkeit). It is the first thing you have to write to even create a kandra factor, kanket defines a factor; it's like the border/parameters of the factor. Multiple kankets make up the **"Ansofilya Border"/"Factor Border"**, with a length (number of lines) and width (number of possible ansofs inside a line without spaces) 1 kanket = 1 line and 1 kanket = 1 ansof. You can set the width and length of an ansofilya border but a standard ansofilya border—which composes of 20 lines and 50 ansofs in one line (without spaces, a total of 1,000 kankets)—costs 10 stb; also yes, you can space ansofs and spacing costs 0 stb. Here is the table of an ansofilya border:
+Argument Separator (ArgSep) is a special class ansof. It separates arguments in dependencies; it's the comma symbol (,) in AMU.
 
-| Ansof | Name | Desc | Cost |
-|-------|------|------|------|
-|<img src="images/Kandra/Ansof/kanket.png">|Kanket|Looks like with "Π" connected with a short horitonzal line on the bottom; the line is also present for the second "Π"|0.01 stb (individual)|
+**DepSep**:
 
+*Ansof*: <img src="images/Kandra/Ansof/depsep.png" width="30" height="30">
 
-Another unique thing about Kanket is that it is a force-specific ansof rather than an universal one like all the others. This means you can only create a factor border—hence the factor—inside the force you have stability with or any sub-force below it; you cannot place a factor border inside other higher forces or forces not connected to it.
+*Ansof Description*: uppercase T with the top part being curved
 
-So there is 20 base ansofs, 10 numerical ansofs, 11 operational ansofs, 4 special ansofs, which is a total of 45 ansofs.
+Dependency Separator (DepSep) is a special class ansof. It separates dependencies from eachother.
 
-*(Fun Fact: "Ansof" means "symbol/letter" in combine, "Ansofate" means "word" and "Ansofilya" means "paragraph")*
+#### Universal Roots
 
-### Kandra Manipulation Abstraction Language
+*AMU*: CON
 
-What is Kandra Manipulation Abstraction Language (kmal)? Kmal is a pseudo-programming language made to make writing Ansofilya easier. It's not an actual programming language so you can't execute programs written in kmal inside a computer; it's meant for writing Ansofilya.
+*Ansof*: <img src="images/Kandra/Ansof/con.png" width="30" height="30">
 
-This doesn't mean you don't have to use ansofs—you have to use ansofs when making a factor—kmal is an abstraction layer. With kmal: you can write the code in english first before writing it in ansofilya, experiment on the code—try to make it use the least amount of stability, fix any errors, etc—before adding it to ansofilya; kmal let's you understand what you wrote better than ansofilya.
+*Ansof Description*: Looks like a uppercase N which looks round.
 
-Kmal does not have a compiler which compiles the code into ansofilya, you have to do that yourself; kmal lets you flesh out the code and you could just copy the code into ansofilya; you can also look at it as kmal has a compiler, it's just you are the compiler. Fortunately, writing ansofilya is much easier than binary since binary has two symbols (1 and 0) and there are 44 ansofs; ansofilya is pretty close to actual high-level programming.
+*Syntax*: CON\[n](v) where n is the name of CON and v is the value(s) of CON.
 
-Kandra Manipulation Abstraction Language was made by The Combine. They made it be as close as possible to ansofilya syntax while keeping it largely readable and since ansofilya syntax is relatively simple: the only noticeable change is everything is written in english (or another language) and not ansofs and comments exist; so "compiling" is very easy. Think of kmal as the assembly for ansofs but much easier.
+CON (comes from the word container) is similar to something like a variable in programming. CON contains/stores values with a name given to it (written with other ansofs, their effects will be negated, special classes asides from numbers and mathematical operations are not included) to reference it back again anywhere in the ansofilya. CON is called/referenced by CON\[n]. Assigning COM values after a it has already given values changes its values.
 
-There are many apps out there which runs kmal but the most popular one is called **"RealityEditor"** made by Molven Faz in The Combine. It gives you how much stability it takes to make the factor and also run it, it tells you where you made errors in the code; basically a code editor dedicated for one language but you can't run it.
+CON is however different from a variable in programming, variables can only contain strings (text), integers (numbers), floats (decimals), boolean values (true/false) or null (nothing) while CON can contain almost everything. CON can act as constants, arrays/list, functions, classes, etc given the correct affixes.
 
-There is something called **"KMALIndex"** (also made by Molven). KMALIndex has a list of all natural factors and most of the public artificial ones; most people when they make a public artificial factor publish it to KMALIndex (in kmal of course). KMALIndex also has a list of most if not all the kandra forces.
+---
 
-By learning the syntax of kmal: you will also learn the syntax of ansofilya; so we will learn the syntax of kmal. Anything that applies to kmal applies to ansofilya (until stated otherwise)
+*AMU*: "." (or PERIOD)
 
-Programming languages have comments, comments are written into the program to document code and is ignored by the program. Kmal also has comments, a single line comment has double slashes (//) at the start of a comment (// like this) and a multiple line comment starts with a slash and asterisk (/\*) and ends with a asterisk and slash (\*/) (/\*like this\*/).
+*Ansof*: <img src="images/Kandra/Ansof/period.png" width="30" height="30">
 
-However ansofilya doesn't have comments so it's important to filter out the comments when "compiling".
+*Ansof Description*: Capital X.
 
-Kmal has 4 datatypes: integers (numbers), floats (decimals), boolean (true/false) and null (no value). But what is a datatype? Well, datatype is... A type of data—a type of value a variable can hold—it's pretty useful in programming, same for kmal.
+PERIOD ends the scope of an ansofate; as they are multi-line (although the accurate term is space-separated as anything after the ansof belongs to the ansof's scope until PERIOD). Like the "}" (in "{}") in programming.
 
-Now before we go further, let's talk about IDs. Every kandra force and factor has a unique ID that distinguishes themselves from others. IDs are written in ansof and are generated by kandra but people generally write them in english. IDs follow a structure and can reveal some information about the said force/factor. Here is the ID structure for kandra forces:
+---
+
+*AMU*: WAIT
+
+*Ansof*: <img src="images/Kandra/Ansof/wait.png" width="30" height="30">
+
+*Ansof Description*: triangle.
+
+*Syntax*: WAIT\[s] where s is time in seconds
+
+WAIT stops the factor for the given amount of seconds.
+
+---
+
+*AMU*: LOCAL
+
+*Ansof*: <img src="images/Kandra/Ansof/local.png" width="30" height="30">
+
+*Ansof Description*: Looks like a leaf facing right.
+
+*Syntax*: LOCAL(x, y, z) where x is the x axis, y is the y axis and z is the z axis.
+
+LOCAL localizes the factor's effects instead of the factor affecting everything. The coordinates sets the effect to happen away from the user by the given distance (in meters). By default LOCAL is LOCAL(0, 0, 0); the origin, and the origin is the user.
+
+---
+
+*AMU*: AMP
+
+*Ansof*: <img src="images/Kandra/Ansof/amp.png" width="30" height="30">
+
+*Ansof Description*: A single loop that is faced up.
+
+AMP (from the word amplify) is a passive root that says anything within it's scope is amplified (see [Amplifying A Kandra Factor](#amplifying-a-kandra-factor)). 
+
+---
+
+*AMU*: CALL
+
+*Ansof*: <img src="images/Kandra/Ansof/call.png" width="30" height="30">
+
+*Ansof Description*: A single loop.
+
+*Syntax*: CALL\[i] where i is the ID of a force/factor.
+
+CALL calls a different kandra force or kandra factor (from any kandra force). CALL retrieves data from a kandra factor, that data being all the specified values that has a name—including all CONs—they are called identifiers. Calling a kandra force retrieves all identifiers of every kandra factor inside it.
+
+When two or more factors are called and they both have the same identifier name, then: the identifier of the factor called second will be given "1" at the end of it's name and the number increases by 1 for every other identifiers with the same name.
+
+The ID of a kandra force follows this structure:
 
 > \[fundamental force]\[how many forces down]\[placement]
 
-Let's go over what each means:
+\[fundamental force] means what fundamental force the force lies in. 0 means mass, 1 means energy, 2 means gravity, 3 means space, 4 means time, 5 means electromagnetism, 6 means information.
 
-\[fundamental force]: In the ID, an ansof symbolizes what fundamental force the force lies under. Different ansofs symbolize different fundamental forces. For gravity it's: single loop, for mass it's: circle, for energy it's: cup, for electromagnetism it's: wave n, for space it's: umbrella t, for time it's: cross and for information it's: single up loop. The english symbolization for gravity is: g, for mass is: m, for energy is: e, for electromagnetism is: c, for space is: s, for time is: t and for information is: i.
+\[how many forces down] means how many forces down the kandra factor is; if it's only down by a fundamental force: it's just 0.
 
-\[how many forces down]: This means how many forces down the force is, if it's one force down: it will be 1, two force down then: 2, etc. 0 means the force is directly under the fundamental force.
+\[placement] seems odd but it's relatively straightforward. Every kandra force has a placement, the leftmost force is 0 while every force after is an increment of 1.
 
-\[placement]: placement seems a bit odd here but is relatively straightforward. The most left force has a placement of 0 and anything right of it is an increment by 1. Imagine the number line and put the most left force at 0 and place the other forces in order.
+The ID of a kandra factor follows this structure:
 
-For fundamental force's ID: it's just the ansof symbolization for the fundamental force.
+> \[force ID]ArgSep\[Unique ID]
 
-Now here is the ID structure for kandra factors:
-
-> \[force ID]f\[unique ID]
-
-Let's go over what each means:
-
-\[force ID]: the ID of the force the factor lies in.
-
-f: this means the ID is of a factor, in ansof: the f is a left bracket (which has the short name of F).
-
-\[unique ID]: every factor has a random set of numbers; it can be of single digit, double digits or any number of digits but usually it's double digit.
-
-Now that we know about the IDs, let's know more about the keywords and syntax of kmal.
-
-Before that, note: that different forces have different keywords, functions, reserved variables and other stuff that won't work on other forces, and since there is a ton of forces: I won't be writing the keywords, functions and other stuff for every single one. There is however an universal set of keywords, functions and syntax all forces use, I will be writing those.
-
-Kmal usually writes keywords in SCREAMING CASE as convention but it's case insensitive so someone can write it in lowercase.
-
-But what is a keyword? A keyword is reserved word that does something; like trigger a function, make a variable or function, etc. Now let's look at some:
-
-#### List Of Keywords
-
-- **VAR**:
-
-*Short Name (which means the keyword written in short names of ansofs)*: Q
-
-*Ansofate*: <img src="images/Kandra/Ansof/single_loop.png" width="30" height="30">
-
-*Syntax*: VAR "\[name]" (value)
-
-*Cost*: 1 stb.
-
-*Description*: VAR lets you declare and assign a variable. The name of a variable is written with quotes/stringers; this means a variable name can be anything and can include spaces. Anything that comes after the name is the value. You can just declare a variable like VAR "name" and that will have the value of null (nothing). 
-
-To assign true/false to a variable: the short name of true is LQ and the short name of false is QL.
-
-To use a variable, you have to write it as: v"\[name]" (Q"\[name]" in ansof); the v let's kmal know the name is a variable.
-
-Variable declared outside any functions/classes are global (can be accessed anywhere in the factor) but variables declared inside a function/class is local (can only be accessed by the function/class and anything nested inside it). You can see how to access a variable from a function/class in their respective sections.
-
-Note that two variables cannot share a same name inside a factor. Anything with \[prefix]"\[name]" cannot share the same name.
-
-*(Fun Fact: you name a variable or anything a single space because spaces are technically recognized as an ansof).*
-
-- **CONST**:
-
-*Short Name*: W
-
-*Ansofate*: <img src="images/Kandra/Ansof/triple_loop.png" width="30" height="30">
-
-*Syntax*: CONST "\[name]" (value)
-
-*Cost*: 3 stb.
-
-*Description*: CONST works like a variable except once you assign a value to it: you cannot reassign another value to it (you'd have to change the value where the variable was first assigned). A const variable is called a "constant". Using a constant is same as a variable (v"\[name]").
-
-A constant and variable cannot share the same name aswell.
-
-- **NULL**:
-
-*Short Name*: ZM
-
-*Ansofate*: <img src="images/Kandra/Ansof/straight_z.png" width="30" height="30"><img src="images/Kandra/Ansof/up_straight_z.png" width="30" height="30">
-
-*Cost*: 3 stb.
-
-*Description*: NULL explicitly let's you assign null (nothing) to a variable.
+Every factor has a random set of numbers, that is the factor's unique ID.
 
 ---
 
-- **END**
+*AMU*: SET
 
-*Short Name*: G
+*Ansof*: <img src="images/Kandra/Ansof/set.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/single_up_loop.png" width="30" height="30">
+*Ansof Description*: looks like uppercase pi (Π).
 
-*Syntax*: END (keyword)
-
-*Cost*: 2 stb.
-
-*Description*: END by itself will stop the factor but if a keyword is after it (which usually is) then it ends that keyword. It's used for keywords that contain code, like if or functions.
+SET sets properties of a factor or change the factor into either a special group or restriction (see further down). SET on itself won't do anything so it's a passive root; SET needs affixes to assign properties/change the factor.
 
 ---
 
-- **FUNC**:
+*AMU*: ROTATE
 
-*Short Name*: Y
+*Ansof*: <img src="images/Kandra/Ansof/rotate.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/double_loop.png" width="30" height="30">
+*Ansof Description*: Z with the diagonal line straighten to a vertical and flipped up.
 
-*Syntax*:
+*Syntax*: ROTATE\[s, r] where s is shape and r is radian.
 
-FUNC "\[name]" "(parameter name 1)" "(parameter name 2)"...  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-END FUNC
-
-*Cost*: 2 stb.
-
-*Description*: FUNC lets you create a function of your own. The syntax is largely similar to VAR but as you have might have noticed, there are "(parameter name 1)" "(parameter name 2)". What are parameters? Parameters (also called arguments) are data/value you give to a function for it to work/use. Parameters are separated by spaces.
-
-You use parameters like you use variables inside a function: v"\[parameter name]". To use/call functions, you write it as: f"\[name]" (Y"\[name]" in ansof).
-
-If a function doesn't have any parameter: you don't need to write any values but if a function does have parameters: you have to give a values to them, written like: f"\[name]" \[value 1] \[value 2]... .
-
-To access a variable declared inside a function outside that function, you have to write it as f"\[name]" v"\[name]"
-
-- **RETURN**:
-
-*Short Name*: FD
-
-*Ansofate*: <img src="images/Kandra/Ansof/left_bracket.png" width="30" height="30"><img src="images/Kandra/Ansof/leaf.png" width="30" height="30">
-
-*Cost*: 4 stb.
-
-*Description*: RETURN outputs a result from a function; it returns the data/result from a variable or operation. Functions usually have them; written at the end.
+ROTATE rotates a shape by the given radian.
 
 ---
 
-- **IF**:
+*AMU*: VELOCITY
 
-*Short Name*: HZ
+*Ansof*: <img src="images/Kandra/Ansof/velocity.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/round_h.png" width="30" height="30"><img src="images/Kandra/Ansof/straight_z.png" width="30" height="30">
+*Ansof Description*: a triple loop.
 
-*Syntax*:
+*Syntax*: VELOCITY\[i, s, x, y, z] where i is the identifier, s is speed in km/ks (kilometer per kilo-second), x is the x axis, y is the y axis, z is the z axis in meters.
 
-IF \[condition]  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-END IF
-
-*Cost*: 3 stb.
-
-*Description*: IF runs code inside it if the condition given is true; for example: you have a variable x with the value 2, you write an if statement which says if x is 2, then: x will be 3, since x *is* 2: x will now be 3, if x is anything other than 2: the if statement will not run.
-
-Along with IF is the keyword ELSE.
-
-- **ELSE**:
-
-*Short Name*: OP
-
-*Ansofate*: <img src="images/Kandra/Ansof/circle.png" width="30" height="30"><img src="images/Kandra/Ansof/up_bracket.png" width="30" height="30">
-
-*Syntax*:
-
-IF \[condition]  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-ELSE  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-END IF
-
-*Cost*: 4 stb.
-
-*Description*: if the condition in the IF statement is false: it will run the code in the else statement. You can combine IF and ELSE together to make ELSE IF.
-
-- **ELSE IF**:
-
-*Short Name*: OP HZ
-
-*Ansofate*:<img src="images/Kandra/Ansof/circle.png" width="30" height="30"><img src="images/Kandra/Ansof/up_bracket.png" width="30" height="30">&nbsp;&nbsp;<img src="images/Kandra/Ansof/round_h.png" width="30" height="30"><img src="images/Kandra/Ansof/straight_z.png" width="30" height="30">
-
-*Syntax*:
-
-IF \[condition]  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-ELSE IF \[condition]  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-END IF
-
-*Cost*: 7 stb.
-
-*Description*: if the condition in the IF statement is false: it will run the code in the else if statement *only* if the condition in the else if statement is true. An else statement usually accompanies an if block even with an else if.
-
-There can be multiple else if statements inside an if block.
-
-If a condition is the same in both/multiple statements: the statement that comes first will run (if the condition is met).
+VELOCITY gives an identifier (which doesn't have velocity) velocity. The x, y, z coordinates are where the identifier is going to go, the origin being where the identifier currently is placed (in the real world).
 
 ---
 
-- **WHILE**:
+*AMU*: CONDITION
 
-*Short Name*: EB
+*Ansof*: <img src="images/Kandra/Ansof/condition.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/triple_up_loop.png" width="30" height="30"><img src="images/Kandra/Ansof/double_up_loop.png" width="30" height="30">
+*Ansof Description*: a double loop.
 
-*Syntax*:
+*Syntax*: CONDITION\[c] where c is a written condition
 
-WHILE \[condition]  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-END WHILE
-
-*Cost*: 5 stb.
-
-*Description*: Any code inside a while statement (or called a while loop) will repeat until the condition turns false. Usually the condition updates to turning false; if not: the loop will repeat infinitely; although an infinite loop is not as bad in kandra manipulation compared to actual programming and sometimes can be useful.
-
-Kmal—and by extension ansofilya—doesn't have a for loop, but you can make any loop with a while one.
-
-- **BREAK**:
-
-*Short Name*: X
-
-*Ansofate*: <img src="images/Kandra/Ansof/cross.png" width="30" height="30">
-
-*Cost*: 2 stb
-
-*Description*: BREAK stops a while loop even if the condition is still true. It's usually under an if statement to stop the loop if something happens.
-
-BREAK will break the loop it's in; so if there is another while loop inside a while loop and a BREAK is inside the inner while loop: only the inner while loop will stop.
-
-There is also a modifier for BREAK called ALL.
-
-- **ALL**:
-
-*Short Name*: XR
-
-*Ansofate*: <img src="images/Kandra/Ansof/cross.png" width="30" height="30"><img src="images/Kandra/Ansof/right_bracket.png" width="30" height="30">
-
-*Syntax*: BREAK ALL
-
-*Cost*: 3 stb.
-
-*Description*: BREAK ALL breaks the entire loop, no matter how nested it is.
-
-You can also use the ALL keyword with VAR (VAR ALL) to make a variable global; useful for variables inside functions/classes that need global access.
+CONDITION works similarly to condition/if statements in programming; anything in CONDITION's scope will run if the condition is met. CONDITIONs are a great example to show that dependencies can take more than just values, they can take expressions like CON\[n]≥1.
 
 ---
 
-- **WAIT**:
+*AMU*: AND
 
-*Short Name*: WQ
+*Ansof*: <img src="images/Kandra/Ansof/and.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/triple_loop.png" width="30" height="30"><img src="images/Kandra/Ansof/single_loop.png" width="30" height="30">
+*Ansof Description*: Looks like an upside down lowercase h.
 
-*Syntax*: WAIT \[time in seconds]
+*Syntax*: AND\[a+] where a are arguments. The plus means there can be more than 1 argument.
 
-*Cost*: 4 stb.
-
-*Description*: WAIT stops the factor for a give amount of seconds.
+AND works similar to an and logic gate; AND takes two or more arguments and sees if all of them are true, if even *one* argument turns out false then the entire thing is false. All arguments true in AND = true, if even one argument is false in AND = false.
 
 ---
 
-- **NOT**:
+*AMU*: OR
 
-*Short Name*: F
+*Ansof*: <img src="images/Kandra/Ansof/or.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/left_bracket.png" width="30" height="30">
+*Ansof Description*: Looks like a flipped lowercase h with the right bottom being round. Or an lowercase n and an uppercase J mixed together.
 
-*Cost*: 1 stb
+*Syntax*: OR\[a+] where a are arguments.
 
-*Description*: NOT is a logic gate/operator which inverses the input or in other words: if the input is true: NOT will turn it false and vice versa.
-
-NOT is also added with other logic gates like AND, OR and XOR and with comparative operators like: greater than, less than, equal, etc. Usually when writing a comparative operators with NOT: NOT and the comparative operator doesn't have any spaces between them (this does not apply to NOT with other logic gates).
-
-- **AND**:
-
-*Short Name*: P
-
-*Ansofate*: <img src="images/Kandra/Ansof/up_bracket.png" width="30" height="30">
-
-*Cost*: 2 stb.
-
-*Description*: AND is a logic gate which outputs true if: all the inputs given to it are true; if even one input is false the entire output is false. AND is often paired with NOT (which is NOT AND) to form a nand gate; which outputs false if all the values are true and outputs true if at least one input if false.
-
-- **OR**:
-
-*Short Name*: R
-
-*Ansofate*: <img src="images/Kandra/Ansof/right_bracket.png" width="30" height="30">
-
-*Cost*: 1 stb.
-
-*Description*: OR is a logic gate which outputs true if: at least one input is true; if all inputs are false then OR will output false. OR is often paired with NOT (which is NOT OR) to form a nor gate; which outputs false is at least one input is true and outputs true if all inputs are false.
-
-- **XOR**:
-
-*Short Name*: OR
-
-*Ansofate*: <img src="images/Kandra/Ansof/circle.png" width="30" height="30"><img src="images/Kandra/Ansof/left_bracket.png" width="30" height="30">
-
-*Cost*: 3 stb.
-
-*Description*: XOR is a logic gates which outputs true if: an odd amount of inputs are true. If input A and Input B is both true or false: XOR will output false, if even one input is different, XOR will output true. XOR is often paired with NOT (which is NOT XOR) to form a xnor gate; which outputs false if odd number of inputs are true/false and outputs true if even number of inputs are true/false.
+OR work similar to an or logic gate; OR takes two or more arguments, if at least *one* argument is true then the entire thing is true; sort of an opposite to AND. At least one argument is true in OR = true, all arguments false in OR = false.
 
 ---
 
-- **LIST**:
+*AMU*: RESTRICT
 
-*Short Name*: L
+*Ansof*: <img src="images/Kandra/Ansof/restrict.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/line.png" width="30" height="30">
+*Ansof Description*: Looks like a "]".
 
-*Syntax*: LIST "\[name]" (item 1) (item 2)...
-
-*Cost*: 1 stb.
-
-*Description*: A list is like a variable but it contains multiple values. To use a list, write it like this: l"\[name]" (written as L"\[name]" in ansofilya) This will give you all the values in a list. To select a specific item in a list, write: l"\[name]" \[item position number]. In programming the position number (called the index) of the first item is 0 but in kmal (and ansofilya) it's 1 (if you give 0 in the index: it will give the end item of the list).
-
-You can write lists inside a list with grouper, which would look something like:
-
-LIST "name" ("item 1" "item 2"...) ("item 1" "item 2"...)... . These are called nested lists.
-
-To select an inner list with all it's items, write: l"\[name]" \[list index] which will give all the values inside the inner list. To select an item inside an inner list, write: l"\[name]" \[list index] \[item index].
-
-With LIST, you can perform the operations: ADD, REMOVE, REPLACE.
-
-- **ADD**:
-
-*Short Name*: DT
-
-*Ansofate*: <img src="images/Kandra/Ansof/leaf.png" width="30" height="30"><img src="images/Kandra/Ansof/umbrella_t.png" width="30" height="30">
-
-*Syntax*: ADD LIST l"\[name]" \[item/list] \[index]
-
-*Cost*: 5 stb.
-
-*Description*: ADD LIST adds an item or list to a list. To add an item to a list, write: ADD LIST l"\[name]" \[item] \[index]. This will push the items right of the added item to the right (+1); adding an item at the end won't move any items. An index of 1 means the item will be placed at the start of the list and 0 means the item will be placed at the end of the list.
-
-To add an item inside an inner list, write: ADD LIST l"\[name]" \[item] \[list index] \[item index].
-
-To add a list inside a list, write: ADD LIST l"\[name]" ("item 1" "item 2"...) \[index]. If the list had no inner list: all the items inside it will be grouped into one (if there are items).
-
-- **REMOVE**:
-
-*Short Name*: RT
-
-*Ansofate*: <img src="images/Kandra/Ansof/right_bracket.png" width="30" height="30"><img src="images/Kandra/Ansof/umbrella_t.png" width="30" height="30">
-
-*Syntax*: REMOVE LIST l"\[name]" \[index]
-
-*Cost*: 4 stb.
-
-*Description*: REMOVE LIST removes an item or a list from a list. To remove a item, write: l"\[name]" \[index]. This will push all the items to right to the removed item to the left (-1); again, removing the last item won't move anything. 1 will remove the first item and 0 will remove the last item.
-
-To remove a item from an inner list, write: l"\[name]" \[list index] \[item index]
-
-To remove an inner list, write: l"\[name]" "\[list index]"
-
-- **REPLACE**:
-
-*Short Name*: RP.
-
-*Ansofate*: <img src="images/Kandra/Ansof/right_bracket.png" width="30" height="30"><img src="images/Kandra/Ansof/up_bracket.png" width="30" height="30">
-
-*Syntax*: REPLACE LIST l"\[name]" \[list/item] (index)
-
-*Cost*: 3 stb.
-
-*Description*: REPLACE LIST replaces an item or list. To replace an item, write: l"\[name]" \[item] \[index]; this will replace the item in that index with the new item. 1 means you replace the first item and 0 means you replace the last.
-
-To replace an item from an inner list, write: l"\[name]" \[item] \[list index] \[item index]
-
-To replace an inner list, write: l"\[name]" "\[list]" "\[list index]"
-
-If you don't give an index: it will replace everything inside the list with the given item/list.
+Anything within RESTRICT's scope is an embedded Kandra Restriction (See [Kandra Restrictions](#kandra-restrictions)).
 
 ---
 
-- **CLASS**:
+*AMU*: DEC
 
-*Short Name*: M
+*Ansof*: <img src="images/Kandra/Ansof/dec.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/up_straight_z.png" width="30" height="30">
+*Ansof Description*: Flipped uppercase N or И.
 
-*Syntax*:
+*Syntax*: DEC\[n, d] where n is a whole number and d is a decimal point number
 
-CLASS "\[name]"  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-END CLASS
-
-*Cost*: 2 stb.
-
-*Description*: CLASS let's you create a class of your own. But what is a class? I suggest you study a but about Object-Oriented Programming (OOP) but to explain it simply: in OOP: there are objects; an object is an instance of a class, containing it's own values/data. For this example: think of an object as a car, a car has a color, model, brand, a car can drive, stop, etc. A class is like the blueprint of the car, every car has a color so there is a color field inside the blueprint, every car can drive so there is a function that let's car drive in the blueprint.
-
-Variables inside classes are called properties (in kmal, the name is different in many programming languages) and function inside classes are called methods but they are written the same in kmal/ansofilya.
-
-- **OBJ**:
-
-*Short Name*: O
-
-*Ansofate*: <img src="images/Kandra/Ansof/circle.png" width="30" height="30">
-
-*Syntax*: OBJ "\[name]" c"\[class]" (argument 1) (argument 2)...
-
-*Cost*: 2 stb.
-
-*Description*: OBJ declares an object. The object is assigned a class (blueprint) by c"\[class]" (written as M"\[class]" in ansofilya). You can see (argument 1) (argument 2), what are they? They are a part of something called an constructor; which we will get into shortly.
-
-To use an object, write it as: o"\[name]" (written as O"\[name]" in ansofilya).
-
-To access a property of an object, write it as: o"\[object]" v"\[property]". Accessing a method is the same but v"\[property]" is replaced with f"\[method]".
-
-From here we can fill out the fields, like for car we write:
-
-OBJ "car 1" c"Car"
-
-o"car 1" v"color" "blue"
-
-- **STRUCT**:
-
-*Short Name*: NU 
-
-*Ansofate*:<img src="images/Kandra/Ansof/wave_n.png" width="30" height="30"><img src="images/Kandra/Ansof/cup.png" width="30" height="30">
-
-*Syntax*:
-
-CLASS "\[name]"  
-&nbsp;&nbsp;&nbsp;&nbsp;(code)  
-&nbsp;&nbsp;&nbsp;&nbsp;STRUCT "(parameter 1)" "(parameter 2)"  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(code)  
-&nbsp;&nbsp;&nbsp;&nbsp;END STRUCT  
-&nbsp;&nbsp;&nbsp;&nbsp;(code)  
-END CLASS
-
-(Note you have to add code in at least one of the fields).
-
-*Cost*: 5 stb.
-
-*Description*: STRUCT creates a constructor. A constructor is a special method that is automatically called/ran when an object is made. STRUCT usually has parameters, making it enforce giving data/values to an object or letting you assign data in one line.
-
-A class can have multiple constructors, that is called "constructor overloading". Let's say: a class has two constructors, one with two parameters and the other with one. When you declare an object with that class: you can either give one or two arguments/data (but not more than two).
-
-Let's say: a class has three constructors, one with no parameters, one with one parameter and the other with two parameters. When you declare an object with that class: you can either give no, one or two arguments/data (but not more than two).
-
-Parameters are usually stored in variables inside the constructors for later use because normally: parameters aren't stored. Written like:
-
-CLASS "name"  
-&nbsp;&nbsp;&nbsp;&nbsp;STRUCT "Pname"  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VAR "name" v"Pname"  
-&nbsp;&nbsp;&nbsp;&nbsp;END STRUCT  
-END CLASS
-
-Since parameters are basically variables, they cannot share the same names so a common naming convention for parameters (in constructors) is for the capital letter P to come first before the name. In actual programming: they have the keyword "this" to settle this but kmal (and ansofilya) doesn't have it.
-
-- **INHERIT**:
-
-*Short Name*: LH
-
-*Ansofate*: <img src="images/Kandra/Ansof/line.png" width="30" height="30"><img src="images/Kandra/Ansof/round_h.png" width="30" height="30">
-
-*Syntax*:
-
-CLASS "\[name]" INHERIT c"\[name]"  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-END CLASS
-
-*Cost*: 2 stb.
-
-*Description*: INHERIT lets a class have access to properties and methods of another class.
+DEC (from the word decimal) creates a decimal; the first argument being the whole part and the second being the decimal part.
 
 ---
 
-- **CALL**:
+*AMU*: END
 
-*Short Name*: QQL
+*Ansof*: <img src="images/Kandra/Ansof/end.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/single_loop.png" width="30" height="30"><img src="images/Kandra/Ansof/single_loop.png" width="30" height="30"><img src="images/Kandra/Ansof/line.png" width="30" height="30">
+*Ansof Description*: Looks like an uppercase X with two vertical lines at its ends.
 
-*Syntax*: CALL "\[force ID/factor ID/name]"
-
-*Cost*: 3 stb.
-
-*Description*: CALL can call a kandra force (which the factor isn't in) or a kandra factor (from any kandra force); this is how kandra factors call eachother. But what does call, exactly? Call means to access all the data of a kandra factor/force; a data of a factor means all it's variables, functions, classes, objects or basically anything with an identifier (an element a user gives name to), a data of a force means the data of all the public factors inside it. CALL is usually placed at the top of the factor.
-
-Many artificial factors works like libraries or frameworks (in programming terms) and by calling their ID/name: you can use them inside your own factor.
-
-Let's say you call two factors and the two factors have a variable with the same name, but we know two variables cannot share the same name, so what happens? The variable which belongs to the factor that is called second will have 1 at the end of it's name. If you call three factors that have same variable name: the variable in the second called factor will have 1 in it's name, the variable in the third called factor will have 2 in it's name and the pattern continues. The pattern follows for every other \[prefix]"".
-
-Now let's say you call a force, that force probably has a variable name shared with many factors, so what happens here? That's where the keyword USE comes in.
-
-- **USE**:
-
-*Short Name*: YU
-
-*Ansofate*: <img src="images/Kandra/Ansof/double_loop.png" width="30" height="30"><img src="images/Kandra/Ansof/cup.png" width="30" height="30">
-
-*Syntax*: USE "\[factor ID/name]" \[prefix]"\[name]"
-
-*Cost*: 5 stb.
-
-*Description*: USE let's you select a variable/function/classes/object/etc from a specific factor inside a force. You can also use the USE keyword to import variables/functions/classes/object/etc with the same name; it will follow the previous pattern.
+END ends a scope suddenly/abruptly. END is different from PERIOD as END sits inside the scope and PERIOD only ends the scope while END ends the ansofilya inside the scope. END is often seen with CONDITION to end a scope if something is met; usually with repeatCONDITION to end a loop (see further).
 
 ---
 
-- **SET**:
+*AMU*: USERSELECT
 
-*Short Name*: LE 
+*Ansof*: <img src="images/Kandra/Ansof/userselect.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/line.png" width="30" height="30"><img src="images/Kandra/Ansof/triple_up_loop.png" width="30" height="30">
+*Ansof Description*: A horizontal line with circles at the top and bottom of both ends of the line.
 
-*Cost*: 5 stb.
+*Syntax*: USERSELECT\[c+] where c are CONs.
 
-*Description*: SET sets properties of a factor or turns the factor into something else (usually placed at the top of the factor). With SET, you can do:
-- SET PUBLIC (LE PL, 5+3 stb): Sets the factor public (by default a factor is public so there is no need to write this).
-- SET PRIVATE (LE OT, 5+5 stb): Sets the factor private (we will explore more about public and private factors later).
-- SET NAME "\[name]" (LE NH, 5+4 stb): Sets the name of a factor (written in ansof). If a factor from any kandra force has the name you want to assign your factor: it will follow the identifier numbering pattern (adding a number to the end of it).
-- SET ACTIVATE \[time in seconds] (LE AL, 5+4 stb): Sets the factor activation at the given time. By default: a factor activates in 5 seconds.
-- SET TIME \[time in minutes] (LE TM, 5+5 stb): Sets the run time of a factor. An artificial factor usually runs for 10 minutes.
-- SET GROUP (LE GG, 5+4 stb): Sets the factor to a special group (you'll know more about this in the public vs private factors section)
-- SET RESTRICTION (LE BQ, 5+4 stb): Sets the factor to a Kandra Restriction (we will know more about this in Kandra Restriction).
+USERSELECT lets the user assign or change values to the CON specified in its dependency (MBE).
 
----
+#### Universal Affixes
 
-- **RESTRICT**:
+*AMU*: scope (suffix)
 
-*Short Name*: NA
+*Ansof*: <img src="images/Kandra/Ansof/scope.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/wave_n.png" width="30" height="30"><img src="images/Kandra/Ansof/triangle.png" width="30" height="30">
+*Ansof Description*: Looks like "[".
 
-*Syntax*:
+The scope suffix gives a root that doesn't have a scope, have a scope; usually found with CON to make it a function.
 
-RESTRICT  
-&nbsp;&nbsp;&nbsp;&nbsp;\[code]  
-END RESTRICT
-
-*Cost*: 5 stb.
-
-*Description*: RESTRICT embeds a kandra restriction inside the factor.
+The syntax for CONscope is CONscope\[n](p+) where n is the name and p are the parameters; parameters are like variables that exists inside CONscope and can be assigned values. They don't need the CON ansof when being declared/written in CONscope but needed when they are called inside the CONscope. CONscope is called like a regular CON but arguments can be added; these arguments are just assigning values to the said parameters: CON\[n](a+).
 
 ---
 
-- **LOCAL**:
+*AMU*: const (prefix).
 
-*Short Name*: LLL
+*Ansof*: <img src="images/Kandra/Ansof/const.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/line.png" width="30" height="30"> <img src="images/Kandra/Ansof/line.png" width="30" height="30"> <img src="images/Kandra/Ansof/line.png" width="30" height="30">
+*Ansof Description*: A circle.
 
-*Syntax*: LOCAL (x coordinate) (y coordinate) (z coordinate) \[code]
-
-*Cost*: 3 stb.
-
-*Description*: LOCAL will set the effects of a factor locally so it doesn't affect everything. The optional coordinates is used for setting the effect of the factor away from the user (distance measured in meters). By default the coordinate are 0 and the user is the origin (where the coordinate are all 0).
+The const (from the word constant) prefix makes a root that can be changed be fixed a given value(s), the value(s) of the const root cannot be changed after; usually found with CON to give it a fixed value.
 
 ---
 
-- **DEAMP**:
+*AMU*: multi (suffix)
 
-*Short Name*: GQ
+*Ansof*: <img src="images/Kandra/Ansof/multi.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/single_up_loop.png" width="30" height="30"><img src="images/Kandra/Ansof/single_loop.png" width="30" height="30">
+*Ansof Description*: A triple loop flipped up.
 
-*Syntax*: DEAMP \[number]
+The multi suffix generally makes one thing multiple. Usually, it lets there be multiple instances of the same thing with different values without changing said thing, these instances are called *"objects"*. The multi suffix is usually found with CONscope to make a "class" (in programming terms).
 
-*Cost*: 3 stb.
+The declaration part is the same as CONscope just with multi at the end, so: CONscope-multi. Calling it is a bit different as an to object have to be declared with it but largely similar to CONscope: CON\[n]\[o](a+) where o is the object name; calling and changing the values of an object is the same.
 
-*Description*: When you amplify a factor (we will get to that later): DEAMP decreases the number instead of increasing it.
-
-- **NOAMP**:
-
-*Short Name*: NQ
-
-*Ansofate*: <img src="images/Kandra/Ansof/wave_n.png"><img src="images/Kandra/Ansof/single_loop.png">
-
-*Syntax*: NOAMP \[number]
-
-*Cost*: 3 stb.
-
-*Description*: When you amplify a factor: NOAMP doesn't let the number after it be amplified.
+With END: it ends the entire nested scope; no matter how nested. A normal END only ends the scope it's inside in; if it's in a nested scope: it will only end the nested scope.
 
 ---
 
-- **SHAPE**:
+*AMU*: ! (or "not". Prefix)
 
-*Short Name*: U
+*Ansof*: <img src="images/Kandra/Ansof/not.png" width="30" height="30">
 
-*Ansofate*: <img src="images/Kandra/Ansof/cup.png" width="30" height="30">
+*Ansof Description*: A straight horizontal line.
 
-*Syntax*:
+The not prefix works similar to a not logic gate in programming; not inverses the result of the root. Take the example: !AND\[a, b], a and b is true so AND will give true, but because not is modifying AND: AND gives false. To inverse a expression—say CON\[n]≥1—first put the expression inside a grouper, so: (CON\[n]≥1), then put not before the grouped expression, so: !(CON\[n]≥1) and that's how expressions are used with not.
 
-SHAPE "\[name]"  
-&nbsp;&nbsp;&nbsp;&nbsp;\[x coordinate] \[y coordinate] \[z coordinate] (\[curvature] \[x coordinate] \[y coordinate] \[z coordinate])  
-&nbsp;&nbsp;&nbsp;&nbsp;\[x coordinate] \[y coordinate] \[z coordinate] (\[curvature] \[x coordinate] \[y coordinate] \[z coordinate])  
-...  
-END SHAPE
+With AMP: It decreases the numbers inside its scope instead of increasing it when the factor is amplified.
 
+---
 
-*Cost*: 3 stb.
+*AMU*: repeat (prefix)
 
-*Description*: SHAPE let's you create a shape. To better understand this: visualizing the coordinate plane (or coordinate space) will help. When you first make a SHAPE block: imagine a point starting at the origin (0, 0, 0). Now imagine moving the point 10 units along the x axis, this made a horizontal line of 10 units, you would write this as: 10 0 0.
+*Ansof*: <img src="images/Kandra/Ansof/repeat.png" width="30" height="30">
 
-Now imagine moving the point 10 units along the y axis, this made a vertical line of 10 units on top of the horizontal line, you would write this as: 0 10 0.
+*Ansof Description*: A double loop flipped up.
 
-Now repeat the step 2 times in the opposite direction (so -10) and you made a square!
+*Syntax*: repeatROOT\[c] where c is a condition or a natural number. The dependency comes after all root/affixed root level dependencies.
 
-To make a diagonal line: you need to give data to both the x and y coordinates, so something like 12 20 0 is a diagonal line.
+The repeat prefix repeats a root for an amount of time or until a condition is true. If repeat is given 1 then it will repeat once, if given 2 it will repeat twice and so on. So something like repeatCON\[n]\[5] will repeat 5 times. The repeat prefix is usually found with CONDITION to loop anything within CONDITION's scope. The repeat prefix's dependency replaces CONDITION's dependency.
 
-Additionally, you can make a line curved with the optional curve field. You use radians for the curve. If you put the value 6.283 into the field it will make a full circle as a circle is made of roughly 6.283 radians. The extra x, y and z coordinates dictates where the curve is curved.
+---
 
-You can also add previously defined shapes into one shape by:
+*AMU*: shape (suffix)
 
-SHAPE "\[name]"  
-&nbsp;&nbsp;&nbsp;&nbsp;s"\[name]" \[x coordinate] \[y coordinate] \[z coordinate]  
-&nbsp;&nbsp;&nbsp;&nbsp;s"\[name]" \[x coordinate] \[y coordinate] \[z coordinate]  
-...  
-END SHAPE
+*Ansof*: <img src="images/Kandra/Ansof/shape.png" width="30" height="30">
 
-The shape spawns in the origin and the given coordinates positions the shape. This doesn't mean the previous shapes are deleted or merged into the shape.
+*Ansof Description*: Uppercase Z but the diagonal line is straight.
 
-A unique property of SHAPE—like stringer—the entire shape block costs 3 stb, no matter how big or small.
+The shape suffix is often seen with CON, shape modifies CON into making a shape. This is how a shape is made with CONshape:
 
-You might notice I used unit instead of metric, why? Because shapes are scalable (they can be big or small). After you are done creating a shape: you can set it's size like: s"\[name]" \[size]. Size is measured in meters. Since the shape stays the same as it gets bigger and smaller: the input affects all side (or the sides that keeps the shape same); that's why there is only one input. You can also change each width, length and depth manually by s"\[name]" \[x coordinate] \[y coordinate] \[z coordinate]; so you can either give 1 or 3 inputs to the shape.
+First note that CONshape takes x coordinates, y coordinates, z coordinates and curvature measured in radians, x, y and z don't take meters since a shape can be scaled so they instead take units, which doesn't really mean how big something is but as an comparison between lines.
 
-- **ROTATE**:
+Think of a small dot in the origin. Put 10, 0, 0, 0, this moves the dot 10 units away from the origin. When the dot moves: it draws a line behind it; so a horizontal line is placed. Put -10, 12, 0, 0, this moves the dot -10 units away from its current location and 12 units up; creating a diagonal line. Put 0, -12, 0, DEC\[0, 524], the dot moves back to the origin, making a vertical line with a slight curve due to DEC\[0, 524]. Congrats! You (well not exactly you) made a right triangle with the opposite having a slight curve. This is how all shapes are made.
 
-*Short Name*: XQ
+Calling shapes is the same as calling a variable. Scaling a shape is the same but by just adding the meters in another dependency: CON\[n](m) where m is the scale measured in meters.
 
-*Ansofate*: <img src="images/Kandra/Ansof/cross.png" width="30" height="30"><img src="images/Kandra/Ansof/single_loop.png" width="30" height="30">
+---
 
-*Syntax*: ROTATE s"\[name]" \[radian]
+*AMU*: no (prefix)
 
-*Cost*: 3 stb.
+*Ansof*: <img src="images/Kandra/Ansof/no.png" width="30" height="30">
 
-*Description*: ROTATE rotates a shape by a given radian.
+*Ansof Description*: Looks like N and И merged together.
 
-- **VELOCITY**:
+The no prefix negates the effects of a root/affixed root. Usually seen with AMP to make anything inside it's scope not be amplified (when a factor is amplified).
 
-*Short Name*: YL
+---
 
-*Ansofate*: <img src="images/Kandra/Ansof/double_loop.png width="30" height="30"><img src="images/Kandra/Ansof/line.png width="30" height="30">
+*AMU*: private (suffix)
 
-*Syntax*: VELOCITY \[identifier] [speed in km/h] (x coordinate) (y coordinate) (z coordinate)
+*Ansof*: <img src="images/Kandra/Ansof/private.png" width="30" height="30">
 
-*Cost*: 3 stb.
+*Ansof Description*: An uppercase V with a vertical line in the middle.
 
-*Description*: VELOCITY gives something that doesn't have any velocity, velocity; this includes: objects, functions, shapes and variables. Speed is measured in km/h. The x, y and z coordinates are the direction; measured in meters. The user being 0, 0, 0 (the origin).
+The private suffix is almost always seen with SET. It makes a kandra factor private.
 
-### English In Ansof
+---
 
-When we write names of variables, functions, objects, etc. We have to write them in ansof. But when writing names: we usually write it in english (or another language), but we can't do that in the ansofilya. So: the Combine made a chart mapping the latin (english) alphabet to ansofs; they also did this for other writing scripts but for our purpose: we will only be doing english.
+*AMU*: activate (suffix)
 
-Now you might be asking: there are 20 base ansofs and there are 26 letters in the latin (english) alphabet, how are we going to represent the other six? Using groupers.
+*Ansof*: <img src="images/Kandra/Ansof/activate.png" width="30" height="30">
 
-Here is a chart mapping latin letters to ansofs (using short names):
+*Ansof Description*: An arrow pointing up (↑).
 
-| Letter | Short Name |
-|:------:|:----------:|
-|    a   |      A     |
-|    b   |      B     |
-|    c   |     (8)    |
-|    d   |      D     |
-|    e   |      E     |
-|    f   |      F     |
-|    g   |      G     |
-|    h   |      H     |
-|    i   |     (H)    |
-|    j   |     (B)    |
-|    k   |     (4)    |
-|    l   |      L     |
-|    m   |      M     |
-|    n   |      N     |
-|    o   |      O     |
-|    p   |      P     |
-|    q   |      Q     |
-|    r   |      R     |
-|    s   |     (N)    |
-|    t   |      T     |
-|    u   |      U     |
-|    v   |     (2)    |
-|    w   |      W     |
-|    x   |      X     |
-|    y   |      Y     |
-|    z   |      Z     |
+*Syntax*: SETactivate\[s] where s is time in seconds.
 
+The activate suffix is almost always seen with SET. It sets the activation time for a kandra factor; the default is 5 seconds.
 
-To capitalize letters: use the ansof symbol for exponent before the letter (^H for capital H), for letters that are represented by groupers: write the exponent symbol inside the grouper ((^8) for capital C). Writing numbers and operators are fairly straightforward; use the ansof version of them. Here is an example text of how you write "In the shelf" in ansof (short name): "(^H)N THE (N)HELF"
+---
 
-The Combine have also mapped ansof punctuation and other symbols. Here is the table:
+*AMU*: runtime (suffix)
 
-| Symbol | Short Name |
-|:------:|:----------:|
-|    .   |the decimal ansof (.)|
-|    ,   |     (.)    |
-|    ;   |     (=.)   |
-|    :   |     (=)    |
-|    ?   |     (7)    |
-|    !   |     (M7)   |
-|    (   |     (<)    |
-|    )   |     (>)    |
-|    [   |     (Z<)   |
-|    ]   |     (Z>)   |
-|    {   |     (M<)   |
-|    }   |     (M>)   |
-|    /   |     (3)    |
-|    \   |     (3M)   |
-|    #   |     (HP)   |
-|    _   |     (L)    |
-|— (em-dash)|  (LM)   |
-|– (en-dash)|  (LN)   |
-|    *   |     (A)    |
-|    '   |     (Q)    |
-|    "   |     (DQ)   |
-|    &   |     (AN)   |
-|    @   |     (AD)   |
-|    $   |     (DOL)  |
-|   \|   |     (P)    |
-|    ~   |     (T)    |
-|    `   |     (BT)   |
-|    %   |    (100)   |
+*Ansof*: <img src="images/Kandra/Ansof/runtime.png" width="30" height="30">
 
+*Ansof Description*: Looks like a upside-down left-tilted uppercase V with two rhombus shapes at the ends, the left on being long and the right one being short.
+
+*Syntax*: SETruntime\[s] where s is time in seconds
+
+The runtime suffix is almost always seen with SET. It sets the run time of a factor; the default is 10 minutes.
+
+---
+
+*AMU*: group (suffix)
+
+*Ansof*: <img src="images/Kandra/Ansof/group.png" width="30" height="30">
+
+*Ansof Description*: A single small upside-down loop who's ends extend downwards into vertical lines with diagonal lines at the end of said vertical lines. 
+
+The group suffix is almost always seen with SET. It changes the kandra factor to a special group (see [Public And Private Factors](#public-and-private-factors)).
+
+---
+
+*AMU*: restriction (suffix)
+
+*Ansof*: <img src="images/Kandra/Ansof/restriction.png" width="30" height="30">
+
+*Ansof Description*: Three horizontal curved lines stacked vertically with a vertical straight line in the middle.
+
+The restriction suffix is almost always seen with SET. It changes the kandra factor to a kandra restriction (see [Kandra Restrictions](#kandra-restrictions)).
 
 ### Makespace
 
-When you are creating a factor: stability automatically visualizes what the ansofilya—and the factor border—looks like (you don't have to visualize it yourself), and when you close your eyes: you can fully see the ansofilya; even if someone is unable to visualize things (aphantasia): stability will let you visualize the ansofilya. This is called the **"Makespace"**.
+When someone is making a kandra factor: stability automatically shows the ansofilya (along with the factor border) to them in a 2D space. This visualization is called **"Makespace"**. Makespace is not an actual space but rather just visualization of the ansofilya made by stability. The visualization is the exact same as visualizing in your head, just more vivid; even people with aphantasia (people who cannot visualize in their head) can "see" makespace.
 
-Makespace is not an actual space but rather stability helping you visualize the process of making a factor (yes, stability can do that). Also: the visualization is also vivid. It's noted that the ansofilya (and ansof) is yellow in color.
-
-When you are creating a factor: You can add, delete or do whatever you want with the ansofs without it costing stability. That is called the creating phase and in the creating phase you can edit the ansofilya however you like.
-
-When you decided the ansofilya is done: you can either create it or discard it; both are must be experienced things that comes to the user instinctively once they have stability. Creating a factor makes the factor by taking all of the required stability. Discarding a factor discards the ansofilya in the creating phase and doesn't cost stability.
-
-If you do not have enough stability to create a factor given the ansofilya: it automatically gets discarded.
+When someone starts to creates a kandra factor: they enter **"Makespace Mode"**. In makespace mode: the user can add, delete or replace ansofs without costing any stability (MBE). When the user decides that the ansofilya they made is going to the factor: they can either create the factor—which will cost the amount of ansofs in the factor—or discard it; which will cost no stability (MBE). If the user does not have enough stability to make the factor: it automatically gets discarded.
 
 ### Public And Private Factors
 
-Kandra factors have owners, owners are the people who make made the factor. Owners can decide to make their factors public or private (by SET). All natural factors are public and owned by kandra itself.
+Every kandra factor has owners, and owners can decide whether their kandra factor will be public or private. Owners can do *anything* to their factors; editing the factor, deleting the factor, setting the factor public/private, anything.
 
-Public factors can be viewed, ran, edited and copied by anyone. A factor is public by default.
+All natural factors are public and owned by kandra itself while artificial public factors are owned by their creators. Public factors can be viewed, ran, edited and copied by anyone. When creating a kandra factor: it is public by default.
 
-Private factor can only be viewed, ran, edited and copied by the owner or anyone the owner decides to give access to.
+Private factors on the other hand, can be seen as the opposite to public factors. All private factors are artificial factors; set by SETprivate. Private factors *cannot* be viewed, ran, edited and copied by anyone other than the owner themselves.
 
-An owner can let anyone (souls) have access to their private factor; this is another must be experienced thing that comes to the owner instinctively. An owner can let the person have access to certain parts of a factor while restricting others. These are the things a person can have access to or be restricted from:
-- *(V) Viewability*: being able to view the ansofilya of the factor.
-- *(R) Runability*: being able to run the kandra factor.
-- *(E) Editability*: being able to edit a kandra factor (you also need to have access to viewability for this to be useful).
-- *(C) Copyability*: being able to copy a kandra factor (you also need to have access to viewability and editability for this to be useful).
-- *(A) Administrator*: having full access to the factor; basically a second owner.
+Owners of private factors however can let people (souls) they choose view, run, edit or copy said factor (MBE). The owner can restrict some features of the private factor from the people they choose (MBE). These are the features the owner can restrict or give access to, these being called the **"Private Kandra Factor Accessibility Types" (PKFAT)**:
+- *(V) Viewability*: the access to view the factor.
+- *(R) Runability*: the access to run the factor.
+- *(E) Editability*: the access to edit the factor.
+- *(C) Copyability*: the access to copy the factor.
+- *(A) Administrator*: having owner-level access to the factor.
 
-Again, being able to assign this to a person is a must be experienced thing and comes instinctively. The capital letters in parenthesis is used to write the access parts someone (or a group) has, following the order: V, R, E, C, A; if the person is an administrator: you don't need to write V, R, E or C. When writing them: you don't include spaces; for example: VR means someone can only view and edit the private factor.
+The owner can make groups with types of access and assign the people they choose to them (MBE). The capital names in parenthesis in the PKFAT list are written before a group name (given by owner) based on their PKFAT, in the order of: V, R, E, C, A. If a group is administrator: writing down V, R, E and C are not needed because they are redundant. If you're confused about the group naming thing and how it ties with kandra factors: it's just a convention people use to distinguish different groups; not exactly important.
 
-The owner can also make groups with a type of access and put people inside it. If you guessed making a group is a must be experienced thing: you would be correct. Access parts are written before the group name (if the group has a name); for example: A Group is a group with administrator access.
+Owners can also make *special groups* with SETgroup. Special groups are just normal groups that can automatically choose which people belongs in the group by given conditions. Owners can set a special group to their chosen private factor by CALL\[i] where i is the ID of a special group. Special groups follow the ID structure of a factor.
 
-Owners can also make "special groups" with SET GROUP. Special Groups are groups that have a set of rules that automatically decides who gets inside the group. SET GROUP will turn the factor to a special group. To set a special group for a factor, write: CALL "\[name/ID]"; a special group follows the same ID structure as a factor.
+Owners can pass on ownership to another person of their choice (MBE). A factor can only have one owner.
 
-An owner can pass ownership to another person; this is also a must be experienced thing. From here: anything that is a must be experienced thing will be marked with MBE. Only one person can be owner of a factor.
+Only owners and administrators can delete their kandra factors, this also goes for public factors; this means even public factor can have groups.
 
-Only the owner and administrator can delete a factor (MBE).
+Ownership is stored in the soul so when the owner dies: the factor isn't suddenly owner-less.
 
-Ownership is stored in the soul so when the owner dies: the factor isn't suddenly owner less.
+When someone copies a factor: another instance of that factor is made with the copier being the owner of the copied instance. The cost of copying a factor is the same as creating said factor. When copying private factors: individuals and groups who had access to original private factor can have access to copied versions *unless* the copier removes their access (MBE).
 
-## Factor Hub
+Copied factors have a slightly different ID structure from a regular factor, that being:
 
-Factor Hub is another visualization made by stability like makespace. It's purpose is to let people search public factors/forces and select those factors to view, run, edit and copy (view, run, edit and copy is MBE. Opening Factor Hub is also MBE). Here is how Factor Hub looks like:
+> \[factor ID]ArgSep\[Unique ID]
 
-<img src="images/Kandra/factor_hub.png">
+## FactorIndex
 
-You can see the color of factor hub is yellow while the background is black. The three tab like things at the top with single, double and triple loop is called the "filter"; the first tab (the single loop) one is called the "all filter". You can see a lighter shade of yellow on the first tab, that means the first tab is selected; light yellow means something is selected.
+FactorIndex is another visualization made by stability for users to view, run, edit and copy factors by selecting them. It's basically the AMUIndex for ALS but it can do more than viewing (Note that: opening FactorIndex is also MBE). Here is what FactorIndex looks like:
 
-At the bottom of the filters: you can see a bunch of ansofs written, separated by a yellow lines, these are the factors; specifically the factors you ran/made and private factors you have access too. The first written ansofs are the name of the factor; if a factor name is too long: you can scroll the name to see more (MBE). The written ansof below is the ID of the factor; if a factor doesn't have a name: only it's ID will be shown. Each factor is separated by a yellow horizontal line. You can scroll down to see more factors (MBE), works like regular scrolling. Reaching the end will show nothing and you can't scroll further.
+<img src="images/Kandra/factor_index.png">
 
-Switching to the second tab (double loop, MBE) will show only the factors you ran and switching to the third tab (MBE) will show only the factors you made and private factors you have access to.
+At the top of the image: there are three rows with the numbers 1, 2 and 3. These are *"filters"*, they filter the results. The 1st filter is called the "all filter" because it shows everything.
 
-Above the filters seems to be nothing but that's actually the search bar. You can write ansofs in the search bar (MBE) and it will give you a list of public factors and forces depending on the filter. The first tab shows public factors and forces, the second tab shows public factors and the third tab will show forces.
+Below the filters are columns of factor IDs, these are the factors the user has ran, created/copied and private factors they have access to. Users can scroll further (horizontally) to see more columns of factors (MBE).
 
-Viewing a factor will show the makespace/ansofilya of the factor (MBE).
+The light yellow highlight/fill on the 1st filter means the 1st filter is selected, the light yellow highlight/fill means something is selected; applies to factors aswell.
 
-Copying a public factor will make another instance of a factor and you will be owning that copied instance. However, copying a private factor means you just made a instance of a private factor and the owner of the private factor owns all copied versions. Special groups, groups and individuals who have access to the original private factor will also have access to all copied versions *but* special groups, groups and individuals who have access to a copied version does not have access to all copied versions (they can have access to the copied version of that copied version and all the versions that source to it). You can remove the access of them if you want to.
+Above the filters is a small ">". This is the search bar where the user can search up any public factors or kandra forces (MBE). When not in search: the interface is called **"Home"**. When in search: the interface is called **"Search"**.
 
-We will get more into detail about running and editing.
+In home: the 2nd filter shows all the factors the user had ran and the 3rd filter shows all the factors the user has created/copied and private factors they have access to.
+
+In search: 2nd filter shows all public factors and 3rd filter shows all kandra factors (matching the given input in the search bar).
+
+In viewing a factor: the makespace/ansofilya of the factor shows up.
 
 ## Running A Kandra Factor
 
