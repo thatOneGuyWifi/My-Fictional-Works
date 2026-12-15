@@ -5,27 +5,27 @@ See Tables Of Content in [Kandra-TOC.md](Kandra-TOC.md)
 
 # Introduction
 
-What is Kandra? To simply answer: kandra is a substance of reality that made the **"Empires in Space" (EiS)** Universe.
+What is Kandra? To answer simply: kandra is a substance of reality that made the **"Empires in Space" (EiS)** Universe.
 
-What's Empires in Space? Empires in Space is a fictional universe I made. EiS is basically a collection of stories (and lore) which happens inside the EiS universe/multiverse; it's similar to something like the Marvel Cinematic Universe (MCU) but a better comparison would be history, Empires in Space is sci-fi alt history.
+What's Empires in Space? Empires in Space is a fictional universe I made. EiS is basically a collection of stories (and lore) which happens inside the EiS universe/multiverse; it's similar to something like the Marvel Cinematic Universe (MCU) but a better comparison would be history. Empires in Space is sci-fi alt history.
 
-In EiS: *everything* is made of kandra; everything is kandra, from objects to sentient life, from atoms to the stars, they are all kandra. Think of everything as different expressions of kandra; a human and ant are different expressions of kandra but is still kandra; like how water and ice are different expressions of water but is still water.
+In EiS: *everything* is made of kandra; everything is kandra. From objects to sentient life, from atoms to the stars, they are all kandra. Think of everything as different expressions of kandra; a human and ant are different expressions of kandra but is still kandra; like how water and ice are different expressions of water but is still water.
 
 ## Kandra Forces
 
 Since everything is made out of kandra: kandra is divided into categories called **"Kandra Force(s)"**. A kandra force is a specialized form of kandra which controls/governs a specific aspect of reality/physical concept.
 
-Kandra forces can control something broad as gravity, atoms, velocity or something specific as smart phones; making the number of kandra forces vast. Think of kandra forces as fields of science, in science: different fields specialize in studying different aspects of science—like how chemistry studies how atoms interact with eachother or how biology studies how living beings work—just like that, kandra forces specialize in controlling different aspects of reality/physical concepts.
+Kandra forces can control something broad as gravity, atoms, velocity or something specific as smart phones; making the number of kandra forces vast. Think of kandra forces as fields of science; in science: different fields specialize in studying different aspects of science; like how chemistry studies how atoms interact with eachother or how biology studies how living beings work. Just like that, kandra forces specialize in controlling different aspects of reality/physical concepts.
 
-However, there is a limit to what can be a kandra force—specifically—there are two specifications that can't be a kandra force:
-- Abstract concepts (like love, justice, etc)
-- Concepts that control only one instance of something, a kandra force must control all instances of the concept it controls. The force also must have a significant function, if a force doesn't have one, then: it won't be a kandra force, significance is decided by the force above it so significance is different for every force.
+However, there is a limit to what can be a kandra force. Specifically, there are two specifications that can't be a kandra force:
+- Abstract concepts (like love, justice, etc).
+- Concepts that control only one instance of something, a kandra force must control all instances of the concept it controls. The force also must have a significant function; if a force doesn't have one: it won't be a kandra force. Significance is decided by the force above it so significance is different for every force.
 
 For a kandra force to exist in the present: the concept which it controls also must exist in the present; so if all humans disappears: the kandra force which controls humans disappear.
 
-There is a hierarchical system to kandra forces: enter in **"Sub Kandra Force(s)** or simply **"Sub Force(s)"**. Sub forces are kandra forces that lie under another kandra force, sub forces themselves can have sub forces; for example: the kandra-biology force is a sub force of the kandra-chemistry force, the kandra-biology force also has sub forces of its own like the kandra-mammal force, kandra-bird force and so on.
+There is a hierarchical system to kandra forces: **"Sub Kandra Force(s)** or simply **"Sub Force(s)"**. Sub forces are kandra forces that lie under another kandra force. Sub forces themselves can have sub forces; for example: the kandra-biology force is a sub force of the kandra-chemistry force, the kandra-biology force also has sub forces of its own like the kandra-mammal force, kandra-bird force and so on.
 
-Since every kandra force is from kandra itself: every kandra force is technically a sub kandra force, but the kandra forces that are only sub forces of kandra and not any other sub force are called the **"Fundamental Kandra Force(s)"** or simply **"Fundamental Force(s)"**. Every kandra force branches out from the fundamental forces.
+Since every kandra force is from kandra itself: every kandra force are technically sub forces. However, kandra forces that are only sub forces of kandra and not any other sub force are called the **"Fundamental Kandra Force(s)"** or simply **"Fundamental Force(s)"**. Every kandra force branches out from the fundamental forces.
 
 The fundamental forces are:
 - Kandra-energy force: the kandra force which controls all of energy.
@@ -36,7 +36,7 @@ The fundamental forces are:
 - Kandra-electromagnetic force: the kandra force which controls all of electromagnetism.
 - Kandra-information force: the kandra force which controls all of information.
 
-Now you might say: isn't information an abstract concept? How can it be a fundamental force? The answer to that question is: no, information is not fully abstract and is physical; this is not just a kandra thing but it also applies to our world. First of all, information is always stored in physical matter; you do not find information in the vacuum of space; second of all, heat (energy) is required to delete information; when you permanently delete a file in your computer: the computer uses heat to erase it; if information was abstract: it wouldn't have required energy.
+Now you might say: isn't information an abstract concept? How can it be a fundamental force? The answer to that question is: no, information is not fully abstract and is physical; this is not just a kandra thing but it also applies to our world. First of all: information is always stored in physical matter; you do not find information in the vacuum of space. Second of all: heat (energy) is required to delete information; when you permanently delete a file in your computer: the computer uses heat to erase it; if information was abstract: it wouldn't have required energy.
 
 That's it; every other sub force is derived from these 7 fundamental forces.
 
@@ -44,88 +44,73 @@ That's it; every other sub force is derived from these 7 fundamental forces.
 
 I've said that kandra forces control an aspect of reality/physical concept, but they don't run it; for example: the kandra-gravitational force has the function of gravity under it but it doesn't make gravity work itself. So, what does run the aspects of reality? **"Kandra Factor(s)"**.
 
-Kandra factors are factors (components) of a kandra force, they lie inside their kandra force and runs everything the kandra force controls. Think of kandra forces as runtime environments (an environment where programs can run) and kandra factors as programs that run inside those runtime environments; or to put it more simply: think of kandra forces as capability and kandra factors as the use of said capability.
+Kandra factors are factors (components) of a kandra force. They lie inside their kandra force and runs everything the kandra force controls. Think of kandra forces as runtime environments (an environment where programs can run) and kandra factors as programs that run inside those runtime environments; or to put it more simply: think of kandra forces as capability and kandra factors as the use of said capability.
 
-**"Natural Kandra Factors"** are kandra factors made (and owned) by kandra itself and runs specific to fundamental parts of reality. Natural kandra factors only do one function/job inside their kandra force; for example: mass has gravity and bigger mass = higher gravity lies in two different kandra factors under the kandra-gravitational force.
+**"Natural Kandra Factors"** are kandra factors made by kandra itself and runs specific to fundamental parts of reality. Natural kandra factors only do one function/job inside their kandra force; for example: mass has gravity and bigger mass = higher gravity lies in two different kandra factors under the kandra-gravitational force.
 
 Natural kandra factors constantly run and never stop; if they did: it would cause a ton of complications, like if the kandra factor that runs how electric currents make magnetic field stops: then a bunch of things will go wrong.
 
-Natural kandra factors do one function but some functions need other functions to work, so how do they? The answer to that question is: natural kandra factors can call eachother, when they do: their kandra force takes in the call, sees what kandra factor is being called, retrieves all the data from the called kandra factor and gives it to the caller kandra factor; so kandra forces also work as an interface or API (Application Programming Interface).
+Natural kandra factors do one function but some functions need other functions to work, so how do they? The answer to that question is: natural kandra factors can call eachother. When they do: their kandra force takes in the call, sees what kandra factor is being called, retrieves all the data from the called kandra factor and gives it to the caller kandra factor; so kandra forces also work as an interface or API (Application Programming Interface).
 
-You might be asking: kandra factors needs to call other kandra factors to receive their function (sort of like a library in programming) but how can kandra factors call a kandra factor inside a different kandra force? The answer to that question is: forces can communicate with eachother. The kandra force takes the call function from a kandra factor, sees in what force the kandra factor is, calls that force to give the data of that factor, the force gives the calling force the data from the factor and the force gives the data to the calling factor; so its like an interconnected tree of APIs (kandra forces) or the universe's internet.
+You might be asking: kandra factors needs to call other kandra factors to receive their function (sort of like a library/framework in programming) but how can kandra factors call a kandra factor inside a different kandra force? The answer to that question is: kandra forces can communicate with eachother. When a kandra factor calls a kandra factor from a different force: the kandra force of the caller factor sees what force the called factor is in, calls that force to give the data of that factor, that force gives the calling force the data from the factor and the force gives the data to the calling factor; so its like an interconnected tree of APIs (kandra forces) or the universe's internet.
 
 # Naming A Kandra Force And Kandra Factor
 
 To name a kandra force, follow the format:
 
-> (sub/fundamental) kandra-\[name of the thing it controls] force
-
-(Note that anything in parenthesis () is optional and anything in square brackets [] is required).
+> (sub/fundamental) kandra-*n* force. Where *n* is the name of physical concept the force controls
 
 That's it; it's that simple. Let's take the kandra force that controls gravity: its name is the kandra-gravitational force. Let's take another example: the kandra force which controls chemistry: its name is the kandra-chemical force. Note that sub and fundamental are not usually written.
 
-Kandra force names are synonymous; meaning different words can have the same meaning; For example: kandra-gravitational force can also be written as kandra-gravity force and the kandra-chemical force can also be written as kandra-chemistry force. The name however must be related with the aspect of reality/physical concept it controls.
+Kandra force names are synonymous; meaning different words can have the same meaning. For example: the kandra-gravitational force can also be written as the kandra-gravity force and the kandra-chemical force can also be written as the kandra-chemistry force. The name however must be related with the aspect of reality/physical concept it controls.
 
 To name a kandra factor, follow the format:
 
-> (natural/artificial) kandra factor: <natural: \[brief description of what it does]> <artificial: \[any name the creator gives]>
+> (natural/artificial) kandra factor: *n*. Where *n* is a brief description of the function of the factor if natural or name of the factor if artificial
 
-(Note that the angled brackets <> are like if statements).
-
-Naming a kandra factor is also relatively simple. Let's take the kandra factor which says mass has gravity: its name is kandra factor: mass has gravity. Note that natural and artificial are not usually written. Now you might be confused by the artificial labels; people can make kandra factors? Yes, they can; this will come later.
+Naming a kandra factor is also relatively simple. Let's take the kandra factor which says mass has gravity, its name is: kandra factor: mass has gravity. Note that natural and artificial are not usually written. You might be confused by the artificial labels; people can make kandra factors? Yes, they can; this will come later (or you can see [Creating A Kandra Factor](#creating-a-kandra-factor)).
 
 # Origins And Discovery
 
-Before EiS or any universe existed, there were multiple substance of reality floating around in space; including kandra. This period was called the **"Pre-universal Period"** due to it predating universes.
+Before EiS or any other universe existed, there were multiple substance of reality floating around in space; including kandra. This period was called the **"Pre-Universal Period"** due to it predating universes.
 
-Pre-universal kandra is called **"Kandra Ultimata"** due to it being "whole" at that time.
+Pre-universal kandra is called **"Kandra Ultimeta"** due to it being "whole" at that time.
 
 What I mean by "whole" is kandra did not split. Kandra split? Yes; when kandra made its multiverse: kandra split.
 
-Kandra split itself into different universes; marking the end of the pre-universal period. Each split is a different "personality" of kandra, what that means is each kandra "personality" controls their universe in a different way but the basic structure (kandra forces and kandra factors) is same across most the universes. Also each split can have same the personalities; they don't have to be different.
+Kandra split itself into different universes; marking the end of the pre-universal period. Each split is a different "personality" of kandra. What that means is each kandra "personality" controls their universe in a different way, but the basic structure (kandra forces and kandra factors) is same across most the universes. Also each split can have same the personalities; they don't have to be different.
 
 EiS is the first universe kandra created.
 
-EiS's kandra doesn't interact with the universe unless if a function requires it or when kandra makes a major "glitch" (see [Kandra Can Make Mistakes](#kandra-can-make-mistakes)).
+EiS's kandra doesn't interact with the universe unless if a function requires it or when kandra makes a major "glitch"; we will get to glitches later (or you can see [Kandra Can Make Mistakes](#kandra-can-make-mistakes)).
 
 Other realities "took inspiration" from kandra and made their own multiverse/universe.
 
-Kandra has a rule for how it makes new universes; and a lot of other realities follow this rule aswell. That rule is called **"Enfe Gahivno" (/ɛn.ɸe ɣa.xiβ.nɔ/)**; which means "Forever (Enfe) Growing (Gahivno)". The pronunciation is intimidating but you can just simply call it the "Forever Growing" rule. The name was given by the Combine; the space nation that discovered kandra, the Combine used their language to name the rules; similar to how a lot of names in science comes from Greek or Latin
+Kandra has a rule for how it makes new universes; and a lot of other realities follow this rule aswell. That rule is called **"Enfe Gahivno"** (/ɛn.ɸe ɣa.xiβ.nɔ/)** which means "Forever Growing". The pronunciation is intimidating but you can just simply call it the "Forever Growing" rule or the /ɛn.fe ga.hiv.nɔ/ rule. The name was given by The Combine; the space nation that discovered kandra. The Combine used their language to name the rules; similar to how a lot of names in science comes from Greek or Latin
 
-The rule states that the kandra multiverse is finite in volume but infinite in growth. What does that mean? It means that in any point, the number of universes made by kandra splitting is theoretically countable but this number grows infinitely; meaning universes will keep getting made forever; so kandra will continue to split forever. Kandra makes 10 universes every second.
+The rule states that the kandra multiverse is finite in volume but infinite in growth. What does that mean? It means that in any point: the number of universes made by kandra splitting is theoretically countable but this number grows infinitely; meaning universes will keep getting made forever; so kandra will continue to split forever. Kandra makes 10 universes every second.
 
 You might be wondering: how the hell can kandra do this? Kandra is a substance of reality; it just can.
 
-The Combine is a space-nation in EiS that first discovered kandra. Due to it being the first ever nation to discover kandra and use it (through kandra manipulation; see [Kandra Manipulation](#kandra-manipulation)): it became the strongest space nation in EiS before its collapse.
+The Combine is a space-nation in EiS that first discovered kandra. Due to it being the first ever nation to discover and use kandra (through kandra manipulation; we will get to that later, or you can see [Kandra Manipulation](#kandra-manipulation)): it became the strongest space nation in EiS before its collapse (and after it's revival).
 
 Due to the discovery of kandra: The Combine made "Kandra Physics"; a branch of physics which studies kandra.
 
 *(Fun Fact: I named kandra after the word "chandra"; which means moon in hindi. I just replaced the "ch" with k. This doesn't have any relevance in EiS. The in-universe lore is that: The Combine just named kandra, kandra; without it deriving it from chandra or any other word).*
 
-# Kandra Units
+# Kandra Measurements
 
-Kandra units are units (like distance, time) made my kandra itself. Man-made units like meters, inches, seconds, celsius, fahrenheit, etc are arbitrary. Sure, they might be tied to real life phenomena but there really is no *real* reason for it to tied to *that* phenomenon and not another.
+Kandra has it's own measurement system. It mainly follows a base 10 system like metric (except for radians). It means kandra uses powers of 10 ($10^2$, $10^3$, $10^{-4}$ etc).
 
-It can be argued that kandra units are real units as they are made by kandra itself. And while that is true, in most situations: people still use meter, seconds and other man-made units as they have been widely used long before kandra's discovery and they work just fine. Kandra units are just mainly used in kandra physics.
-
-Now let's look at some kandra units:
-
-- **kud (Kandra Unit Distance)**: kud measures distance, 1 kud = 12 m.
-- **kut (Kandra Unit Time)**: kut measures time, 1 kut = 20 s.
-- **kup (Kandra Unit temPerature)**: kup measures temperature, 1 kup = 10°C.
-- **kum (Kandra Unit Mass)**: kum measures mass, 1 kum = 12 g.
-- **kue (Kandra Unit Energy)**: kue measures energy, 1 kue = $4.32\times 10^{−3}$ J or  0.00432 J.
-- **kuf (Kandra Unit Force)**: kuf measures force (in physics; not kandra force): kuf = $3.6\times 10^{-4}$ N or 0.00036 N.
-
-Kandra units also commonly use scientific notation instead of the metric prefix system (centi, mili, kilo); so something like the 1 km equivalent of kandra unit is written as $1.0\times 10^3$ kud.
+Surprisingly, kandra uses a lot of SI units for its base unit like meters in distance, gram in mass and second in time. Kandra however, doesn't use minutes, hours, days or anything like that for its time. Kandra only uses seconds as the base and base 10 for anything bigger or smaller.
 
 # The Afterlife
 
-In EiS, the afterlife exists; although it's much more different from something like heaven or hell.
+In EiS: the afterlife exists; although it's much more different from something like heaven or hell.
 
-When kandra made EiS, it made two **"semi-worlds**. Semi-worlds are different planes of existence inside a singular universe. The two semi-worlds of EiS are called the **"Inlife"**\—where the living live—and the **"Afterlife"**; where the "dead" live. Both semi-worlds were created at the same time, that being the instant EiS was made.
+When kandra made EiS: it made two **"Semi-Worlds"**. Semi-worlds are different planes of existence inside a singular universe. The two semi-worlds of EiS are called the **"Inlife"**—where the living live—and the **"Afterlife"**; where the "dead" live. Both semi-worlds were created at the same time; that being the instant EiS was made.
 
-The afterlife and inlife share a lot of astronomy and geography of planets to a indistinguishable length; this however doesn't mean the inlife and afterlife are replicas of each-other. When EiS got created: the two semi-worlds started with the same materials with the same conditions; and as time passed: the astronomy of the two became indistinguishably similar, *but* not replicas of each-other.
+The inlife and afterlife shares a lot of astronomy and geographies of planets to a indistinguishable length; however this doesn't mean the inlife and afterlife are replicas of eachother. When EiS got created: the two semi-worlds started with the same materials with the same conditions, and as time passed: the astronomy of the two became indistinguishably similar; *but* not replicas of eachother.
 
 Before I continue, note that all of the information—unless stated otherwise—are not known by the people living in the inlife semi-world as they are not dead.
 
@@ -133,13 +118,13 @@ This section is mostly known by the people of the afterlife. The ironic part is 
 
 ## The Soul And Soulspace
 
-This is the only section the people of inlife mostly know and discovered by The Combine due to kandra manipulation.
+This is the only section the people of the inlife mostly know and discovered by The Combine due to kandra manipulation.
 
-Every life in EiS has something called a **"Kandra Soul"** or simply called **"Soul"**. The soul is a **physical** substance that resides in the entire body; as in it occupies the entire body.
+Every life in EiS has something called a **"Kandra Soul"** or simply **"Soul"**. The soul is a *physical* substance that resides in the entire body; as in it occupies the entire body.
 
-You might be asking: if souls are physical and occupies the entire body, where does organs and everything else reside? To answer that question, you first need to know that souls reside in something called the **"Soulspace"**. Soulspace is a special branch of the afterlife which exists inside the inlife, meant to keep souls of living organisms.
+You might be asking: if souls are physical and occupies the entire body: where does organs and everything else reside? To answer that question, you first need to know that: souls reside in something called the **"Soulspace"**. Soulspace is a special branch of the afterlife which exists inside the inlife, meant to keep souls of living organisms.
 
-Soulspace isn't exactly a single thing like the inlife or the afterlife, it's multiple. When a life is birthed (in the inlife): kandra automatically creates a soul and a soulspace for that soul to reside in for that organism.
+Soulspace isn't exactly a single thing like the inlife or afterlife, it's multiple. When a life is birthed (in the inlife): kandra automatically creates a soul for the organism and a soulspace for the soul to reside in.
 
 The soulspace takes the shape of the soul; which takes the shape of the organism. Every alive soul in the inlife gets their own soulspace so that the soul can live inside it. So each soulspace is unique.
 
@@ -149,91 +134,90 @@ The soul's primary job is to carry the organism to the afterlife when it dies an
 
 On the other hand, the soulspace's job is to anchor the soul with its host so that it doesn't go to the afterlife (otherwise the organism would be dead).
 
-Think of the soul as an organ and the soulspace as the skeleton. Without the skeleton: the organs will move around and touch eachother; which will cause complications; with the skeleton: everything stays stable. The same logic applies here, without the soulspace: the soul goes to afterlife and the organism dies, with the soulspace: it anchors the soul to its host to keep it alive.
+Think of the soul as an organ and the soulspace as the skeleton. Without the skeleton: the organs will move around and touch eachother; which will cause complications. With the skeleton: everything stays stable. The same logic applies here: without the soulspace: the soul goes to afterlife and the organism dies, with the soulspace: it anchors the soul to its host and keeps it alive.
 
-I want to clarify that souls of living beings exists in the soulspace, not in the inlife. When the organism dies: it goes to the afterlife; so *a soul never really exists in the inlife (this isn't entirely true, see [Interacting With The Inlife](#interacting-with-the-inlife) section).
+I want to clarify that souls of living beings exists in the soulspace—a special branch of the afterlife—not in the inlife; so *a soul never really exists in the inlife (this isn't entirely true, we will get to that later, or you can see [Interacting With The Inlife](#interacting-with-the-inlife)).
 
-The soul takes the full appearance (anatomy and modified physiology) of the organism. So the appearance of a human's soul will look exactly like that human and even contain its own version of the human's organs and other biological matter. The physiology is slightly changed so that it doesn't need any materials for living, as souls cannot die (the soul can theoretically not modify the physiology but that would cause unnecessary pain, which the human soul and souls of most species avoids. To clarify: souls in the afterlife still can feel pain, but not from things like hunger or suffocation). The appearance of the soul changes as the organism's appearance change; like updating to the newest version.
+The soul takes the full appearance (anatomy and a modified physiology) of the organism. So the appearance of a human's soul will look exactly like that human and even contain its own version of that human's organs and other biological matter. The physiology is slightly changed so that it doesn't need any materials for living; as souls cannot die (the soul can theoretically not modify the physiology but that would cause unnecessary pain; which the human soul and souls of most species avoids. To clarify: souls in the afterlife can still feel pain, but not from things like hunger or suffocation). The appearance of the soul changes as the organism's appearance change; like updating to the newest version.
 
-The Soulspace takes the shape of its host; as in it only takes the outline of the host. Think of it like your shadow, it only displays your shape; no details or anything. The color of the soulspace is a bright yellow or #f7e013 exactly.
+The Soulspace takes the shape of its host; as in it only takes the outline of the host. Think of it like your shadow; it only displays your shape, no details or anything. The color of the soulspace is a bright yellow or #f7e013 exactly.
 
 The soulspace's appearance changes as the appearance of the organism changes (like the soul).
 
-The inlife believes the soulspace is a special space that contains the soul but doesn't know about the afterlife or semi-worlds.
+The people of the inlife believes that the soulspace is a special space that contains the soul but doesn't know about the afterlife or semi-worlds.
 
 ### How An Organism Dies
 
-For a soul to go to the afterlife (aka "die"), it needs its soulspace to be destroyed. How do you destroy a soulspace? First, you need to know something called a "tuvlum".
+For a soul to go to the afterlife (aka "die"): it needs its soulspace to be destroyed. How does a soulspace get destroyed? First: you need to know something called a **"Tuvlum"**.
 
-Tuvlums are metaphysical organs (or physical organs that exists within the soulspace) that looks tube-like or pipe-like in structure. A tuvlum's job is to maintain the soulspace/keep the soulspace existing. They are connected to the host's soul's organs and the soulspace itself (inside the soulspace).
+Tuvlums are metaphysical organs (physical organs that exists within the soulspace) that looks tube-like/pipe-like in shape. A tuvlum's job is to maintain the soulspace/keep the soulspace existing. They are connected to the host's soul's organs and the soulspace itself (inside the soulspace).
 
-Now you might be asking: if the soul takes up all the space inside the soulspace AND tuvlums exist inside the soulspace aswell, then how do tuvlums exist in the soulspace if the soul takes all the space? That is because tuvlums are **"Afterlife Special Status Substance (ASSS)"**. ASSS are substances in the afterlife that work in exotic ways (see [Afterlife Special Status Substance](#afterlife-special-status-substance) to learn more). Tuvlums phase through all the matter between the organ and soulspace.
+You might be asking: if the tuvlum is connected to the soul's organs: are there holes from the surface to the organ for the tuvlums? If yes: it would also cause major changes to the anatomy and physiology. The answer is: no! Tuvlums phases through biological matter, how? Tuvlums are **"Arkensis Substance" (AS)**. AS are materials in the afterlife that work in exotic ways (we will get to them later, or you can see [Arkensis Substance (AS)](#arkensis-substance-as)).
 
-Tuvlums are connected to the soul's version of the organs. Those organs give some of its energy to their tuvlum to keep it alive and functioning. For humans (and most species): they have 3 tuvlums, each connected to the heart, lungs, and the brain.
+The organs connected to the tuvlums gives some of its energy to the tuvlum, the tuvlum in return passes: its energy to the soulspace to maintain it.
 
-The energy that the tuvlum gains make it able to maintain the soulspace.
+Humans (and most species) have 3-4 tuvlums, one connected to the heart, one connected to the brain, and the other two connected to the lungs (one tuvlum connected to the lung if an organism has a singular lung)
 
 Now that you (hopefully) understand the vital role tuvlums plays in keeping the soulspace alive, let's talk about how someone actually dies now.
 
-When an organ connected to a tuvlum stops working (dies): it no longer is able to give energy to that tuvlum: causing the tuvlum to slowly stop working too. For humans: a tuvlum lasts 7 minutes without their organ before fully stopping themselves.
+When an organ connected to a tuvlum stops working (dies): it's no longer able to give energy to that tuvlum: causing the tuvlum to slowly stop working too. For humans: a tuvlum lasts 7 minutes without their organ before fully stopping themselves.
 
-However, The soulspace doesn't get destroyed because one tuvlum stops working, it needs **all** the tuvlums to stop working to get fully destroyed. So for humans (and most species), they need their heart, brain **AND** lungs to stop working. After all the tuvlums stops working, the soulspace gets destroyed along with the tuvlums (the Syovos, see [The Syovos](#the-syovos)) and the soul goes to the afterlife.
+The soulspace doesn't get destroyed because one tuvlum stops working. The soulspace needs *all* the tuvlums to stop working to get fully destroyed; so for humans (and most species): they need their heart, brain *and* lungs to stop working. After all the tuvlums stops working: the soulspace lasts for an additional 3 minutes before getting fully destroyed along with the tuvlums (and the syovos gets destroyed aswell. We will get to the syovos very shortly, or you can see [The Syovos](#the-syovos)) and the soul goes to the afterlife.
 
-The process of all the tuvlums dying and the soulspace getting destroyed is called **"SoulSpace Death" (SSD)**
+The process of all the tuvlums dying and the soulspace getting destroyed is called **"SoulSpace Death" (SSD)**. SSD takes 63 minutes or 1 hour and 3 minute to complete
 
-The soulspace lasts for 3 more minutes after the tuvlums gets destroyed. So it takes 63 minutes or 1 hour and 3 minutes for SSD to complete.
+Before a soul goes to the afterlife, kandra heals all the injuries of the soul and restarts all the organs and system for the soul to properly work.
 
-Before a soul goes to the afterlife, kandra heals all the injuries of the soul and restarts all the organs and system for soul to properly work.
+When an organism dies: its soul gets teleported to the exact place in the afterlife; for example: if they die in Tokyo, Japan: that soul will get teleported to that exact place in the afterlife's Tokyo, Japan.
 
-When an organism dies: it's soul gets teleported to the exact place in the afterlife; for example: if an they die in Tokyo, Japan, then that soul will get teleported to that exact place in afterlife's Tokyo, Japan.
-
-If the place in the afterlife has solid taking up its space: then the soul is moved until its in space not occupied by any solids. Remember the afterlife and inlife are not the same.
+If the place in the afterlife has solid taking up its space: the soul is moved until it's in a space not occupied by any solids. Remember the afterlife and inlife are not the same.
 
 ### The Syovos
 
-Let's talk about the Syovos. The Syovos is a metaphysical organ (or physical organ that exists within the soulspace) that connects the soul to the brain. It lies in the claustrum area of the brain.
+The syovos is a metaphysical organ (physical organ that exists within the soulspace) that connects the soul to the brain. It lies in the claustrum area of the brain.
 
-The Syovos; like tuvlums; is an ASSS. It also phases through the biological matter in the soul, only being connected to the neurons inside the claustrum.
+The syovos—like tuvlums—is an AS, and also phases through the biological matter in the soul, only being connected to the neurons inside the claustrum.
 
-The Syovos looks like a small; roughly 4 cm; broad wedge like organ which is yellow in color with a complex looking pattern similar to brain wrinkles.
+The syovos looks like a small—roughly 4 cm—broad wedge like organ which is yellow in color with a complex looking pattern similar to brain wrinkles.
 
-The soul acts as the organism's "consciousness" or like the initiator of the organism. When an organism does something; like walk for example; the soul is the one making that decision, the brain then just follows the soul's decision. So when you make a conscious decision: your soul (which is basically you) makes the decision. Unconscious decisions and acts are done by the brain, not the soul.
+The soul acts as the organism's "consciousness" or like the initiator of the organism. When an organism does something—walk for example—the soul is the one making that decision, the brain then just follows the soul's decision. Unconscious decisions and acts are done by the brain; not the soul.
 
 To understand it better, just remember: conscious choice: soul, unconscious choice: brain.
 
-The Syovos acts as the middle man, connecting the brain to the soul and vice versa. The Syovos lies in the claustrum area, connected to its neurons (as previously mentioned). That is where the connection happens between the soul and brain.
+The syovos acts as the middle man, connecting the brain to the soul and vice versa. The connection is taken place in the claustrum area.
 
-When someone goes unconscious, neural activity in the claustrum reduces (that is a real life fact): causing the connection to weaken, making the body unconscious.
+When someone goes unconscious: neural activity in the claustrum reduces (that is a real life fact): causing the connection to weaken; making the body unconscious.
 
 ### Attached Souls And Detached Souls
 
-We have been talking a lot about souls but we haven't gotten to the most important thing: types of souls. We're gonna do that now.
+We have been talking a lot about souls but we haven't gotten to the most important part: types of souls. We're gonna do that now.
 
-There are two types of souls: **attached souls** and **detached souls**. Attached souls are souls which exists inside a soulspace, anchored to an organism. Attached souls never had their soulspace destroyed. Every living person inside the inlife has an attached soul. They are the "alive" souls.
+There are two types of souls: **"Attached Souls"** and **"Detached Souls"**. Attached souls are souls which exists inside a soulspace; anchored to an organism. Attached souls never had their soulspace destroyed. Every living person inside the inlife has an attached soul. They are the "alive" souls.
 
-Detached souls are souls which had their soulspace already destroyed. They are not anchored to any living organism in the inlife, they are the organisms themselves, living in the afterlife. They are the "dead" souls.
+Detached souls are souls which had their soulspace already destroyed; not anchored to any living organism in the inlife but their own organism living in the afterlife. They are the "dead" souls.
 
-Both souls however exist in the afterlife: detached souls live in the afterlife and attached souls live in the soulspace; a branch of the afterlife.
+Both souls however exist in the afterlife; detached souls live in the afterlife and attached souls live in the soulspace; a branch of the afterlife.
 
-Now that you know about attached and detached souls, I'm going to explain a part of the "dying" process. When an organism dies: it doesn't "go" to the afterlife, it transitions into a detached soul and detached souls have the property to teleport to the afterlife when it first turns becomes a detached soul.
+When an organism dies: it doesn't "go" to the afterlife, it transitions into a detached soul and detached souls have the property to teleport to the afterlife when it first becomes a detached soul.
 
-Detached souls cannot become attached souls again (unless if kandra manipulation is used, we'll get to that later).
+Detached souls cannot become attached souls again (unless if kandra manipulation is used).
 
 Inlife people do not know there are attached souls and detached souls.
 
 ### Life Birth And Soul Qualifications
 
-When a life is born in the inlife: kandra makes a new (attached) soul and soulspace for that organism (as discussed). A soul and soulspace is given to the child when it becomes a fetus (this happens somewhere around Week 9 in human pregnancy).
+When a life is born in the inlife: kandra makes a new (attached) soul and soulspace for that organism (as discussed). A soul and soulspace is given to a child when it becomes a fetus (this happens somewhere around Week 9 in human pregnancy).
 
-When life is born in the afterlife (yes, they can do that): the modified physiology creates a soul. The soul itself is the organism in the afterlife so no soulspace is created. When the embryo first forms: a soul is not made, instead a **"Pseudo-soul"** is made. Pseudo-souls are not exactly souls, they are killable (unlike souls). They are disposable souls that are either killed or matured into actual souls. A Pseudo-soul becomes an actual soul when the embryo becomes an actual soul when it becomes a fetus.
+When life is born in the afterlife (yes, they can do that): the modified physiology creates a soul. The soul itself is the organism in the afterlife so no soulspace is created. When the embryo first forms: a soul is not made, instead a **"Pseudo-Soul"** is made. Pseudo-souls (as the name suggests) are not exactly souls, they are killable (unlike souls). They are disposable souls that are either killed or matured into actual souls. A pseudo-soul becomes an actual soul when the embryo becomes a fetus.
 
-You know that every life in EiS has an soul, infact for something to be considered living: they need a soul (this definition of life is only in the afterlife since inlife people don't know). But you might be asking: What classifies for something to have a soul (or for kandra to give something a soul)? To answer that, you need to know there are multiple requirements to get a soul and something needs to meet at least one of the requirements. These requirements are:
+You know that every life in EiS has an soul. Infact, for something to be considered living: they need a soul. But you might be asking: what classifies for something to have a soul (or for kandra to give something a soul)? To answer that: you need to know there are multiple requirements to get a soul and something needs to meet at least one of the requirements. These requirements are:
+- Have sentience (in any way)
 - Be produced in a reproductive process and reach the fetus/biologically mature stage.
 - Have emotions (in any way).
 - Express the desire to live (in any way).
 - Be able to make choices independent of anything (agency).
 
-Due to this, sentient/sapient robots have souls.
+Due to this: sentient/sapient robots have souls.
 
 Clones (at first) do not get souls. Kandra can recognize when something is made to replicate an already existing individual (that has a soul). Instead, clones get pseudo-souls (with a soulspace if in the inlife).
 
@@ -241,9 +225,9 @@ If a clone diverges enough to be its own individual (have different belief, opin
 
 ### Edge Cases
 
-If somehow the soulspace gets destroyed without destroying the tuvlums or the tuvlums stop functioning/get destroyed but the organism's organs function: then the organism enters a "soul dead" state, where their bodies are technically functional but their bodies don't move or do anything, like in a comatose state.
+If somehow the soulspace gets destroyed without destroying the tuvlums or the tuvlums stop functioning/get destroyed but the organism's organs function: the organism enters a "soul dead" state, where their bodies are technically functional but their bodies don't move or do anything, like in a comatose state.
 
-This happens because as previously said, the soul is the consciousness/initiator of the body, without it, the organism is unconscious until the soul connects with the Syovos (the Syovos by then is also destroyed as it needs to soulspace to exist).
+This happens because as previously said, the soul is the consciousness/initiator of the body; without it: the organism is unconscious until the soul connects with the syovos (the syovos by then is also destroyed as it needs the soulspace to exist).
 
 If somehow the appearance of a soul changes but the organism doesn't: the soul will then forcibly change back to the organism's appearance (this can only be stopped by kandra manipulation). The same goes for soulspace.
 
@@ -1146,7 +1130,7 @@ When an invading soul is out of the soulspace, they return to their original siz
 
 If there are multiple souls and one invading souls get kicked out/leaves: the other souls inside the soulspace slightly increase in size and the kicked out/left soul returns to their original size.
 
-## Afterlife Special Status Substance
+## Arkensis Substance (AS)
 
 Afterlife Special Status Substance (ASSS); as the name states; are substances in the afterlife semi-world which behaves exotically; different from how normal matter behaves.
 

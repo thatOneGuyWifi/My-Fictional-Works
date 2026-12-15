@@ -8,7 +8,7 @@
 
 # [Origins And Discovery](Kandra.md#origins-and-discovery)
 
-[Kandra Units](Kandra.md#kandra-units)
+# [Kandra Measurements](Kandra.md#kandra-measurements)
 
 # [The Afterlife](Kandra.md#the-afterlife)
 
@@ -56,7 +56,7 @@
 
 ### [Multiple Invading Souls](Kandra.md#multiple-invading-souls)
 
-## [Afterlife Special Status Substance](Kandra.md#afterlife-special-status-substance)
+## [Arkensis Substance (AS)](Kandra.md#arkensis-substance-as)
 
 ### [List Of ASSS](Kandra.md#list-of-asss)
 
