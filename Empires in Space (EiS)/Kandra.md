@@ -246,7 +246,7 @@ IIP (as the name states) is the power a detached soul has to interact with the i
 The IIP is divided into 3 types:
 - **"touchability Inlife Interaction Power" (tIIP)**: This type refers to being able to touch inlife objects/organisms (without it phasing through them) and get touched by inlife objects/organisms.
 - **"audible Inlife Interaction Power" (aIIP)**: This type refers to being able to make sound waves in the inlife; thus being heard by other inlife organisms.
-- **"visual Inlife Interaction Power" (vIIP)**: This type refers to the inlife light reflecting against detached souls; making them visible to other inlife organisms (inlife light does reflect detached souls but the reflection gets stuck in the afterlife).
+- **"visual Inlife Interaction Power" (vIIP)**: This type refers to the inlife light reflecting against detached souls; making them visible to other inlife organisms (detached souls emit light when in the inlife; seen by other detached souls).
 
 The values of tIIP, aIIP and vIIP are all in seconds, meaning 10 tIIP = 10 seconds of being able to touch inlife objects before going on cooldown. Cooldowns of tIIP, aIIP and vIIP (which I will be calling the collective as IIP) lasts for 864 kilo-seconds or 10 days.
 
@@ -307,63 +307,61 @@ For example: if one has 28 tIIP in their hands, 18 tIIP in their face and 64 tII
 
 If there is too much IIP values: it can also be written as:
 
-> v₁v₂v₃...wₙ where v is IIP value and w is tge end IIP value
+> v₁v₂v₃...wₙ where v is IIP value and w is the end IIP value
 
 #### Inlife Contact Expansion (ICE)
 
-What is Inlife Contact Expansion (ICE)? ICE is an additional way to increase your IIPE by being in contact with inlife objects and phenomena.
+What is Inlife Contact Expansion (ICE)? ICE is an additional way to increase IIPE by being in contact with inlife objects and phenomena.
 
-- For tIIP, that means: you need to touch inlife objects.
-- For aIIP, that means: you need make "sound" in the inlife with your body.
-- For vIIP, that means: you need to be covered in light.
+- For tIIP, that means: need to touch inlife objects.
+- For aIIP, that means: need make "sounds" in the inlife with the body.
+- For vIIP, that means: need to be covered in light.
 
 That is a simplified and summarized version of what ICE means for tIIP, aIIP and vIIP. Here is a much detailed version of that:
 
-(Before you continue, note that you need to activate your that type's IIP Expander for ICE to take effect.)
+(Before you continue, note that one needs to activate that type's IIP Expander for ICE to take effect.)
 
 ##### For tIIP
 
-When a detached soul goes to the inlife and touches a inlife object: their tIIPE increases, keep touching the inlife object and tIIPE continues to increase. The more covered a detached soul is in an inlife object: the more tIIPE will be gained.
+When a detached soul goes to the inlife and touches a inlife object: their tIIPE increases. Keep touching the inlife object and tIIPE continues to increase. The more covered a detached soul is in an inlife object: the more tIIPE will be gained.
 
-However, if an inlife object is touched for too long; around 4 minutes; then: the object will give less tIIPE until ICE gives 0 tIIPE; so you cannot cheese it. After 10 minutes of not touching the inlife object, the restriction on the object will be lifted. This is called **"ICE Restriction"**, ICE Restriction also exists in aIIP and vIIP. tIIPE reduces by 1 every 20 seconds after ICE Restriction
+However, if the detached souls touches an inlife object for more than 4 minutes: (tIIP) ICE will reduce tIIPE by 1 every 20 seconds until tIIPE from ICE reaches 0. After 10 minutes of not touching any inlife matter: the restriction will be lifted. This is called **"ICE Restriction"**; also existing in aIIP and vIIP.
 
-The amount of coverage an inlife object is covering the concentrated area (or entire body) is called the **point** and the concentrated area itself is called the **"concentrated area"** for SIIPC or **"entire area"** for EBIIP. This goes same for aIIPE and vIIPE.
+The amount of coverage an inlife object is covering the concentrated area (or entire body) is called the * **"Point"** and the concentrated area itself is called the **"Concentrated Area"** for SIIPC and **"Entire Area"** for EBIIP.
 
-The point here gives you tIIPE by the mass of the point (how much the inlife object is covering the concentrated/entire area), measured in centigram (cg); so if the point is 8 cg: it will give 8 tIIPE.
+The point gives one tIIPE by the mass of the point (how much the inlife object is covering the concentrated/entire area), measured in centigram (cg); so if the point is 8 cg: it will give 8 tIIPE.
 
-There is something called the **"distance penalty rule"** which dictates how much tIIPE you get from the point in more distant areas.
+There is something called the **"Distance Penalty Rule"** which dictates how much tIIPE is gained from the point in more distant areas.
 
-The distance penalty rule states that: the areas that are x cm away from the point will get -x tIIPE/lose x tIIP; so if the area is 3 cm away from the point and the point gives 13 tIIPE: then that area will receive 13-3 tIIPE or 10 tIIPE. Areas that are much farther that they get negative numbers get 0 tIIPE from ICE. The area covered by the point and the area >1 cm away from the point gets the amount of tIIPE the point gives; so if the point gives 13 tIIPE: the area covered in the point and the area >1 cm away from the point gets 13 tIIPE.
-
-The distance penalty rule applies for aIIP and vIIP aswell.
+The distance penalty rule states that: the areas that are x cm away from the point will get -x tIIPE/lose x tIIP; so if the area is 3 cm away from the point and the point gives 13 tIIPE: that area will receive 13-3=10 tIIPE. Areas that that get negative numbers get 0 tIIPE from ICE. The distance penalty rule applies for aIIP and vIIP aswell.
 
 ##### For aIIP
 
-When a detached soul goes to the inlife and makes "sound" by hitting a inlife object: their aIIPE increases, keep "hitting" the inlife object and aIIPE continues to increase. The more loud the sound is: the more aIIPE will be gained.
+When a detached soul goes to the inlife and makes "sound" by hitting a inlife object: their aIIPE increases. Keep "hitting" the inlife object and aIIPE continues to increase. The more loud the sound is: the more aIIPE will be gained.
 
-A detached soul won't actually hit the object or make sound but the act of hitting the object (while aIIP Expander is active) gives aIIPE.
+A detached soul can't actually hit the object or make sound in the inlife but the act of hitting the object (while aIIP Expander is active) gives aIIPE.
 
-ICE Restriction also applies for aIIPE: hit the same object again and again for around 4 minutes and aIIPE will reduce to 0 (-1 aIIPE every 20 seconds).
+ICE Restriction also applies for aIIPE: make sound for around 4 minutes and aIIPE from ICE will reduce by 1 every 20 seconds until to 0. The restriction lifting after 10 minutes of not making sound.
 
-The area where you hit the inlife object with your concentrated area/entire area is the **point** here.
+The area which hits the inlife object with concentrated area/entire area is the *point* here.
 
-The point gives you aIIPE by the amount of of sound it would make in myriapascal (myPa). So if the "hitting" sound makes 120,000 Pa: it would be 12 myPa, which means the point gives 12 aIIPE.
+The point gives aIIPE by the amount of sound it makes in myriaPascal (myPa); so if the "hitting sound makes 120,000 Pa (which is 12 myPa): the point gives 12 aIIPE.
 
-(myria was previously a official prefix in the metric system represents 10⁴ (10,000. The SI intentionally dropped but since I need it for this, I'm using it again. This isn't in-universe lore, this is what actually happened irl).
+(myria was previously an official prefix in the metric system. Representing 10⁴ \[10,000]. The SI intentionally dropped it but since I need it: I'm using it again. This isn't in-universe lore; this is what actually happened in real life).
 
-The distance penalty rule applies to aIIPE too. The area farther from the point get less aIIPE by x cm away.
+The distance penalty rule applies to aIIPE too; the area farther from the point gets less aIIPE by x cm away.
 
 ##### For vIIP
 
-When a detached soul goes to the inlife and stands in a bright area (like the outside during the day): their entire body is covered in light and vIIPE increases, keeping being in the area and vIIPE continues increasing.
+When a detached soul goes to the inlife and stands in a bright area (like the outside during the day): their entire body is covered in light and vIIPE increases. Keep being covered in light and vIIPE continues to increase.
 
-ICE Restriction also applies here: if the same light is covering the body (or part of a body); around 4 minutes; then vIIPE from ICE gets reduced by 1 every 20 seconds until it hits 0. Being reusable after 10 minutes of not being contacted by the light.
+ICE Restriction also applies here: if the same light is covering the body (or part of a body) for around 4 minutes: vIIPE from ICE gets reduced by 1 every 20 seconds until it hits 0. The restriction lifting after 10 minutes of not being in light.
 
-The area that is covered by inlife light is the **point** here.
+The area that is covered by inlife light is the *point* here.
 
-The point gives you vIIPE by how big the point is, measured in cm². So if the point is 8 cm²: the point will give 8 vIIPE
+The point gives you vIIPE by how big the point is, measured in cm²; so if the point is 8 cm²: the point will give 8 vIIPE.
 
-The distance penalty rule also applies here: areas farther from point gets less vIIPE by x cm away from the point.
+The distance penalty rule also applies here: areas farther from the point gets less vIIPE by x cm away from the point.
 
 #### Formulas (IIP)
 
