@@ -166,7 +166,7 @@ The soulspace doesn't get destroyed because one tuvlum stops working. The soulsp
 
 The process of all the tuvlums dying and the soulspace getting destroyed is called **"SoulSpace Death" (SSD)**. SSD takes 63 minutes or 1 hour and 3 minute to complete
 
-Before a soul goes to the afterlife, kandra heals all the injuries of the soul and restarts all the organs and system for the soul to properly work.
+Before a soul goes to the afterlife, kandra heals all the injuries of the soul and restarts all the organs and system for the soul to properly work. Also: kandra reverts the soul back to its most biologically fit and mature state/prime biological state (based on species; typically the age 25 for humans) when it enters the afterlife. The soul will age until it becomes old enough (varies by species). After the soul becomes old enough: it again reverts back to its prime biological state and the cycle continues.
 
 When an organism dies: its soul gets teleported to the exact place in the afterlife; for example: if they die in Tokyo, Japan: that soul will get teleported to that exact place in the afterlife's Tokyo, Japan.
 
@@ -231,139 +231,83 @@ This happens because as previously said, the soul is the consciousness/initiator
 
 If somehow the appearance of a soul changes but the organism doesn't: the soul will then forcibly change back to the organism's appearance (this can only be stopped by kandra manipulation). The same goes for soulspace.
 
-## Willpower (wp)
-
-Detached souls can change their appearance and physiology using something called **"willpower" (wp).**
-
-Willpower here means the desire to do something, and willpower is measured in wp. That means the higher wp you have, the higher the desire you have to do that thing.
-
-Willpower can only be used to change the appearance of your soul IF you are a detached soul and even that is limited. So wp only measures your willpower over your desire to change your appearance; wp doesn't measure your willpower of anything else.
-
-wp uses the metric system. Almost every measurement system here uses the metric system (except for IIP).
-
-These are the things willpower can change:
-- Change the color of your outer appearance. You can even do designs.
-- Change the style and length of your hair.
-- Change yourself into being something more youthful or something older (if you want to).
-- Reduce the amount of fat inside your body (you can't get back the reduced fat from wp, and reduction stops when essential fat is reached).
-- Increase/Decrease your height.
-
-These are the only things you can change with willpower.
-
-To achieve an appearance change: you need to have enough wp; usually 12 kwp is enough for a full body change. Then you just need to want it, and your appearance should automatically change.
-
-To increase your wp, you need to increase your desire over changing your appearance. This is much easier said than done, there are **LEVELS** to this, you need to ACTUALLY want it.
-
 ## Interacting With The Inlife
 
-Detached souls can travel/teleport to the two semi-worlds. When they do travel to the inlife: they don't follow the rules of gravity, so they can fly, they also can't touch any objects, so everything goes through them (this only applies for the inlife, not the afterlife).
+Detached souls can travel/teleport to the inlife (and to the afterlife aswell). Souls are afterlife beings and that fact does not change even after teleporting to the inlife, and the two semi-worlds do not interact with eachother. What that means is: when a detached soul is in the afterlife: they are not affected by gravity, they cannot touch anything in the inlife, they cannot be seen nor heard nor felt by anyone or thing in the inlife. *Detached souls can only see, hear and travel around the inlife (by teleporting).
 
-Why does this happen? Because: the two semi-worlds don't interact with eachother; causing any object—living organisms or inanimate objects—to not interact with the inlife world; the same is true for inlife objects in the afterlife (if an inlife object somehow enters the afterlife).
+Detached souls teleport to the inlife's counterpart of the afterlife location they are currently in; it's basically the reverse of dying and teleporting to the afterlife's counterpart of the inlife location. The same thing happens when a detached soul teleports back to the afterlife; to the afterlife's counterpart of the inlife location.
 
-Just like how when an organism dies, it teleports to that exact location in the afterlife: the same thing can be said for when a detached soul teleports between two semi-worlds.
+If you are wondering how detached souls can teleport between the two semi-worlds: they just can. It's like trying to explain the feeling of your arm moving to someone who never had arms; they can't fully know unless they themselves have one, same thing here.
 
-For example: when a detached soul in afterlife's Kolkata, India teleports to the inlife: it teleports to inlife's Kolkata, India.
+I've said that detached souls cannot interact with the inlife but that isn't fully true. Detached souls actually *can* interact with the inlife, just not *right away*. They need **"Inlife Interaction Power" (IIP)"** to interact with the inlife.
 
-For a detached soul to teleport to the inlife (or if a detached soul in the inlife wants to go back to the afterlife): the soul just have to simply want it.
-
-A detached soul cannot interact with the inlife **right away**, they need something called the **"Inlife Interaction Power" (IIP)**.
-
-IIP (as the name states) is the power a detached soul has to interact with the inlife semi-world. The higher the IIP, the more power a detached soul has over interacting with the inlife semi-world.
+IIP (as the name states) is the power a detached soul has to interact with the inlife semi-world. The higher the IIP: the more power a detached soul has over interacting with the inlife semi-world.
 
 The IIP is divided into 3 types:
 - **"touchability Inlife Interaction Power" (tIIP)**: This type refers to being able to touch inlife objects/organisms (without it phasing through them) and get touched by inlife objects/organisms.
 - **"audible Inlife Interaction Power" (aIIP)**: This type refers to being able to make sound waves in the inlife; thus being heard by other inlife organisms.
-- **"visual Inlife Interaction Power" (vIIP)**: This type refers to the inlife light reflecting against detached souls; making them visible to other inlife organisms (Since souls don't automatically interact with inlife light: souls emit light that is only visible to them and other souls [the same goes for sounds] in the inlife. The soulspace does this too.)
+- **"visual Inlife Interaction Power" (vIIP)**: This type refers to the inlife light reflecting against detached souls; making them visible to other inlife organisms (inlife light does reflect detached souls but the reflection gets stuck in the afterlife).
 
-The values of tIIP, aIIP and vIIP are all in seconds, meaning 10 tIIP = 10 seconds of being able to touch inlife objects before going on cooldown. This cooldown lasts for 240 hours or 10 days; this applies for aIIP and vIIP aswell.
+The values of tIIP, aIIP and vIIP are all in seconds, meaning 10 tIIP = 10 seconds of being able to touch inlife objects before going on cooldown. Cooldowns of tIIP, aIIP and vIIP (which I will be calling the collective as IIP) lasts for 864 kilo-seconds or 10 days.
 
-Let's say you have 25 aIIP and let's say you use 10 of your aIIP; you now have 15 aIIP. You don't use your remaining aIIP and wait for 10 days to get 25 aIIP; which will give you a total of 40 aIIP. **BUT**, the cooldown doesn't work like that. If you have 15 aIIP: you will receive the difference between the total amount of aIIP you would gain and the amount of aIIP you have after 10 days (25 - 15 = 10, 10 + 15 = 25). The same applies for tIIP and vIIP.
+Let's say someone has 25 aIIP and they use 10 of their aIIP; leaving them with 15 aIIP. They don't use their remaining aIIP and wait for 10 days to get back their 25 aIIP; which will give them a total of 40 aIIP. *But*, the cooldown system doesn't work like that. If someone has 15 aIIP: they will receive the difference between the
+total amount of aIIP they would gain with the amount of aIIP they have after 10 days (25-15=10, 10+15=25). The same applies for tIIP and vIIP. This ensures that someone gets the exact amount of IIP trained for and not more.
 
-That ensures you get the exact amount of IIP you trained and not more than you trained to have.
+The IIP value follows this naming structure:
 
-For example: you have 40 aIIP, you use 13 aIIP and you don't use it for 10 days. After the 10 days, you will get +27 aIIP after the cooldown because 13 + 27 = 40.
+> TtAaVv IIP where T is tIIP value, A is aIIP value and V is vIIP value
 
-When tIIP, aIIP or vIIP reaches 493: the cooldown will no longer be in effect and you will be able to use the type you got 493 on fully; without any cooldown.
+So, something like 49t8a12v IIP means they have: 49 tIIP, 8 aIIP and 12 vIIP.
 
-The IIP value follows this structure:
+### How To Train IIP
 
-> [your tIIP value]t[your aIIP value]a[your vIIP value]v IIP
+Detached souls have something called an **"IIP Expander"**. What is an IIP Expander? An IIP Expander is the thing which increases—well—IIP. IIP Expander is divided into tIIP Expander, aIIP Expander and vIIP Expander: increasing tIIP, aIIP and vIIP respectively.
 
-So, something like 49t8a12v IIP means you have 49 tIIP, 8 aIIP and 12 vIIP.
+But what is an IIP Expander *exactly*? An IIP Expander is a property of a soul which affects another property of a soul: IIP Expansion (IIPE. We will get to that later). IIPE also affects another property of a soul: IIP (IIP Expander, IIPE and IIP is divided into tIIP, aIIP and vIIP so it's actually 9 properties).
 
-### How To Train Your IIP
+Detached souls can feel an IIP Expander when they focus on it, attached souls cannot as they are anchored to an organism.
 
-Detached souls have something called an "IIP Expander". What is an IIP Expander? An IIP Expander is the thing which increases your; well; IIP. IIP Expander is divided into tIIP Expander, aIIP Expander and vIIP Expander: increasing tIIP, aIIP and vIIP respectively.
+This feeling cannot be and the focusing part cannot be fully described with words; it must be felt/experienced. It's like trying to describe a feeling you never felt, you can't.
 
-But what is an IIP Expander; exactly? An IIP Expander is a property of a soul which affects another property of a soul: IIP Expansion (IIPE. I will get to what that is later), IIPE also affects another property of a soul: IIP; the thing that let you interact with the inlife semi-world (IIP Expander, IIPE and IIP is divided into tIIP, aIIP and vIIP so it's actually 9 properties).
+Each type of IIP Expander feels different from eachother (Note: they don't feel painful or pleasurable, they simply feel neutral). Detached souls can only focus on one type of IIP Expander at a time.
 
-Detached souls can feel an IIP Expander. Attached souls cannot feel them as they are anchored to an organism.
+Once a detached soul feels an IIP Expander: they can then try to "push"/expand it, this is how IIP is trained/gained. The more one expand their IIP Expander: the better their IIP Expander will get at giving IIPE (more IIPE per second). How a soul expands their IIP Expander must be experienced; not describable, you cannot describe how you move your arm to someone who doesn't have one. From now on: I will be marking/tagging anything that is a must be experienced thing with "(MBE)" as you will see them a lot.
 
-This feeling cannot be described with words; it must be felt/experienced. It's like trying to describe a feeling you never felt, you can't never truly know how it feels until you feel it yourself. Infact, that is literally what this is; you can't know how it feels unless you feel it yourself, which isn't exactly possible since this is a fictional work.
-
-Each type of IIP Expander feels different; tIIP Expander, aIIP Expander and vIIP Expander all feels completely different (Note: they don't feel painful or pleasurable, they simply feel neutral).
-
-Note that detached souls don't always feel IIP Expanders, they only feel them when they focus on them.
-
-Detached souls can only feel one type of IIP Expander at a time.
-
-Once a detached soul feels an IIP Expander: they can then try to "push"/expand it, this is the main way to to train your IIP. The more you expand your IIP Expander: the better your IIP Expander will get to giving IIPE. Again, how a soul expands an IIP Expander must be experienced; not describable. You cannot describe how you move your arm to someone who doesn't have one.
-
-Think of expanding your IIP Expander as exercising a muscle: when you exercise your muscle (expand your IIP Expander): the quality and strength of your muscle increases (the better that IIP Expander gets at producing IIPE).
-
-Now you might be asking: How do you exercise a property? Think of it as another feeling, feeling A; feeling an IIP Expander; let you detect that IIP Expander, feeling A now let you do feeling B; expanding your IIP Expander; which gives you IIPE (which in turn gives you IIP) and also improves your IIP Expander (Note: expanding different types of IIP Expanders feel different like feeling an IIP Expander. They are also neutral in feeling).
-
-What does improving your IIP Expander mean exactly? What that means is how much IIPE you gain in a second from expanding your IIP Expander; an improved IIP Expander produces more IIPE in a second than a normal one.
-
-IIP Expander is measured in ex (**ex**pander); it uses the metric system. For tIIP Expander: it is tex (**t**IIP **ex**pander), for aIIP Expander: it is aex (**a**IIP **ex**pander) and for vIIP Expander: it is vex (**v**IIP **ex**pander). More ex: more improved IIP Expander.
-
-The more ex: the more intense the IIP Expander feels when you feel and expand it (you can choose to use less ex when you have more, there is no benefit to it but is an option).
+IIP Expander is measured in ex (**ex**pander); it uses the metric system. For tIIP Expander: it is tex (**t**IIP **ex**pander), for aIIP Expander: it is aex (**a**IIP **ex**pander) and for vIIP Expander: it is vex (**v**IIP **ex**pander). More ex: more improved IIP Expander. Also, the more ex: the more intense the IIP Expander feels when one feels and expands it (one can choose to use less ex when they have more, there is no benefit to it but is an option).
 
 #### IIP Expander Training
 
-Now, how do you actually improve/train your IIP Expander? To train it: you simply need to continue expanding your IIP. Every 3 and a half minutes your IIP Expander improves, increasing your ex by 1.
+Every 3 and a half minutes: IIP Expander improves, increasing ex by 1.
 
-There are also two additional factors that helps with IIP Expander training. **"Interaction willpower (Iwp)"** and **"body relaxation level" (brl)**.
+**"Body Relaxation Level" (brl)** is an additional factor that helps with IIP Expander training.
 
-Similar to willpower, Iwp measures your willpower over interacting with the inlife semi-world. The more Iwp you have: the more ex increases. You can increase your Iwp similarly to how you increase your wp.
+brl is a measurement of the body's relaxation. Simply put: the more relaxed one's body is: the more ex will be gained, the less relaxed one's body is: the less ex will be gained.
 
-brl measures your body relaxation. Simply put, the more relaxed your body is: the more ex you will gain, the less relaxed your body is: the less ex you will gain.
+0 brl means one's body is in a neutral state; not under any stress but neither relaxed. 0 brl doesn't effect ex at all. The body is never truly "neutral" so 0 brl actually means the "baseline state" of one's body.
 
-0 brl means your body is in a neutral state; not under any stress but neither relaxed. 0 brl doesn't effect your ex at all. Your body is never truly "neutral" so 0 brl actually means the "baseline state" of your body.
+\[positive] brl (+brl) means that: the body is in a relaxed state. The theoretical limit of +brl is: 100 brl; anything above 100 brl means the body literally stops working, and souls cannot die.
 
-[positive] brl means your body is in a relaxed state; the higher [positive] brl: the more relaxed. [positive] brl positively affect your ex; the more [positive] brl: the more ex you get. The theoretical limit of [positive] brl is 100 brl. Anything above 100 brl means your body literally stops working; and souls cannot die.
+\[negative] brl (-brl) is the exact opposite of +brl. -brl means the body is under stress. The theoretical limit of -brl is: -200 brl; anything below -200 and the body enters cardiac arrest or stroke.
 
-[negative] brl is the exact opposite of [positive] brl. [negative] brl means your body is under stress. And as you guessed it, the more [negative] brl: the less ex you get. The theoretical limit of [negative] brl is -200 brl. Anything below -200 and your body enters cardiac arrest or stroke.
+Now let's understand what is IIP Expansion (IIPE). IIPE—like IIP Expander—is another property of a soul which directly affects IIP by increasing it. IIP Expander increases IIPE and IIPE increases IIP. 208 kIIPE (kilo-IIPE) = 1 IIP. This ensures getting IIP is much harder.
 
-Now let me explain what is IIP Expansion (IIPE). IIPE, like IIP Expander is another property of a soul which directly affects IIP by increasing it. IIP Expander increases IIPE and IIPE increases IIP.
+Instead of using IIP Expander for the entire body, one can concentrate their IIP into a specific part(s) of their body. This is called **"Selective Inlife Interaction Power Concentration" (SIIPC)**, using IIP Expander for the entire body is called **"Entire Body Inlife Interaction Power" (EBIIP)**. Using SIIPC in multiple areas is called **"Multiple SIIPC"**.
 
-IIPE increases IIP differently than IIP Expander increases IIPE. Instead of increasing IIP every second like IIP Expander: an amount of IIPE = 1 IIP, that amount is 208 kIIPE (kilo IIPE) = 1 IIP.
+What is the benefit and cost of SIIPC? The less mass concentrate on: the more IIPE will be gained. The cost being the IIPE will only apply to that concentrated area; not anywhere else.
 
-IIPE ensures getting IIP is much harder.
+To get the total IIPE: you'll need to divide the amount of ex one has with the amount of mass being concentrated; whether that be SIIPC or EBIIP.
 
-The amount of IIPE you get depends on something called the **"Selective Inlife Interaction Power Concentration" (SIIPC)**.
+When writing the value of an IIP but multiple SIIPC has been used: how is that written? It is written as:
 
-IIP Expander can be concentrated into a single body part instead of doing it to the entire body, expanding your IIP Expander to your entire body is called **"Entire Body Inlife Interaction Power" (EBIIP)**. You can also concentrate your IIP Expander into multiple areas, that is multiple SIIPC.
+> v₁v₂v₃... Where v is IIP value
 
-An example: concentrating your IIP Expander to your hand is SIIPC, doing it for both of your hands is multiple SIIPC. IIP will only increase in the concentrated areas
+Add a subscript number at the end of the value to indicate that is a separate value.
 
-What is the benefit of SIIPC? The less mass you concentrate on: the more IIPE you will get in that area than if that area was in a larger area or in EBIIP.
+For example: if one has 28 tIIP in their hands, 18 tIIP in their face and 64 tIIP in their feet: it is written as: tIIP=28₁18₂64₃
 
-An example: There are two detached souls, I'll name them DeSoA and DeSoB. They have 10 seconds to get tIIPE. DeSoA concentrates his tIIPE Expander into his knee while DeSoB concentrates his tIIP Expander into **both** of his knees. After the 10 seconds ended, DeSoA gets more tIIPE than DeSoB simply because one knee has less mass than two knees.
+If there is too much IIP values: it can also be written as:
 
-To get the total IIPE: you'll need to divide the amount of ex you have with the amount of mass you are concentrating; whether that be SIIPC or EBIIP.
-
-Now in multiple SIIPC, since different areas might have different IIP values, how would you express that? You do this:
-
-> [IIP Value #1]₁[IIP Value #2]₂[IIP Value #3]₃...
-
-You add the values with a subscript number at the end to indicate that is a separate value.
-
-For example: if you have 28 tIIP in your hands, 18 tIIP in your face and 64 tIIP in your feet: you will write it as: tIIP = 28₁18₂64₃
-
-If there is too much IIP values: you can also write it as:
-
-> [IIP Value #1]₁[IIP Value #2]₂[IIP Value #3]₃...[End IIP Value]ₙ
+> v₁v₂v₃...wₙ where v is IIP value and w is tge end IIP value
 
 #### Inlife Contact Expansion (ICE)
 

@@ -20,11 +20,9 @@
 
 ### [Edge Cases](Kandra.md#edge-cases)
 
-## [Willpower (wp)](Kandra.md#willpower-wp)
-
 ## [Interacting With The Inlife](Kandra.md#interacting-with-the-inlife)
 
-### [How To Train Your IIP](Kandra.md#how-to-train-your-iip)
+### [How To Train IIP](Kandra.md#how-to-train-iip)
 
 #### [IIP Expander Training](Kandra.md#iip-expander-training)
 
