@@ -38,15 +38,15 @@
 
 ## [Possession](Kandra.md#possession)
 
-### [E-SSPCAS](Kandra.md#e-sspcas)
+### [External SoulSpace Possession Counter Action System (E-SSPCAS)](Kandra.md#external-soulspace-possession-counter-action-system-e-sspcas)
 
-### [I-SSPCAS](Kandra.md#i-sspcas)
+### [Internal SoulSpace Possession Counter Action System (I-SSPCAS)](Kandra.md#internal-soulspace-possession-counter-action-system-i-sspcas)
 
-#### [Defence PCA Cells](Kandra.md#defence-pca-cells)
+#### [Defense PCA Cells](Kandra.md#defence-pca-cells)
 
 #### [Offense PCA Cells](Kandra.md#offense-pca-cells)
 
-#### [Others (I-SSPCAS)](Kandra.md#others-i-sspcas)
+### [Others (SSPCAS)](Kandra.md#others-sspcas)
 
 ### [Possession Power Index (PPI)](Kandra.md#possession-power-index-ppi)
 

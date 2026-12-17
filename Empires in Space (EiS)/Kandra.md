@@ -273,11 +273,11 @@ Each type of IIP Expander feels different from eachother (Note: they don't feel 
 
 Once a detached soul feels an IIP Expander: they can then try to "push"/expand it, this is how IIP is trained/gained. The more one expand their IIP Expander: the better their IIP Expander will get at giving IIPE (more IIPE per second). How a soul expands their IIP Expander must be experienced; not describable, you cannot describe how you move your arm to someone who doesn't have one. From now on: I will be marking/tagging anything that is a must be experienced thing with "(MBE)" as you will see them a lot.
 
-IIP Expander is measured in ex (**ex**pander); it uses the metric system. For tIIP Expander: it is tex (**t**IIP **ex**pander), for aIIP Expander: it is aex (**a**IIP **ex**pander) and for vIIP Expander: it is vex (**v**IIP **ex**pander). More ex: more improved IIP Expander. Also, the more ex: the more intense the IIP Expander feels when one feels and expands it (one can choose to use less ex when they have more, there is no benefit to it but is an option).
+IIP Expander is measured in ex (**ex**pander); it uses the metric system. For tIIP Expander: it is tex (**t**IIP **ex**pander), for aIIP Expander: it is aex (**a**IIP **ex**pander) and for vIIP Expander: it is vex (**v**IIP **ex**pander). More ex: more improved IIP Expander. Also, the more ex: the more intense the IIP Expander feels when one feels and expands it (one can choose to use less ex when they have more, there is no benefit to it but is an option, MBE).
 
 #### IIP Expander Training
 
-Every 3 and a half minutes: IIP Expander improves, increasing ex by 1.
+Every 18 deca-seconds (3 minutes): IIP Expander improves, increasing ex by 1.
 
 **"Body Relaxation Level" (brl)** is an additional factor that helps with IIP Expander training.
 
@@ -365,10 +365,10 @@ The distance penalty rule also applies here: areas farther from the point gets l
 
 #### Formulas (IIP)
 
-Here is the formula which calculates how much IIPE is gained from single SIIPC/EBIIP:
+There is a formula which calculates how much IIPE is gained from single SIIPC/EBIIP. The formula is:
 
 ```math
-E=\frac{X}{M}+max\left(0, \begin{cases}
+E=\frac{X}{M}+max\left(0,\begin{cases}
   P+\frac{P\times (P+1)}{2} & P\leq A \\
   P+\frac{(P+(P-A))\times (A+1)}{2} & P>A
 \end{cases}\right)
@@ -384,36 +384,29 @@ M (Mass) means the total area of the concentrated/entire area, measured in grams
 
 This is the main part of the formula; what someone absolutely needs for IIPE. As you can see: the main formula is much simpler than the ICE formula; it's only division.
 
-Note that if $\frac{X}{M} = 0$: E=0. ICE's formula won't be in effect.
+Note that if $\frac{X}{M}=0$: E=0. ICE's formula won't be in effect.
 
 *ICE Formula (Bonus Formula):*
 
-P (Point) means how much IIPE the point will give you, measured in cg, myPa or cm².
+P (Point) means how much IIPE the point will give, measured in cg, myPa or cm².
 
-A (Area) means the area of your concentrated area (or height for EBIIP), measured in cm² or cm.
+A (Area) means the area of the concentrated area (or height for EBIIP), measured in cm² or cm.
 
-The max() function prevents the formula reaching a negative number by picking 0 if PCL:ICE(P, A) outputs a negative number. This is because ICE is a bonus; it should only positively impact the formula or not impact it at all, not negatively impact it.
+So, the ICE part is way more complicated than the main part despite it being an additional part. But the part isn't as complicated as you think.
 
-What the ICE() function does is calculate the ICE formula from the given variables.
+The max(0, \[ICE formula]) prevents the ICE part giving negative numbers because either ICE has 0 or a positive effect; not a negative one.
 
-*What ICE Does*:
+Let's see closely on what the ICE part is doing:
 
-ICE checks if P is lesser than or equal to A OR if P is greater than A (technically it just runs the else statement if the if statement is false).
+Firstly: it checks if: P≤A or P>A. This distinction is here because sometimes for *only* aIIP: P gives more than the available A; so it's only here for aIIP.
 
-Once it checks which is true: it runs the code inside that statement.
+If P≤A:
 
-If statement #1 is true:
-
-Then it executes and outputs the $P + \frac{P \times (P + 1)}{2}$ formula
-
-What the formula does is do P - 0 (point), P - 0 (>1 cm region), P - 1, P - 2, P - 3 ... P - P then add all solutions together, but the formula does this in a much faster way.
+What this formula basically does is subtracts P by every cm individually until it reaches 0 and adds the solution of every subtraction together. That looks like: P+(P-0)+(P-1)+(P-2)+(P-3)+...+(P-P); the (P-0) is the >1 cm area. This formula does that must faster.
 
 Let's explain why:
 
-Let's take P as 8.
-
-What we need to do is add one 8 and another 8 because the first 8 is the IIPE from the point and the second 8 is the area >1 cm away from the point. Otherwise written as P + (P - 0) + (P - 1) + (P - 2) + (P - 3) + ... + (P - P). Let me write a table for you to understand it better:
-
+Let P=8.
 
 | Distance | Value |
 |----------|-------|
@@ -426,13 +419,11 @@ What we need to do is add one 8 and another 8 because the first 8 is the IIPE fr
 | 5 cm | 3 IIPE |
 | 6 cm | 2 IIPE |
 | 7 cm | 1 IIPE |
-| 8 cm | 0 IIPE (ignored) |
+| 8 cm | 0 IIPE |
 
+Which is 8+8+7+6+5+4+3+2+1+0=44. It can be done like this but it takes time.
 
-
-Which would be 8+8+7+6+5+4+3+2+1 = 44. Now you can do it like this but it takes time.
-
-Another way to do this is by pairing the numbers from opposite ends.
+Another way to do this is by pairing the numbers from opposite ends (ignoring 0).
 
 | Pair No.| Pair | Sum |
 |---------|------|-----|
@@ -441,34 +432,26 @@ Another way to do this is by pairing the numbers from opposite ends.
 | 3 | 6 + 3 = | 9 |
 | 4 | 5 + 4 = | 9 |
 
+So there are four pairs. We multiply the number of pairs with the sum and add P, which would be 4×9+8=>36+8=44.
 
-So there are four pairs. We can multiply the number of pairs with the sum and add P. Which would be 4 × 9 + 8 = 36 + 8 = 44.
-
-The formula uses the pair method and does this much faster.
+This is somewhat faster but it still takes time. The formula uses the pair method and does it much faster than both methods.
 
 $\frac{P}{2}$  gets the number of pairs and $P + 1$ gets the sum. Combine them and you get:
 
-$\frac{P}{2} \times (P + 1)$ simplified to $\frac{P \times (P + 1)}{2}$
+$\frac{P}{2}\times (P+1)$ simplified to $\frac{P\times (P+1)}{2}$
 
-This does the pair method MUCH faster. But wait! This would just give us 36; which is not the answer. We need to add P again to finish to formula, which makes the final formula:
+Finally: we need to add P at the front to account for the point itself; otherwise this gives us 36 which isn't correct. Making the final formula:
 
-$P + \frac{P \times (P + 1)}{2}$
+$P+\frac{P\times (P+1)}{2}$
 ***
 
-If statement #2 is true:
+If P>A:
 
-Then it executes and outputs the $P + \frac{(P + (P - A)) × (A + 1)}{2}$ formula
+So the formula is similar to P≤A with the difference being the end is (P-A) instead of (P-P).
 
-This statement can only activate for aIIPE because the point cannot take up more space than the concentrated/entire area in tIIPE and vIIPE. But aIIPE's point is different because myPa can be more than the concentrated/entire area.
+As again, doing that takes time but the formula does it faster, let's explain why:
 
-What the formula does is do P - 0 (point), P - 0 (>1 cm region), P - 1, P - 2, P - 3 ... P - [area of concentrated/entire area] then add all solutions together, but the formula does this in a much faster way.
-
-Let's explain why:
-
-Let's take P as 800 and A as 25.
-
-What we need to do is add all the values between 800 and 25. Otherwise written as P + (P - 0) + (P - 1) + (P - 2) + (P - 3) + ... + (P - 25). Let me write a table for you to understand it better:
-
+Let P=800 and A=25.
 
 | Distance | Value |
 |----------|-------|
@@ -500,11 +483,9 @@ What we need to do is add all the values between 800 and 25. Otherwise written a
 | 24 cm | 776 aIIPE |
 | 25 cm | 775 aIIPE|
 
+Which is 800+800+799+798+797+796+795+794+793+792+791+790+789+788+787+786+785+784+783+782+781+780+779+778+777+776+775=21,275. Now you can probably see how long this gets doing it like this; which the formula solves by a great margin.
 
-Which is 800+800+799+798+797+796+795+794+793+792+791+790+789+788+787+786+785+784+783+782+781+780+779+778+777+776+775 = 21,275. Now you can do it like this, but this takes a **considerable** amount of time. Something the formula solves by a great margin.
-
-We can again use the pair method. You can find the end number with P - A (800 - 25 = 775) for the opposite.
-
+We can again use the pair method. You can find the end number with P-A (800-25=775) for the opposite.
 
 | Pair No.| Pair | Sum |
 |---------|------|-----|
@@ -522,189 +503,172 @@ We can again use the pair method. You can find the end number with P - A (800 - 
 |12 | 789 + 786 = | 1,575 |
 |13 | 788 + 787 = | 1,575 |
 
+So number of pairs × sum + P. 13×1,575=>20,475+800=21,275. This also takes time and the formula solves that.
 
-So number of pairs × sum + P. 13 × 1,575 = 20,475 + 800 = 21,275. As you can see: this also takes a considerable amount of time, which again, the formula solves by a huge margin.
+$\frac{A+1}{2}$ gets the number of pairs and $P+(P−A)$ gets the sum. Combine them and you get:
 
-$\frac{A + 1}{2}$ gets the number of pairs and $P + (P − A)$ gets the sum. Combine them and you get:
+$\frac{A+1}{2}\times P+(P-A)$ simplified to $\frac{(A+1)\times (P+(P-A))}{2}$ or $\frac{(P+(P-A))\times (A+1)}{2}$
 
-$\frac{A + 1}{2} \times P + (P - A)$ simplified to $\frac{(A + 1) \times (P + (P - A))}{2}$ or $\frac{(P + (P - A)) \times (A + 1)}{2}$
+Finally: we need to add P at the front to account for the point itself; otherwise this gives us 20,475 which isn't correct. Making the final formula:
 
-This does the pair method MUCH faster. But wait! This would just give us 20,475, which is not the answer. We need to add P again to finish the formula, which makes the final formula:
-
-$P + \frac{(P + (P - A)) × (A + 1)}{2}$
+$P+\frac{(P+(P-A))\times (A+1)}{2}$
 ***
 
 Let's do some examples:
 
-*Example #1*:
+*Example #1 (ICE Formula not active)*:
 
-Plug in X as 1 ktex (kilo tex), M as 50 g, P as 0 cg, and A as 30 cm.
+Let X=1 ktex (kilo-tex), M=50 g, P=0 cg and A=30 cm².
 
-> Convert to required unit for variable: 1 ktex = 1000 tex.  
-> $\frac{1000}{50} = 20$  
-> ICE outputs undefined (since the formula becomes $0 + \frac{0 \times (0+1)}{2}$ and 0 can't be divided).  
-> max outputs 0 (undefined = 0).  
-> 20 + 0 = 20.  
+> Convert to required unit: 1 ktex=1000 tex  
+> $\frac{1000}{50}=20$  
+> max outputs 0  
+> 20 + 0 = 20  
 
 **Answer:** 20 tIIPE.
 
-*Example #2*:
+*Example #2 (P≤A)*:
 
-Plug in X as 800 vex, M as 80 g, P as 16 cm² and A as 30 cm².
+Let X=800 vex, M=80 g, P=16 cm² and A=30 cm².
 
-> $\frac{800}{80} = 10$  
-> ICE executes if statement #1. $16 + \frac{16 \times (16 + 1)}{2} = 152$.  
-> ICE outputs 152.  
-> max outputs 152.  
-> 10 + 152 = 162.  
+> $\frac{800}{80}=10$  
+> $16+\frac{16\times (16+1)}{2}=152$  
+> max outputs 152  
+> 10+152=162  
 
 **Answer**: 162 vIIPE.
 
-*Example #3*:
+*Example #3 (P>A)*:
 
-Plug in X as 450 aex, M as 30 g, P as 90 myPa and A as 20 cm².
+Let X=450 aex, M=30 g, P=90 myPa and A=20 cm².
 
-> $\frac{450}{30} = 15$  
-> ICE executes if statement #2 (else statement). $90 + \frac{(90 + (90 - 20)) \times (20 + 1)}{2} = 1,770$.  
-> ICE outputs 1,770.  
-> max outputs 1,770.  
-> 15 + 1,770 = 1,785.  
+> $\frac{450}{30}=15$  
+> $90+\frac{(90+(90-20))\times (20+1)}{2}=1,770$  
+> max outputs 1,770  
+> 15+1,770=1,785  
 
 **Answer**: 1,785 aIIPE or 1.785 kaIIPE.
 
-*Example #4*:
+*Example #4 (E=0)*:
 
-Plug in X as 0 tex, M as 50 g, P as 15 cg and A as 20 cm.
+X=0 tex, M=50 g, P=15 cg and A=20 cm.
 
-> EXIT exits the formula because X = 0.
+> Since X=0: the entire formula is canceled
 
 **Answer**: 0 tIIPE.
 
 ***
 
-I've also made another formula to calculate how much ex you can get from training. This one is much simpler than the formula for IIPE. The formula is:
+There is a formula that calculates how much ex is gained from training. This is much simpler than the formula IIPE. The formula is:
 
-$X = max \left(0, \frac{T}{3.5} + W + B \right)$
+$X=max\left(0,\frac{T}{18}+B\right)$
 
-Yep, it's that simple. Here: X means the total ex gained from training, measured in tex, aex or vex. T means the time you much time you spent expanding your IIP Expander, measured in minutes. W means the amount of Iwp you have. B means the amount of brl you have.
+Yep, it's that simple. Here: X means the total ex gained from training, measured in tex, aex or vex. T means the time spent on expanding an IIP Expander, measured in ds (deca-second). B means the amount of brl one has.
 
-T is being divided by 3.5 because Every 3 and a half minute: you get 1 ex.
+T is being divided by 18 because every 18 deca-seconds (3 minutes): 1 ex is gained.
 
-max(0,) prevent X being from being a negative number, since you can't get negative ex.
+The max() function prevent X being a negative number, since one can't get negative ex.
 
 Let's do some examples:
 
 *Example #1*:
 
-Plug in T as 9.5 m, W as 9 Iwp and B as 25 brl.
+Let T=54.5 ds and B=25 brl.
 
-> $\frac{9.5}{3.5} = 2.714$ (rounded).  
-> 9 + 25 = 34.  
-> 2.714 + 34 = 36.714.  
-> max outputs 36.714.
+> $\frac{54.5}{18}=3.0\overline{7}$    
+> 3.078+25=28.078 (rounded)  
+> max outputs 28.078
 
-**Answer**: 37 ex (rounded).
+**Answer**: 28.078 ex (rounded).
 
 *Example #2*:
 
-Plug in T as 2 m, W as 300 Iwp and B as 30 brl.
+Let T=12 ds and B=83 brl.
 
-> $\frac{2}{3.5} = 0.571$ (rounded).  
-> 300 + 30 = 330.  
-> 0.571 + 330 = 330.571.  
-> max outputs 330.571.
+> $\frac{12}{18.5}=0.\overline{6}$  
+> 0.668+83=83.668 (rounded)  
+> max outputs 83.668
 
-**Answer**: 331 ex (rounded).
+**Answer**: 83.668 ex (rounded).
 
-*Example #3*:
+*Example #3 (-brl)*:
 
-Plug in T as 35 m, W as 12 Iwp and B as -25 brl.
+Let T=180 ds and B=-25 brl.
 
-> $\frac{35}{3.5} = 10$  
-> 12 + (-25) = -13.  
-> 10 + (-13) = -3.  
-> max outputs 0.
+> $\frac{180}{18}=10$  
+> 10+(-25)=-15  
+> max outputs 0
 
 **Answer**: 0 ex.
 
 ## Possession
 
-Detached souls can possess living organisms, but to be more precise: detached souls can possess anything with a soulspace.
+Detached souls can possess living organisms. To be more precise: detached souls can possess anything with a soulspace.
 
-"Possession" here really means to get inside a soulspace and connect with the Syovos. This is easier said than done.
+"Possession" here really means to get inside a soulspace and connect with the Syovos; this is easier said than done.
 
-First, a detached soul needs to see a soulspace to even possess something. This is the easiest part, as for a detached soul to see a soulspace: they simply need to want to see a soulspace, which will result in them being able to view all soulspaces of every organism near them; within eyesight. They need to be in the inlife and near an organism to actually see the soulspace.
+First: a detached soul must be near a person in the inlife and see their soulspace (MBE, they can toggle between seeing and not seeing soulspace). However this isn't really counted in as a part of the possession process due to every soul being able to do this.
 
-Everything from here will start to go "downhill". Seeing a soulspace isn't really even considered to be a part of possession due to every soul being able to do it. Like how you being able to move your arms or legs isn't considered in exercising since you can already do that.
+To actually start the possession process: **"Possession Power Index" (PPI)** is needed. PPI lets a detach soul enter inside a soulspace and other stuff (you'll see soon). Also: a detached soul needs combat/fighting skills/experience. Why? You'll see.
 
-To actually start to possession process; aka, possess someone; detached souls need something called **"Possession Power Index" (PPI)**. With PPI, detached souls also need combat/fighting experience/skill. Why would they need combat experience for possession? You'll figure out soon.
+Unlike other media, possession isn't a free one-way ticket; detached souls can't just possess someone with minimal-to-no resistance. The soulspace has it's own defense mechanism called **"SoulSpace Possession Counter Action System" (SSPCAS)** or by it's informal name: **"Cassidy"**.
 
-Unlike other media, possession isn't a one-way free ticket where you can possess anyone with a soulspace with minimal-to-no resistance. The soulspace has its own defense mechanism against invading souls trying to possess called **"SoulSpace Possession Counter Action System" (SSPCAS)"**; or by its informal name, **"Cassidy"**.
+SSPCAS is further divided into two parts: **"Internal SoulSpace Possession Counter Action System" (I-SSPCAS)** or **"I-Cassidy"** and **"External SoulSpace Possession Counter Action System" (E-SSPCAS)** or **"E-Cassidy"**.
 
-SSPCAS is be further divided into two parts: **"Internal SoulSpace Possession Counter Action System" (I-SSPCAS)** or **"I-Cassidy"** and **"External SoulSpace Possession Counter Action System" (E-SSPCAS)** or **"E-Cassidy"**.
+### External SoulSpace Possession Counter Action System (E-SSPCAS)
 
-### E-SSPCAS
+The fighting experience comes here. When an invading soul tries to possess a soulspace: E-Cassidy emerges out of said soulspace. E-Cassidy then will try to protect the soulspace by: trying to put down the detached soul until it gives up.
 
-When an invading soul tries to possess a soulspace: E-Cassidy emerges out of the soulspace and pushes the invading soul away.
+E-Cassidy looks like its soulspace with more details; having facial features, marks and biological matter, a mix between a soul and soulspace. E-Cassidy is an AS and is unkillable.
 
-E-Cassidy looks like the soulspace of that organism with more details (like having eyes, mouth, any marks) and biological matter; kind of a mix between a soul and a soulspace. E-Cassidy is an also ASSS and is unkillable.
+E-Cassidy has its host's personality, emotions and senses except for fear. E-Cassidy does not feel fear; it is incapable if it. Although fear is a very useful emotion for survival, fear can cause hesitation, avoidance and even surrender; which goes against E-Cassidy's job to protect.
 
-E-Cassidy's job is to push out the invading soul from it possessing the organism. Since souls are unkillable: E-Cassidy can only push them away or fight them until exhaustion. This is the reason detached souls also need to know how to fight when trying to possess.
-
-E-Cassidy has the personality, emotions and senses of that organism except for fear. E-Cassidy does not feel fear; they are quite literally incapable of feeling fear. The reason for this is fear; while a very useful emotion for survival; will cause hesitance and even avoidance or surrender; which goes against E-Cassidy's entire job.
-
-If the organism's personality or part of personality interferes with efficient fighting too much; reduce winning percentage to below 51%; then: that part of the personality or the entire personality will not be adopted to E-Cassidy.
-
-E-Cassidy is essentially the most efficient version of that organism in combat/defense (as of the organism's current state). E-Cassidy can even use kandra manipulation if that organism can use them (We'll get more into kandra manipulation later).
+E-Cassidy is essentially the most efficient version of that organism in combat/defense (as of the organism's current state). E-Cassidy can even use kandra manipulation if that organism can use them (We'll get into that later, or you can see [Kandra Manipulation](#kandra-manipulation)).
 
 E-Cassidy is only limited by the organism's current limitations (physical and knowledge). The E-Cassidy of a martial artist is going to have a better job at protecting its host than an average person.
 
-E-Cassidy has a huge advantage: that advantage being *adaptation*. E-Cassidy adapts to the invading soul's fighting styles and technique due to E-Cassidy being hyper-observant; only limited by the organism's mental capacity. Like your immune system basically.
+E-Cassidy *adapts* to the invading soul's fighting style and any weakness they show, only being limited by the organism's mental capacity to observe and store information.
 
-Adaption isn't only limited to fighting styles and techniques, E-Cassidy keeps in mind almost everything about the invading soul and exploit any weakness E-Cassidy can find; so E-Cassidy can even use psychological warfare against the invading soul.
+E-Cassidy isn't only limited to physical fights. E-Cassidy will exploit any weakness the detached souls presents; yes, E-Cassidy can use psychological warfare.
 
-Since E-Cassidy only has the knowledge of the organism and additional afterlife knowledge: it doesn't know most of the terms used by people in the afterlife; they don't even know they are called E-Cassidy, they refer to themselves as the organism's name. But E-Cassidy can learn more about the afterlife with knowledge given by the invading soul.
+Since E-Cassidy only has the knowledge of the organism and additional afterlife knowledge: it doesn't know most of the terms used by people in the afterlife. It doesn't even know it is called E-Cassidy, it refer to itself as the organism's name. But E-Cassidy can learn more about the afterlife with knowledge given by the invading soul.
 
-The best part about E-Cassidy is that its adaptation is hereditary. People who's E-Cassidy has fought an invading soul: their children will also have the same adaption and the children's children will have the same adaption and so on.
+E-Cassidy—like detached souls—doesn't interact with the inlife. So their fight is completely invisible to the host and everyone around the host.
 
-E-Cassidy doesn't interact with the inlife semi-world like detached souls, so their fight is completely invisible to everyone in the inlife, including the host. It should be obvious but the host doesn't know they have SSPCAS or a soulspace.
-
-So to actually possess someone: a detached soul needs to have PPI AND defeat E-Cassidy. Detached souls have to be fully inside the soulspace because if a part of them is exposed to E-Cassidy: it will pull them out.
+If the invading soul isn't fully inside the soulspace: E-Cassidy will pull them out.
 
 E-Cassidy can teleport to the soulspace anytime since the organism might not stay in the same place.
 
-### I-SSPCAS
+### Internal SoulSpace Possession Counter Action System (I-SSPCAS)
 
-However, do not think the fight is over when E-Cassidy is defeated; the fight is never over in possession; enter I-SSPCAS or I-Cassidy.
+However, the fight is not over yet; it never will be in possession, one tries to protect itself from invaders and the other tries to invade the system for reasons only they know. I-Cassidy is up next.
 
-I-Cassidy's defense is more systematic; unlike E-Cassidy. Think of E-Cassidy as a bodyguard and I-Cassidy as a defense system. I-Cassidy can be summarized as the immune system of a soulspace; I-Cassidy does treat invading souls as bacteria/viruses that need to removed.
+I-Cassidy's defense is more systematic than E-Cassidy. I-Cassidy can be said to be the soulspace's immune system as it's pretty much that; I-Cassidy treats invading souls as a bacterium/virus that needs to be removed.
 
-I-Cassidy's line of defense are the **"Possession Counter Action Cells" (PCA Cells)"**. PCA cells are small orb-like cells that is the size of 1 mm. Different PCA cells have different jobs but they all share the same goal: remove the invading soul from the soulspace. They are also ASSS.
+I-Cassidy's line of defense are the **"Possession Counter Action Cells" (PCA Cells)"**. PCA cells are small orb-like cells, 1 mm in size. There are different types of PCA cells with different jobs but they all share the same goal: remove the invading soul from the soulspace. They are also AS.
 
-PCA Cells are categorized into two categories: "Defence PCA Cells" or "D-PCA Cells" and "Offense PCA Cells" or "O-PCA Cells". As the name suggests, D-PCA cell's job is to protect the soulspace and support while O-PCA cell's job is to attack the invading soul.
+There are two categories of PCA cells: "Defense PCA Cells" or "D-PCA Cells"—who protects the host and others PCA cells—and "Offense PCA Cells" or "O-PCA Cells"; who attacks the invading soul.
 
-There are 2 categories of cells: "Defence PCA Cells" or "D-PCA Cells" and "Offense PCA Cells" or "O-PCA Cells". As the names suggest, D-PCA Cells protects the host while O-PCA cells attacks the invading cell and tries to push it out of the soulspace.
+Different species can have different D-PCA and O-PCA cells due to different adaption methods. Even individuals can have different D-PCA and O-PCA cells for the same reason.
 
-Different species can have different D-PCA and O-PCA cells due to different adaption methods. Even individual organisms can have different D-PCA and O-PCA cells for the same reason.
+#### Defense PCA Cells
 
-#### Defence PCA Cells
-
-- **Block Defence PCA Cells** or **B-D-PCA Cells**: (Found in all species)
+**Block Defense PCA Cells** or **B-D-PCA Cells**: (Found in all species)
 
 When an invading soul enters the soulspace: these are the first cells to be produced. B-D-PCA Cells are white in color.
 
-B-D-PCA cell's job is to block the Syovos so the invading soul cannot connect with it. B-D-PCA cells however doesn't interrupt the connection with the host soul and lets other PCA cells pass. The Syovos has five layers, B-D-PCA cells block and unblock these layers based on the current state of the organism:
+B-D-PCA cell's job is to block the syovos so the invading soul cannot connect with it. However, B-D-PCA cells doesn't interrupt the connection with the host soul and lets other PCA cells pass. The syovos has five layers, B-D-PCA cells block and unblock these layers based on the current state of its host:
 - First Layer Blocked: always when an invading soul enters the soulspace; no matter what the organism is doing. The organism feels a weird sense of losing consciousness but easily ignorable; usually goes away after 1 minute.
 - Second Layer Blocked: when the organism isn't doing any demanding task. The organism feels a noticeably stronger sense of losing consciousness but still easily ignorable; goes away after 2 minutes.
 - Third Layer Blocked: when the organism is tired and in need of rest. The organism feels more tired than usual.
 - Fourth Layer Blocked: when the organism is relaxing. The organism feels more relaxed than usual; almost sleepy.
-- Fifth Layer Blocked: when the organism is in REM sleep and deep sleep (sleeping).
+- Fifth Layer Blocked: when the organism is in REM sleep or deep sleep (sleeping).
 
-With each layer blocked, I-Cassidy becomes more active and produces more PCA cells; so it is actually best when the organism is working and worst when the organism is sleeping.
+B-D-PCA cells expand into a sheet-like shape and hardens overtime, usually being fully harden in 30 seconds. It also takes 30 seconds to soften and get out of the layer. It takes an average of 10 B-D-PCA cells to secure a layer.
 
-When B-D-PCA cells enter inside a layer: they expand into a sheet of layer and harden overtime; taking 3 minutes to fully harden. It takes an average of 10 B-D-PCA cells to secure a layer.
+With each layer blocked: I-Cassidy becomes more active and produces more PCA cells. The best time to possess is when an organism is working and the worst time to possess is when an organism is sleeping.
 
-- **Supporting Defence PCA Cells** or **S-D-PCA Cells**:
+**Supporting Defense PCA Cells** or **S-D-PCA Cells**:
 
 S-D-PCA cells heals other PCA cells; they are the healers of the "party" (I-SSPCAS). They can heal large damages in 1 millisecond.
 
@@ -714,73 +678,69 @@ S-D-PCA cells can support other S-D-PCA cells.
 
 S-D-PCA cells are orange in color.
 
-- **Tank Defence PCA Cells** or **T-D-PCA Cells**:
+**Tank Defense PCA Cells** or **T-D-PCA Cells**:
 
-T-D-PCA cells are designed to tank hits from PPI slashes (we will get to that later). Due to this reason: They are very durable; they are infact, the most durable PCA cell.
+T-D-PCA cells are designed to tank hits from PPI slashes (we will get to that later). Due to this reason: They are very durable; infact, they are the most durable PCA cell.
 
 Like S-D-PCA cells, T-D-PCA cells get assigned to PCA cells and get infront of them to take the damage for them and/or reduce the damage of the PPI slash.
 
 T-D-PCA cells are brown in color.
 
-- **Infectious Defence PCA Cells** or **I-D-PCA Cells**:
+**Infectious Defense PCA Cells** or **I-D-PCA Cells**:
 
 I-D-PCA cells tries to enter inside an invading soul. Once inside: they infect nearby Red Blood Cells (RBC) into producing IB-O-PCA cells (we will get to that later).
 
-I-D-PCA cells injects special DNA inside the RBCs that produce IB-O-PCA cells.
+I-D-PCA cells injects special DNA inside the RBCs that produces IB-O-PCA cells.
 
-Unlike other PCA cells, I-D-PCA cells stays inside a soul after it leaves the soulspace. They stay dormant inside the soul; not infecting any new RBCs. When the invading soul enters inside the same soulspace: the dormant I-D-PCA cells activate again and starts infecting RBCs. They are like a sleeper agent basically; stay dormant until when the soul enters the same soulspace.
+Unlike other PCA cells, I-D-PCA cells stays inside the invading soul even after it leaves the soulspace. They stay dormant inside the soul; not infecting any new RBCs. When the invading soul enters inside the same soulspace: the dormant I-D-PCA cells activates again and starts infecting RBCs. They are like a sleeper agent basically; stays dormant until the soul enters the same soulspace.
 
-The only way to remove I-D-PCA cells is through surgery.
+The only way to remove I-D-PCA cells is through surgery or if the soul's immune system finds out one and kills them.
 
-Notice I say "same soulspace" and not just "soulspace"? It's because ID-PCA cells from another soulspace won't activate if the soul gets inside a different organism's soulspace because the I-D-PCA cell doesn't recognize the different soulspace.
+Notice I said "same soulspace" instead of just "soulspace"? That's because I-D-PCA cells from one soulspace does not recognize another soulspace. If the invading soul it has infects invades another soulspace: it will not activate.
 
-I-D-PCA cells are red in color, them being red helps in not being targeted by the invading soul's immune system.
+I-D-PCA cells are red in color to mimic RBC so that it's much harder for hem to be removed and to not get targeted by the immune system.
 
 #### Offense PCA Cells
 
-- **Base Offense PCA Cells** or **B-O-PCA Cells**: (Found in all species)
+**Base Offense PCA Cells** or **B-O-PCA Cells**: (Found in all species)
 
 B-O-PCA cells are the main line of offense against an invading soul.
 
-When they get produced: they rush towards the invading soul to make contact with them: this results in the B-O-PCA cell dying but causing a sharp to the invading soul and pushing them back slightly.
+When they get produced: they rush towards the invading soul to make contact with them: this results in the B-O-PCA cell dying but causing a sharp pain to the invading soul and pushing them back slightly.
 
-A single B-O-PCA cell cannot do anything on its own; the pain it causes isn't anything significant and it barely pushes the invading soul. That's why B-O-PCA cells are mass produced.
+A single B-O-PCA cell cannot do much on its own; the pain it causes isn't anything significant and it barely pushes the invading soul. That's why B-O-PCA cells are mass produced.
 
 B-O-PCA cells are yellow in color.
 
-- **Burnt Offense PCA Cells** or **R-O-PCA Cells**:
+**Burnt Offense PCA Cells** or **R-O-PCA Cells**:
 
-R-O-PCA cells are like B-O-PCA with a power up, that power up being to give burns.
-
-That is literally what they are; B-O-PCA cells but they burn the skin of the invading soul.
+R-O-PCA cells are like B-O-PCA but it burns the skin of the invading soul when in contact; leaving 1 mm circular shaped burnt scars.
 
 R-O-PCA cells are purple in color.
 
-- **Starvation Offense PCA Cells** or **S-O-PCA Cells**:
+**Starvation Offense PCA Cells** or **S-O-PCA Cells**:
 
-S-O-PCA cells tries enter inside an invading soul, they then go towards the stomach and simulate starvation.
+S-O-PCA cells tries enter inside an invading soul, they then go towards the stomach and simulate starvation. *Simulate* starvation because a soul's modified physiology removed starvation.
 
-Notice I said "simulate" starvation? It's because  souls cannot die and their physiology is modified to eliminate starvation.
-
-The idea behind S-O-PCA cells is that the pain should distract the invading soul: which results in other PCA cells to do their jobs.
+The idea behind S-O-PCA cells are that the pain should distract the invading soul: which results in other PCA cells to do their jobs.
 
 Like B-O-PCA cells, a single S-O-PCA cell doesn't simulate much starvation but a lot do.
 
-The immune system of that invading soul does target S-O-PCA cells.
+The immune system of the invading soul does target S-O-PCA cells.
 
 S-O-PCA cells are maroon in color.
 
-- **Suffocation Offense PCA Cells** or **O-O-PCA Cells**:
+**Suffocation Offense PCA Cells** or **O-O-PCA Cells**:
 
-O-O-PCA cells follow the same idea as S-O-PCA cells but they simulate suffocation this time.
+O-O-PCA cells follows the same idea as S-O-PCA cells but they simulate suffocation.
 
 O-O-PCA cells tries to enter the invading soul, goes to the lungs and simulate suffocation.
 
-They are also targeted by the immune system of that invading soul.
+They are also targeted by the immune system of the invading soul.
 
 O-O-PCA cells are navy blue in color.
 
-- **Internal Base Offense PCA Cells** or **IB-O-PCA Cells**:
+**Internal Base Offense PCA Cells** or **IB-O-PCA Cells**:
 
 IB-O-PCA cells are B-O-PCA cells but they try to enter inside the invading soul and attack it from the inside; pushing the soul away from the inside.  
 
@@ -788,21 +748,21 @@ The immune system tries to to stop IB-O-PCA cells but they attack and die before
 
 IB-O-PCA cells are green in color
 
-- **Superior Base Offense PCA Cells** or **SB-O-PCA Cells**: (Rare, only found in the human species)
+**Superior Base Offense PCA Cells** or **SB-O-PCA Cells**: (Rare, found in the human species)
 
 As the name suggests: SB-O-PCA cells are superior B-O-PCA cells.
 
-Instead of dying right after attacking, they continue attacking until they are either killed by a PPI slash or if the invading soul is out of the soulspace.
+Instead of dying right after attacking: they continue attacking until they are either killed by a PPI slash or the invading soul is out of the soulspace.
 
 They have greater damage, greater push and is more durable than B-O-PCA cells.
 
 They are yellow-golden in color.
 
-- **Superior Internal Base Offense PCA Cells** or **SIB-O-PCA Cells**: (Rare, only found in the human species)
+**Superior Internal Base Offense PCA Cells** or **SIB-O-PCA Cells**: (Rare, found in the human species)
 
 As the name suggests: SIB-O-PCA cells are superior IB-O-PCA cells.
 
-Similar to SB-O-PCA cells, instead of dying right after attacking, they continue attacking until the immune system kills them or if the invading soul is pushed out of the soulspace.
+Similar to SB-O-PCA cells, instead of dying right after attacking: they continue attacking until the immune system kills them or if the invading soul is pushed out of the soulspace.
 
 Since SIB-O-PCA cells don't die after attacking: they do get targeted by the immune system.
 
@@ -810,20 +770,23 @@ They have greater damage, greater push and is more durable than IB-O-PCA cells.
 
 SIB-O-PCA cells are dark green in color.
 
-#### Others (I-SSPCAS)
+### Others (SSPCAS)
 
 PCA cells cannot survive outside the soulspace (except for I-D-PCA cells).
 
-You might think the soulspace only takes the amount of space of the organism so you might think: how does all of this happen? Shouldn't the PCA cells already make contact with the invading soul once produced? To answer that question, I first have to say the soulspace is NOT as big as the organism, it's bigger. The soulspace extends 20 cm away from the organism at all sides (leaving some wiggle room) that is where all the action happens.
+Like E-Cassidy, I-Cassidy also adapts to the invading soul; learning the invading soul's fighting patterns and weak points.
+
+SSPCAS adaption is *hereditary*. Any adaption by SSPCAS is passed down to the host's children and so on. Some adaption features can be lost in a generation or individuals if previous generations or the individual had multiple invading souls invading them (in turn for new adaption features) but since doesn't usually happen: adaption features being lost is rare.
+
+You might think the soulspace just wraps around the organism and doesn't take up any additional space, so you might be confused on how this is all done. This is *not* true: the soulspace extends 20 cm away from the organism (leaving some wiggle room). This is where all the action happens
 
 PCA cells are produced at the inner ends of the soulspace.
 
-Each PCA cell takes up energy to be produced; some taking more energy than others. This is why the more rest an organism is, the more active I-Cassidy is because more energy is sent from the tuvlum to the soulspace and from the energy: more PCA cells can be produced.
+Each PCA cell takes up energy to be produced; some taking more energy than others. This is why the more in rest an organism is: the more active I-Cassidy is. 
 
 PCA cells which take less energy to produce gets produced more, PCA cells which take more energy to produce gets produced less.
 
 Here is a table on each cells:
-
 
 | Energy Cons. | PCA Cell |Avg. Production Per Minute|
 |--------------|---------|---------------------------|
@@ -839,25 +802,15 @@ Here is a table on each cells:
 | Second| SB-O-PCA Cells| 5  |
 | Most  |SIB-O-PCA Cells| 5  |
 
+I-Cassidy isn't perfect. The host soul can get in the crossfire. I-Cassidy will try to resolve that with using B-O-PCA cells to push the host soul back to it's place.
 
-As you might have guessed: I-Cassidy adapts to the invading soul's way of using PPI slashes and shields and to the PPI slashes and shields themselves. Adaptation is also hereditary.
+If a part of the host soul exits the soulspace: E-Cassidy pushes the part back into the soulspace (E-Cassidy knows its host soul from invading souls).
 
-I-Cassidy learns the invading soul's fighting patterns and exploits any weak points. For example: if the invading soul only attacks from the front, PCA cell production will increase at the back.
-
-I-Cassidy can also adapt to make new PCA cells; as previously stated.
-
-However; even with all of this; I-Cassidy isn't perfect. The host soul themselves can get in the crossfire by the PCA cells.
-
-I-Cassidy however tries to resolve any mistake by using B-O-PCA cells to push the attached soul back into position and any PCA cells that went inside coming out.
-
-If a part of the attached soul exits the soulspace: E-Cassidy pushes the part back into the soulspace (E-Cassidy knows its host soul from invading souls).
-
-E-Cassidy doesn't go away even after the invading soul successfully gets inside the soulspace. It waits until a part of the invading soul is outside the soulspace, then it brings the invading soul out of the soulspace and fights them again.
+E-Cassidy doesn't go away even after the invading soul successfully gets inside the soulspace. It waits, patiently... Until a part of the invading soul comes outside and forces the invading soul out of the soulspace to fight them again.
 
 Here are some other tables relating to PCA cells
 
-Table of PCA cell speed; fastest—slowest:
-
+Table of PCA cell speed; fastest-slowest:
 
 | Rank |    PCA Cell    |
 |------|----------------|
@@ -873,11 +826,7 @@ Table of PCA cell speed; fastest—slowest:
 | 10th | SIB-O-PCA Cell |
 | 11th |  T-D-PCA Cell  |
 
-
-
 Table of PCA durability; most durable—least durable:
-
-
 
 | Rank |    PCA Cell    |
 |------|----------------|
@@ -893,164 +842,156 @@ Table of PCA durability; most durable—least durable:
 | 10th |  B-D-PCA Cell  |
 | 11th |  B-O-PCA Cell  |
 
-
 ### Possession Power Index (PPI)
 
-Now that I've discussed how the soulspace protects itself from invading souls, let's talk about how detached souls actually possess someone; aka, learn more about PPI.
+Now that you know that it isn't even worth trying to possess someone and an invading soul will probably be left in a worse state than before (not to mention any potential I-D-PCA cells inside), let's talk about how to actually possess someone!
 
-As you know, detached souls needs PPI to actually possess someone, PPI lets a detached soul possess someone, but what does PPI do exactly?
-
-What PPI exactly does is:
-- Let invading souls enter inside a soulspace.
-- Let invading souls connect to the Syovos.
+PPI is a property of a soul which allows the soul to possess a soulspace. PPI:
+- Lets invading souls enter inside a soulspace.
+- Lets invading souls connect to the Syovos (MBE).
 - Fight PCA cells and defend themselves by:
-    - Making PPI slashes that damage PCA cells.
-    - Making PPI shields that protects them from PCA cells.
+    - Making PPI slashes that damage PCA cells (MBE).
+    - Making PPI shields that protects them from PCA cells (MBE).
 
-PPI slashes can only damage PCA cells and PPI shields can only block PCA cells; they are completely useless in actual combat or anything that isn't PCA cells. PPI slashes and shields are ASSS.
+PPI slashes can only damage PCA cells and PPI shields can only block PCA cells; they are completely useless in actual combat or anything that isn't PCA cells. PPI slashes and shields are AS. PPI slashes and shields are purple in color.
 
 Detached souls need certain amounts of PPI to achieve the properties of PPI. Here is a table showing how much PPI is needed to achieve them:
 
 
 | PPI Required | Property |
 |--------------|----------|
-| 100 PPI | Entering inside a soulspace |
-|80 kPPI | Connecting to a Syovos |
-|207 kPPI| Making PPI slashes and PPI shields |
+| 10 PPI | Entering inside a soulspace |
+|80 PPI | Connecting to a Syovos |
+|20 kPPI| Making PPI slashes and PPI shields |
 
 
-PPI slashes and shields are purple in color.
-
-To summon PPI slashes and shields: detached souls just can after achieving 207 kPPI; again, not describable, must be felt. But before summoning a PPI slash or shield: they must decide the values of all the properties of PPI slashes and shields.
+Before summoning PPI slashes and shields: detached souls needs to decide the values of PPI slashes and shields properties (MBE).
 
 The properties of PPI slashes are:
-- Size: the bigger: the more PPI required, the smaller: the less PPI required. For an average sized slash (15 cm): you need 10 PPI; which in total is 207.01 kPPI.
-- Damage: the more damage: the more PPI required, the less damage the less PPI required. For an average damage-inducing slash (able to take out B-O-PCA cells in one slash): you need 15 PPI; which in total is 207.015 kPPI.
-- Durability: the more durable: the more PPI required, the less durable: the less PPI required. For an average durable slash (able to withstand 13 B-O-PCA cells before getting destroyed): you need 13 PPI; which in total is 207.013 kPPI.
-- Speed: the faster: the more PPI required, the slower: the less PPI required. For an average slash speed (4 cm/s): you need 8 PPI; which in total is 207.008 kPPI.
-- Shape: the more complex the shape: the more PPI required, the more simpler the shape: the less PPI required. The simplest shape is a straight line which costs 0 PPI but the average shape of a slash is a slightly curved slash, which requires 3 PPI; which in total is 207.003 kPPI.
+- Size: the bigger: the more PPI required, the smaller: the less PPI required. For an average sized slash (15 cm): 20 PPI is needed; which in total is 20.02 kPPI.
+- Damage: the more damage: the more PPI required, the less damage: the less PPI required. For an average damage-inducing slash (able to take out B-O-PCA cells in one slash): 25 PPI is needed; which in total is 20.025 kPPI.
+- Durability: the more durable: the more PPI required, the less durable: the less PPI required. For an average durable slash (able to withstand 13 B-O-PCA cells before getting destroyed): 23 PPI is needed; which in total is 20.023 kPPI.
+- Speed: the faster: the more PPI required, the slower: the less PPI required. For an average slash speed (4 cm/s): 12 PPI is needed; which in total is 20.012 kPPI.
+- Shape: the more complex the shape: the more PPI required, the more simpler the shape: the less PPI required. The simplest shape is a straight line which costs 0 PPI, but the average shape of a slash is slightly curved, which requires 3 PPI; which in total is 20.003 kPPI.
 
 The properties of PPI shields are:
-- Size: same as the PPI slash. An average sized shield is 15 cm in length and width; having the same cost as a PPI slash.
-- Durability: same as PPI slash. For an average durable shield (able to withstand 30 B-O-PCA cells before getting destroyed): you need 20 PPI; which in total is 207.02 kPPI.
-- Shape: same as PPI slash. The simplest is a straight line but an average shield shape is a square: which requires 12 PPI; which in total is 207.012 kPPI.
-- Location: Where the PPI slash will be placed. This property costs 0 PPI regardless of where in the soulspace.
+- Size: same as an PPI slash. An average sized shield is 15 cm in length and width, having the same cost as a PPI slash.
+- Durability: same as PPI slash. For an average durable shield (able to withstand 30 B-O-PCA cells before getting destroyed): 20 PPI is needed; which in total is 20.02 kPPI.
+- Shape: same as PPI slash. The simplest is a straight line but an average shield shape is a square: which requires 12 PPI; which in total is 20.012 kPPI.
+- Location: Where the PPI slash will be placed. This value costs 0 PPI regardless of where in the soulspace.
 
-*(NOTE: when a B-O-PCA cell hit an PPI slash, they will die just like if they attacked the invading soul. Same for R-O-PCA cells)*
+*(NOTE: when a B-O-PCA cell hit an PPI slash, they will die just like if they attacked the invading soul. Same for any other B-O-PCA type cells)*
 
 Unlike IIP, PPI is losable when PPI slashes and shields are made.
 
-When PPI slashes deal damage: damage is also done to the PPI slash and when damage is done: the PPI slash loses some of it's damage capacity.
+When PPI slashes deal damage: damage is also done to the PPI slash and it loses some of its damage capacity.
 
-When a PPI slash and PPI shield gets destroyed: they turn into particles and disappear into thin air. They actually get absorbed by the soulspace as energy to produce more PCA cells; so the soulspace uses the remnants of your PPI slashes and shields against you, they don't give too much energy but the soulspace will take anything it gets.
+When a PPI slash and PPI shield gets destroyed: they turn into particles and disappear into thin air.
 
 #### How To Gain PPI And Train It
 
-Souls having something called the **"Possession Activation Substance Organ" (PASO)**. PASO releases **"Possession Activation Substance" (PAS)**. PAS is the substance which increases PPI, let's get more into it.
+Souls have something called the **"Possession Activation Substance Organ" (PAS Organ)**. The PAS Organ releases **"Possession Activation Substance" (PAS)**. PAS is the substance which increases PPI, let's get more into it.
 
-PASO is not a new organ inside souls, PASO is an existing organ that has the capability to produce PAS. The most common organ for most species to be PASO is the heart, due to it being tied to the circulatory system because PAS is a; well; substance. Most species; including humans; have one PASO (even if they have multiple hearts).
+The PAS Organ is not a new organ inside souls, the PAS Organ is an existing organ that has the capability to produce PAS. The most common organ to be a PAS organ for most species is the heart, due to it being tied to the circulatory system. Most species—including humans—have one PAS Organ (even if they have multiple hearts).
 
-PAS is an ASSS, it allows detached souls to gain PPI in the first place. Think of them as the IIPE of PPI; that is basically what they are but instead of being a property of a soul, they are a substance produced by the soul.
+PAS is an AS. PAS allows detached souls to gain PPI in the first place. They are the IIPE of PPI but substance form.
 
-How does one produce PAS? As you might have guessed, it's a must be felt thing; not describable, detached souls just can.
+To start producing PAS: a detached soul must activate their PAS Organ to produce PAS (MBE). PAS Organ activation is an conscious thing; if one is not focusing on keeping their PAS Organ active (MBE): the PAS Organ is deactivated.
 
-The amount of PAS produced by a detached soul's PASO relies on the health of the PASO (more healthy: more PAS production, less healthy: less PAS production) and some genetics. However genetics doesn't mean the detached soul is stuck with the amount of PAS production their genetics can afford, PASO can be trained, I'll get more into that later.
+The amount of PAS produced by the PAS Organ depends on the organ's health—more healthy: more PAS, less healthy: less PAS—and some genetics. The PAS Organ can be trained to produce more PAS beyond what one's genetics produce.
 
-The average amount of PAS produced by PASO is 30 PAS/s (30 PAS per second).
+The average amount of PAS produced by the PAS Organ (varies by individual but this is the average) is 30 PAS/s.
 
-PAS's speed again relies on health of the PASO and genetics, this is also trainable. The average speed is 3 cm/s (3 centimeters per second).
+PAS's speed again relies on the health of the PAS Organ and genetics, this is also trainable. The average speed is 3 cm/s (again, varies by individual).
 
 PAS is pink in color and doesn't interact with the blood or other matter in the circulatory system.    
 
-PAS flows like liquid, that's why it's common to have the heart as PASO; since it is tied with the circulatory system.
+PAS flows like liquid, that's why it's common to have the heart as the PAS Organ; since it's tied to the circulatory system.
 
-Now you might be wondering: since PAS is a substance and not a property (like how IIPE is a property), how does PAS give PPI (get converted into PPI since IIPE gets converted into IIP)? Enter in **"Possession Activation Substance Node" (PASN)**.
+You might be wondering: since PAS is a substance and not a property (like IIPE), how does PAS give PPI (get converted into PPI since IIPE gets converted into IIP)? Enter in **"Possession Activation Substance Node" (PAS Node)**.
 
-PASN absorbs PAS from the PASO and converts it into PPI. They look like pink spherical balls that are 3 cm in diameter; giving them "node" in their name. They are an ASSS, not interacting with blood or any matter. However PASN does interact with PAS (PAS also interacts with PASN) to absorb PAS. The position and number of PASN varies by species and individual (what that means is: PASN location is in an area, decided by the species and PASN location can vary in that area for the individual) but for humans and most anthropomorphic species: they have 4 PASN, located in each elbow and knee area.
+PAS Nodes absorbs PAS and converts it into PPI. They look like pink spherical balls that are 3 cm in diameter; giving them a "node"-like look, hence the name. They are also an AS, not interacting with blood or any matter. However PAS Nodes interact with PAS (PAS also interacts with PAS Nodes) to absorb PAS. The position and number of PAS Nodes varies by species and individual (PAS Node number and general area varies by species and PAS Node placement varies by the individual). For humans and most anthropomorphic species: they have 4 PAS Nodes, located in each elbow and knee area.
 
-PASN stores the absorbed PAS. Once there is 12 kPAS then: the PASN converts PAS into PPI (a property of the soul). 12 kPAS = 1 PPI. It takes 10 minutes for a PASN to fully convert 12 kPAS into PPI and it will not absorb any PAS during conversion.
+PAS Nodes stores the absorbed PAS. Once there is 12 kPAS: the PAS Node converts PAS into PPI. 12 kPAS=1 PPI. It takes 10 minutes for a PAS Node to fully convert 12 kPAS into PPI and it will not absorb any PAS during conversion.
 
-Detached souls can feel PASN absorbing PAS and converting PAS to PPI (both of them feeling different from one another).
+Detached souls can feel PAS Node absorbing PAS and converting PAS to PPI (both of them feeling different from one another).
 
-PASN can theoretically store limitless amount of PAS due to it's ASSS nature but an average PASN can store 12 kPAS; just the amount to equal 1 PPI. PASN storage is slightly determined by genetics; so PASN can store less or more than 12 kPPI. PASN storage can be increased by training.
+PAS Nodes can theoretically store limitless amount of PAS due to it's AS nature but an average PAS Node can store 12 kPAS. PAS Node storage is slightly determined by genetics; so PAS Nodes can store less or more than 12 kPPI. PAS Node storage can be increased by training.
 
-*If a PASN can store < 12 kPAS:*
-Then the PASN will convert all the PAS it can hold; so if a PASN can store 10 kPAS and it has 10 kPAS: then it will convert the 10 kPAS, which is $0.8\overline{3}$ PPI (rounded).
+*If a PAS Node can store < 12 kPAS:*
 
-*If a PASN can store > 12 kPAS:*
+The PAS Node will convert all the PAS it can hold; so if a PAS Node can store 10 kPAS and it has 10 kPAS: it will convert the 10 kPAS, which is $0.8\overline{3}$ PPI.
 
-Then when PASN reaches full capacity: will convert the 12 kPAS and leave the extra PAS. So if the PASN has 20 kPAS: it will convert the 12 kPAS; leaving 8 kPAS.
+*If a PAS Node can store > 12 kPAS:*
 
-Detached souls can actually make PASN convert all the PAS inside even if it's less than 12 kPAS, it's just PASN automatically converts 12 kPAS. Doing this is another must be felt/experienced thing; not describable, detached souls just can. They can also make a PASN not convert 12 kPAS.
+When PAS Node reaches full capacity: it will convert all the kPAS, which takes longer than 12 kPAS. So if a PAS Node converts 24 kPAS: it will take 20 minutes to fully be converted to PPI because 24 kPAS is double of 12 kPAS.
 
-PASN isn't perfect at absorbing PAS, some PAS doesn't get absorbed by a PASN, PAS that are not absorbed by a PASN are called **"Unabsorbed PAS"**; PAS absorbed by a PASN are called **"Absorbed PAS"**, or simply: PAS outside PASN are called unabsorbed PAS and PAS inside PAS are called absorbed PAS. Unabsorbed PAS lasts for 3 days before dissolving into the blood and reabsorbed by the heart (after the 3 days: PAS interacts with blood, causing it to dissolve into it).
+Detached souls can actually make their PAS Nodes convert all the PAS inside even if it's less than 12 kPAS (MBE). It's just PAS Nodes automatically converts 12+ kPAS. They can also make a PAS Node not convert the available 12+ kPAS or stop a PAS Node mid-conversion (MBE).
 
-Unabsorbed PAS isn't a bad thing: PASO can theoretically produce limitless amounts of PAS but PAS production requires energy, the PASO can reuse unabsorbed PAS to save energy.
+PAS Node isn't perfect at absorbing PAS. Some PAS doesn't get absorbed by a PAS Node. PAS that are not absorbed by a PAS Node are called **"Unabsorbed PAS"**; PAS absorbed by a PAS Node are called **"Absorbed PAS"**. Unabsorbed PAS lasts for 3 days before dissolving into the blood and getting reabsorbed by the heart (after the 3 days: PAS interacts with blood: causing it to dissolve into it).
 
-Genetics also plays a role in PASN absorption speed and as you might have guessed: PASN absorption is trainable. The average PASN absorption speed is 8 PAS/s.
+Unabsorbed PAS isn't a bad thing: the PAS Organ can theoretically produce limitless amounts of PAS but PAS production requires energy. The PAS Organ can reuse unabsorbed PAS to save energy.
 
-Now, let's talk about how detached souls can train. Detached souls can only train PASO and PASN because PAS itself isn't exactly trainable.
+Genetics also plays a role in PAS Node absorption speed and PAS Node absorption is trainable. The average PAS Node absorption speed is 8 PAS/s.
 
-Detached souls can train these properties of PASO and PASN, they are:
+Now, let's talk about how detached souls can train. Detached souls can only train their PAS Organ and PAS Nodes.
 
-*For PASO*:
+Detached souls can train these properties of the PAS Organ and PAS Nodes, they are:
+
+*For the PAS Organ*:
 - PAS production rate.
 - PAS quality (PAS speed).
 
-*For PASN*:
+*For PAS Nodes*:
 - Storage.
 - Absorption speed.
 - PAS conversion speed.
 
-To train these properties: detached souls need PAS (absorbed by a PASN) to increase each of the properties. Think of it like trading, PAS is the currency and the properties are the products, you exchange the currency (PAS) for the product (trainable properties of PASO and PASN).
-
-Again, detached souls can just do this; must be experienced, not describable.
+To train these properties: detached souls needs to exchange their PAS to increase each of the properties (MBE). Think of it like trading; PAS is the currency and the properties are the products, you exchange the currency (PAS) for the product (trainable properties of the PAS Organ and PAS Nodes).
 
 Here is a table on how much PAS is required for each improvement for reference:
 
-
-| PASO/PASN | Improvement | Amount |PAS Required|
+| PAS Organ/PAS Node | Improvement | Amount |PAS Required|
 |-----------|-------------|--------|------------|
-|    PASO   |  Production | 1 PAS/s|   50 PAS   |
-|    PASO   |   Quality   | 1 cm/s |   50 PAS   |
-|    PASN   |   Storage   | +1 PAS |   50 PAS   |
-|    PASN   |  Absorption | 1 PAS/s|   50 PAS   |
-|    PASN   |  Conversion |-1 minute| 100 PAS   |
+| PAS Organ |  Production |+1 PAS/s|   50 PAS   |
+| PAS Organ |   Quality   |+1 cm/s |   45 PAS   |
+|  PAS Node |   Storage   | +1 PAS |   30 PAS   |
+|  PAS Node |  Absorption | 1 PAS/s|   50 PAS   |
+|  PAS Node |  Conversion |-1 minute|  55 PAS   |
 
+There is a formula to calculate how much PAS a detached soul will gain in a certain amount of time (when PAS reaches the PAS Node) for one PAS Node. The formula is:
 
-There is a formula to calculate how much PAS a detached soul will gain in a certain amount of time (when PAS reaches the PASN) for one PASN. The formula is:
+$P=min(A,R)\times T$
 
-$P = min(A, R) \times T$
+P (PAS gained) means the total amount of PAS gained, measured in PAS. A (Absorption) means how much a PAS Node absorbs per second, measured in PAS/s. R (pRoduction rate) means how much PAS is produced by the PAS Organ per second, measured in PAS/s. T (Time) means the specified time, measured in seconds.
 
-P (PAS gained) means the total amount of PAS gained, measured in PAS. A (Absorption) means how much a PASN absorbs per second, measured in PAS/s. R (pRoduction rate) means how much PAS is produced by PASO per second, measured in PAS/s. T meas the specified time, measured in seconds.
-
-The min() function is there because if A > R then: P = R because if a PASN can absorb more than the PAS there then: it will just absorb the PAS there since A doesn't magically create more PAS. If A < R then: P = A because the PASN cannot absorb the full PAS.
+The min() function is there because if A>R: P=R because if a PAS Node can absorb more than the PAS there: it will just absorb the PAS there since A doesn't magically create more PAS. If A<R: P=A because the PAS Node cannot absorb the full PAS.
 
 Let's do some examples:
 
-*Example #1: A > R*
+*Example #1 (A>R)*:
 
-Plug in A as 20 PAS/s, R as 10 PAS/s and T as 240s (4 minutes).
+Let A=20 PAS/s, R=10 PAS/s and T=240 s (4 minutes).
 
-> min outputs R. R = 10.
-> 10 × 240 = 2,400
+> min outputs R. R=10  
+> 10×240=2,400
 
-**Answer:** You get a total of 2,400 PAS or 2.4 kPAS in 4 minutes, 10 PAS every second.
+**Answer:** A total of 2,400 PAS or 2.4 kPAS in gained 4 minutes; 10 PAS every second.
 
-*Example #2: A < R*
+*Example #2 (A<R)*:
 
-Plug in A as 8 PAS/s, R as 30 PAS/s and T as 10s.
+Let A=8 PAS/s, R=30 PAS/s and T=10 s.
 
-> min outputs A. A = 8.
-> 8 × 10 = 80.
+> min outputs A. A=8  
+> 8×10=80
 
-**Answer:** You get a total of 80 PAS in 10 seconds, 8 PAS every second.
+**Answer:** A total of 80 PAS is gained in 10 seconds; 8 PAS every second.
 
 ### Multiple Invading Souls
 
-Multiple invading souls can possess one soulspace. When one invading soul enters inside the soulspace: the soulspace shrinks the invading soul and attached soul to preserve space for I-Cassidy, the soulspace can do this multiple to multiple souls and can theoretically do it infinitely.
+Multiple invading souls can possess one soulspace. When one invading soul enters inside the soulspace: the soulspace shrinks the invading soul and host soul to preserve space for I-Cassidy. The soulspace can do this to multiple souls (resulting in lesser and lesser sizes). The limit is 20 souls per soulspace (19 invading souls and 1 host soul).
 
-When an invading soul is out of the soulspace, they return to their original size and the attached soul returns to their original size aswell.
+When an invading soul is out of the soulspace: they return to their original size and the host soul returns to their original size aswell.
 
 If there are multiple souls and one invading souls get kicked out/leaves: the other souls inside the soulspace slightly increase in size and the kicked out/left soul returns to their original size.
 
