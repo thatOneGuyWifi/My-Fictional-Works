@@ -368,7 +368,7 @@ The distance penalty rule also applies here: areas farther from the point gets l
 Here is the formula which calculates how much IIPE is gained from single SIIPC/EBIIP:
 
 ```math
-\boxed{E=\frac{X}{M}+max\left(0, \begin{cases}
+\bbox[2pt]{E=\frac{X}{M}+max\left(0, \begin{cases}
   P+\frac{P\times (P+1)}{2} & P\leq A \\
   P+\frac{(P+(P-A))\times (A+1)}{2} & P>A
 \end{cases}\right)}
