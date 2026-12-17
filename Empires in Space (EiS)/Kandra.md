@@ -368,48 +368,25 @@ The distance penalty rule also applies here: areas farther from the point gets l
 Here is the formula which calculates how much IIPE is gained from single SIIPC/EBIIP:
 
 ```math
-E=\frac{X}{M}+\begin{cases}
+E=\frac{X}{M}+max\left(0, \begin{cases}
   P+\frac{P\times (P+1)}{2} & P\leq A \newline
   P+\frac{(P+(P-A))\times (A+1)}{2} & P>A
-\end{cases}
+\end{cases}\right)
 ```
 
-PCL:
-
-comment_symbol(//)
-
-// comments are ignored by PCL. Used for documentation.
-
-function EXIT(number)  
-    &nbsp;&nbsp;&nbsp;&nbsp;if number = 0 then  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;exit of formula // this exits/stops the formula since X or M can't be 0.  
-    &nbsp;&nbsp;&nbsp;&nbsp;end of if  
-end of function
-
-function ICE(P, A):  
-    &nbsp;&nbsp;&nbsp;&nbsp;if P <= A then  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;output P + P × (P + 1) ÷ 2  
-    &nbsp;&nbsp;&nbsp;&nbsp;else then // if P > A. Only useful in aIIPE, where myPa might be greater than concentrated/entire area  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;output P + (P + (P - A)) × (A + 1) ÷ 2  
-    &nbsp;&nbsp;&nbsp;&nbsp;end of if  
-end of function
-
-end of PCL
-
-The formula is split into two sections: the main (Expander) formula $PCL:EXIT \left( \frac{X}{M} \right)$ and the ICE (Bonus) formula $max(0, PCL:ICE(P, A))$.
 Here: E (Expansion) means the total amount of IIPE gained in a second, measured in tIIPE/s, aIIPE/s or vIIPE/s.
 
 *Main Formula (Expander Formula):*
 
-X (eXpander) means the amount of IIP Expander you are using, measured in tex, aex or vex.
+X (eXpander) means the amount of IIP Expander used, measured in tex, aex or vex.
 
 M (Mass) means the total area of the concentrated/entire area, measured in grams.
 
-What the EXIT() function does is exit the formula if $\frac{X}{M} = 0$ because if the main formula is 0: then no IIPE is gained, period (undefined [what you get when dividing by 0] = 0).
+This is the main part of the formula; what someone absolutely needs for IIPE. As you can see: the main formula is much simpler than the ICE formula; it's only division.
+
+Note that if $\frac{X}{M} = 0$: E=0. ICE's formula won't be in effect.
 
 *ICE Formula (Bonus Formula):*
-
-The formula is separated from the main formula with a "+" as ICE is a bonus; not something exactly fundamental to IIP training.
 
 P (Point) means how much IIPE the point will give you, measured in cg, myPa or cm².
 
