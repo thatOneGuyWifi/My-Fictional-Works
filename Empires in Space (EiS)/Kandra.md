@@ -365,9 +365,14 @@ The distance penalty rule also applies here: areas farther from the point gets l
 
 #### Formulas (IIP)
 
-I've written a formula that calculates how much IIPE you gain from single SIIPC/EBIIP. I will be using something called "Pseudo Code Language" (PCL). PCL is something I made up to make the formula be better understood instead of using math notation (And also because I am not the best at math and a programmer).
+Here is the formula which calculates how much IIPE is gained from single SIIPC/EBIIP:
 
-$E = PCL:EXIT \left( \frac{X}{M} \right) + max(0, PCL:ICE(P, A))$
+```math
+E=\frac{X}{M}+\begin{cases}
+  P+\frac{P\times (P+1)}{2} & P\leqA \newline
+  P+\frac{(P+(P-A))\times (A+1)}{2} & P>A
+\end{cases}
+```
 
 PCL:
 
