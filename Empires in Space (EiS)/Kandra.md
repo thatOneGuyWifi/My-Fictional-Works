@@ -369,7 +369,7 @@ Here is the formula which calculates how much IIPE is gained from single SIIPC/E
 
 ```math
 E=\frac{X}{M}+max\left(0, \begin{cases}
-  P+\frac{P\times (P+1)}{2} & P\leq A \newline
+  P+\frac{P\times (P+1)}{2} & P\leq A \\
   P+\frac{(P+(P-A))\times (A+1)}{2} & P>A
 \end{cases}\right)
 ```
