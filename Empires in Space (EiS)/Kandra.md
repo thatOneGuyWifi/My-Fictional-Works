@@ -1171,15 +1171,17 @@ Like most religions, Rismatre has gods. A lot of gods, they are polytheist. Here
 - Onaras: The god of the sun. Onaras is seen with long yellow hair, orange eyes, tan skin and a athletic body, wearing a yellow tunic. He is described having a charismatic personality. In many stories: he punishes sinner who made some horrible sins but also to lead sinners to the light; he is seen as both the punisher and savior. His smile is described to be bright enough to light up an entire city.
 - Janaie: The goddess of the moon. Janaie is seen with long wavy gray hair, brown eyes, white skin and a mature body, wearing a white peplos. She is described having a kind, caring and motherly personality. She finds the people of Asutra and Yiutra fascinating with all their inventions they made and ways of live. In many stories: she helps lost people find their way in the night. She is married to Onaras.
 
-There are other gods but these are the major ones, also being worshiped by most Rismatris.
+There are other gods but these are the major ones.
 
-Gods/Goddesses have angels who work under them, they share some of the power as their respective god. Their purpose is so spread their god's words and teachings to others. In many stories: angels are seen saving people.
+Gods/Goddesses have angels who work under them. They share some of the power as their respective god/goddess. Their purpose is so spread their god's/goddess's words and teachings to others. In many stories: angels are seen saving people.
 
-Rismatris either worship one god or multiple gods (most gods, including all the major gods doesn't mind a devotee worshiping other gods).
+Rismatris either worship one god/goddess or multiple gods/goddess. Rismatri gods/goddesses do not mind having their followers worship other gods/goddesses
 
-Worship in Rismatre is not something seen as mandatory but rather option. Rismatris believes the gods are powerful and doesn't necessarily need their worship. Worship instead is seen as an act of expressing gratitude towards the gods. A Rismatri can never worship any god and that still would be considered fine.
+Worship in Rismatre is not seen as mandatory but rather optional. Rismatris believes that the gods/goddesses doesn't necessarily need their worship. Worship instead is seen as an act of expressing gratitude towards the gods/goddesses. A Rismatri can never worship any god and that still would be considered fine.
 
-Despite worship being optional, high-tier priest and priestess has a lot of power and influence in ancient afterlife Egypt. Ancient afterlife Egypt had a democratic-ish government and to be the king of ancient afterlife Egypt, you needed to be a priest.
+Despite worship being optional, high-tier priests and priestesses had a lot of power and influence in ancient afterlife Egypt. There are 5 tiers to priesthood: **"Invaga"**: the lowest tier, starting as a complete beginner, assistants to other higher level priests and helping around the **"Verkan"**, Rismatre's place of worship. **"Senvaga"**: a tier above Invaga, they are in charge of a respective Verkan and leads during worship in said Verkan. **"Oturvaga"**: a tier above Senvaga, they manage their municipality's worship matters of their respective gods/goddesses they worship, they host and manage ceremonials or festivals, they lead municipality-wide worship. **"Kasvaga"**: a tier above Oturvaga, basically Oturvaga but in a province level. **"Yenvaga"**: the highest tier, they represent their respective god/goddess in their country and hosts nation-wide ceremonials and festivals.
+
+Ancient afterlife Egypt had a oligarchical theocratic government. Every 10 years: the Yenvagas would come together to select the next pharaoh by discussing over a set of days. Only priests/priestesses—excluding Yenvagas themselves—could become the next pharaoh of ancient afterlife Egypt; so anyone from Invaga to Kasvaga could become the next pharaoh of ancient afterlife Egypt if the Yenvagas choose so.
 
 Unlike in abhramic religions for to be a priest/nun who can't get a partner and must be fully devoted to god, in Rismatre: it is actually encouraged for priests and priestesses to have partners. In ancient afterlife Egypt a priest/priestess having multiple partners were seen with higher status as in Rismatre: polygamy is allowed, so an average high-tier priest/priestess has 3—6 partners OR is a partner to another priest/priestess.
 
