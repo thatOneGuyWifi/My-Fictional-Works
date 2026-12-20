@@ -997,138 +997,22 @@ If there are multiple souls and one invading souls get kicked out/leaves: the ot
 
 ## Arkensis Substance (AS)
 
-Afterlife Special Status Substance (ASSS); as the name states; are substances in the afterlife semi-world which behaves exotically; different from how normal matter behaves.
+Arkensis Substance are substances in the afterlife semi-world that behaves in exotic ways; different from normal matter.
 
-Normal physics does not properly explain how each ASSS works: so a new branch if physics called "Arkensis Physics" got invented (only existing in the afterlife).
+In Arkensis Substance: there is a **"Arkensis Base"**. An Arkensis Base is a substance (solid, liquid or gas) that can have different properties based on each Arkensis Substance. It's the "base" where "flavors" (properties) are added. Arkensis Base is not made up of atoms (which should be obvious) but are their own thing. They really can't be divided down into atoms, an Arkensis Base is one singular unit.
 
-Arkensis Physics tries to explain ASSS as much as possible but similar to Quantum Physics, the "how" and "why" are not properly explained.
+Arkensis is named after its discoverer: **"Moteto Arkensis"**.
 
-You might be wondering: why is it named "Arkensis Physics" and not "Afterlife Special Status Substance (ASSS) Physics"? What even is "Arkensis"?
+Typically, Arkensis Substances does not interact with normal matter.
 
-Arkensis are substances that are located inside atoms, specifically located in either the nucleus of an atom or the atomic orbit that affects the atom in an exotic way. Arkensis are fundamental substances; not made of anything else other than itself.
-
-Arkensis do not look like perfect round spheres, their shape changes every nanosecond. Arkensis's shape is better described as changing spheroids; they constantly change, having indents and bulges at random spots but it has a consistent sphere shape. Arkensis's size is the size of a proton.
-
-Arkensis can be divided into two types based on its location: "Nuclear Arkensis" and "Orbital Arkensis".
-
-Nuclear Arkensis are located inside the nucleus of an atom and Orbital Arkensis are located in the atom's orbit (where the electrons lie).
-
-Arkensis does not have any charge like protons and electrons.
-
-Arkensis can do two things: either modify a function of an element (like hydrogen, helium, oxygen, gold, etc) in an exotic way while having most of the element's properties or completely turn it to a new element, called an **"Arkensis Element"**. You can actually know if an Arkensis will only modify an element or make a new one based on how many Nuclear Arkensis there are: if the number of protons and Nuclear Arkensis are the same, then: it will only modify the element, if the number of Nuclear Arkensis and protons are **not** the same; i.e there are less or more Nuclear Arkensis; then: it will be an Arkensis Element.
-
-The number of Orbital Arkensis also affects how an element or Arkensis element behaves, think of them as adding more behaviors mixed with the already exotic behaviors.
-
-Modified Elements are written as:
-
-> $\text{[Element Symbol]}^{A[number\ of\ Orbital\ Arkensis]}$
-
-For example: $Au^{A10}$ is Arkensis gold with ten Orbital Arkensis.
-
-Arkensis Elements are written as:
-
-> ${}^{A(number\ of\ Orbital\ Arkensis)}$[Arkensis Element Symbol (looks similar to normal element symbols)]
-
-Most Arkensis Elements don't interact with normal matter but most modified elements do interact with normal matter. "Most" is a keyword here because this may not always be true due to Arkensis's unpredictable nature.
-
-Arkensis Elements and modified elements usually interact with eachother (keyword "usually")
-
-### List Of ASSS
-
-- **Souls**:
-
-Yes, the soul itself; attached souls, detached souls and pseudo-souls; are classified as an ASSS. 
-
-Souls are mostly made up of modified elements with it having an Arkensis Element called "Soulus" (ᴬSo).
-
-Soulus lets souls have all the interesting properties it has, but you see: Souls are special even in ASSS as it is recognized by Kandra to be unkillable (except for Pseudo-souls) and thus: cannot be killed.
-
-Soulus usually looks yellow in color and comes as solids (Freezing/Melting Point: 892 °C, Boiling/Condensing Point: 2,235 °C). In souls: they come in small particles inside blood cells and skin cells.
-
-Before we go, I want to clarify the **soulspace** is not an ASSS. The soulspace is a *space*; a special branch of the afterlife semi-world; not substance.
-
----
-
-- **Tuvlums**:
-
-Tuvlums are made of an Arkensis Element called "Pontolum" (ᴬPt).
-
-Pontolum, just like Soulus usually looks yellow in color and comes as solids (Freezing/Melting Point: 1,176 °C, Boiling/Condensing Point: 2,508 °C).
-
-Pontolum is very flexible and stretchable. It interestingly doesn't interact with modified elements but does interact with the soulspace.
-
-Pontolum usually has 12 Orbital Arkensis but the end of Tuvlums which are connected to an organ has 23 Orbital Arkensis to each Pontolum which strangely does make Pontolum interact with the modified elements. The reason for why the end has 23 Orbital Arkensis Pontolums is to be connected with the organ to get energy, as for why 23 Orbital Arkensis make Pontolum interact with modified elements is unclear.
-
----
-
-- **Syovos**:
-
-Just like tuvlums, The Syovos is also made of Pontolum. The ends of the Syovos are covered in a Soulus which seems to make the connection possible.
-
-The Soulus coating is made of 23 Orbital Arkensis which makes the Soulus not interact with modified elements.
-
-So it seems like 23 Orbital Arkensis inverses the Arkensis Element's interaction with modified element (might not be applicable to all).
-
----
-
-- **E-SSPCAS**:
-
-E-Cassidy is made up of modified elements for the biological matter and Soulus.
-
-E-Cassidy's skin is replaced with Soulus: giving E-Cassidy it's yellow look.
-
----
-
-- **PCA Cells**:
-
-PCA Cells are made of an Arkensis Element called "Kavak" (ᴬKv).
-
-Kavak usually looks yellow and usually coming in solids (Freezing/Melting Point: 962 °C, Boiling/Condensing Point: 3,576 °C). It is known for being hard and rigid.
-
-Each PCA cells have different number of Orbital Arkensis which seems to make each PCA cell have different functions.
-
-Here is a table of the number of Orbital Arkensis each PCA cells have:
-
-| PCA Cell | No. Of Orbital Arkensis |
-|----------|:-------------------------:|
-|  B-D-PCA |           12            |
-|  S-D-PCA |           29            |
-|  T-D-PCA |           13            |
-|  I-D-PCA |           46            |
-|  B-O-PCA |            9            |
-| IB-O-PCA |           22            |
-|  R-O-PCA |           10            |
-| SB-O-PCA |           31            |
-| SIB-O-PCA|           40            |
-|  S-O-PCA |            5            |
-|  O-O-PCA |            7            |
-
-
----
-
-- **PAS**:
-
-PAS is made up of an Arkensis Element called "Tenilus" (ᴬT).
-
-Tenilus usually looks pink and is usually a liquid (Freezing/Melting Point: 5 °C, Boiling/Condensing Point: 120 °C).
-
-Tenilus interestingly increases PPI for some odd reason.
-
----
-
-- **PASN**:
-
-PASN is also made up of Tenilus but with 3 Orbital Arkensis which makes it a solid; increasing the points (Freezing/Melting Point: 765 °C, Boiling/Condensing Point: 1,127 °C).
-
-The Tenilus also interestingly seems to convert the Tenilus (PAS) to PPI.
-
----
-
-- **PPI Slash/Shield**:
-
-PPI Slashes and Shields are both made of an Arkensis Element called "Varmitos" (ᴬVm).
-
-Varmitos usually looks purple and usually is a solid (Freezing/Melting Point: 920 °C, Boiling/Condensing Point: 1,947 °C). It is sharp and durable, making it a good fit for PPI slashes and shields.
+I've already mentioned all each Arkensis's Substance's properties and Arkensis Substance but here is a quick list of Arkensis Substances
+- [Tuvlums](#how-an-organism-dies)
+- [The Syovos](#the-syovos)
+- [External SoulSpace Possession Counter Action System](#external-soulspace-possession-counter-action-system-e-sspcas)
+- [PCA Cells](#internal-soulspace-possession-counter-action-system-i-sspcas)
+- [PAS](#how-to-gain-ppi-and-train-it)
+- [PAS Nodes](#how-to-gain-ppi-and-train-it)
+- [PPI Slash/Shield](#how-to-gain-ppi-and-train-it)
 
 ## Society
 

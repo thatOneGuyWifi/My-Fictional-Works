@@ -56,8 +56,6 @@
 
 ## [Arkensis Substance (AS)](Kandra.md#arkensis-substance-as)
 
-### [List Of ASSS](Kandra.md#list-of-asss)
-
 ## [Society](Kandra.md#society)
 
 ### [Rismatre](Kandra.md#rismatre)
