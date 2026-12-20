@@ -1183,11 +1183,11 @@ Despite worship being optional, high-tier priests and priestesses had a lot of p
 
 Ancient afterlife Egypt had a oligarchical theocratic government. Every 10 years: the Yenvagas would come together to select the next pharaoh by discussing over a set of days. Only priests/priestesses—excluding Yenvagas themselves—could become the next pharaoh of ancient afterlife Egypt; so anyone from Invaga to Kasvaga could become the next pharaoh of ancient afterlife Egypt if the Yenvagas choose so.
 
-Unlike in abhramic religions for to be a priest/nun who can't get a partner and must be fully devoted to god, in Rismatre: it is actually encouraged for priests and priestesses to have partners. In ancient afterlife Egypt a priest/priestess having multiple partners were seen with higher status as in Rismatre: polygamy is allowed, so an average high-tier priest/priestess has 3—6 partners OR is a partner to another priest/priestess.
+Unlike in abhramic religions—where a priest/nun can't get a partner and must fully devote themselves to god—in Rismatre: having a partner or multiple for that matter was seen as normal; priests/priestesses can devote themselves to both their gods/goddesses and partner(s). In ancient afterlife Egypt: a priest/priestess having multiple partners was seen as a high-tier status, so an average high-tier priest/priestess had 3-6± partners.
 
-In Rismatre: women are seen as equal to men and had no women-specific restrictions. Women in Rismatre are as free as men and could do whatever they wanted as long as they didn't commit any sin/crime. In many stories women could be seen in powerful roles or in traditional roles.
+In Rismatre: women are seen as equal to men and had no women-specific restrictions. Women in Rismatre are as free as men and could do whatever they wanted as long as they didn't commit any sin/crime. In many stories: women could be seen in powerful roles or in more traditional roles.
 
-Similar to Christianity, There is something called the "10 Major Virtues" (Nos Gunus Opart) and "10 Major Sins" (Nos Gunus Kasman). The 10 Major Virtues are:
+Similar to Christianity, there are **"10 Major Virtues" (Nos Gunus Opart)** and **"10 Major Sins" (Nos Gunus Kasman)** in Rismatre. The 10 Major Virtues are:
 - Kindness.
 - Charity.
 - Faith in god(s).
@@ -1198,9 +1198,9 @@ Similar to Christianity, There is something called the "10 Major Virtues" (Nos G
 - Love.
 - Self-control.
 - Humility.
-- Compassion
+- Compassion.
 
-And Here are the 10 Major Sins:
+The 10 Major Sins are:
 - Pride.
 - Envy.
 - Wrath.
@@ -1212,47 +1212,47 @@ And Here are the 10 Major Sins:
 - Deceit.
 - Corrupting others.
 
-Just like there are gods, there are also devils in Rismatre. Devils are the opposites of gods, gods are seen as good and devils are seen as evil. Devils; like gods; control an aspect of reality in Rismatre, most of them being seen as evil by Rismatre. Just like there are major gods, there are major devils. Here are the major devils:
-- Nastur: The devil of fire. Nastur has long red hair, black eyes, tan skin and an muscular physique. He is described having an arrogant and boastful personality, being easily angered. In many stories: Nastur commits a bunch of arson.
-- Enkas: The devil of adultery. Enkas has long black hair pink eyes, white skin and a curvy and voluptuous body. She is described having a flirty and manipulative personality. She mainly uses her body to manipulate desperate men. In many stories: she corrupts men and women to cheat on their partner(s).
-- Kansin: The devil of despair. Kansin has black short hair, yellow eyes, black skin and a athletic body. He is described having an mocking and dominating personalities. Kansin derives joy from seeing others in despair; often being called the first sadist. In many stories: he brings despair to people.
-- Anul: The devil of pain. Anul has yellow short hair, red eyes, tan skin and a bulky muscular body. He is described having a cold and indifferent personalities. Anul is highly egotistical, seeing himself as better than the people in Asutra and Yiutra and even seeing himself better than most gods and devils. In many stories: he inflicts pain to others to past the time.
-- Pasjin: The devil of envy. Pasjin has long green hair, red eyes, white skin and a feminine body. She is described as having an hateful and cold personality. She is known to be very hateful for seemingly no reason other than to just hate. Pasjin is very envious herself, hating the gods and devils who live better than her. In many stories: her vicinity can spike up sudden jealousy.
-- Tandan: The devil of natural disasters. Tandan has short, messy, navy blue hair; gray eyes; white skin and a lean physique. He is described having a cold and calculating personality. He has no sympathy or empathy for anyone other than himself; often being called the first psychopath. In many stories: he usually brings natural disasters.
-- Vurham: The devil of manipulation. She has long straight black hair, blue eyes, tan skin and a curvy and mature body. She is described as being manipulative and having charismatic personality to corrupt others. She is described as thinking of only herself; so a narcissist. In many stories: She corrupts people to go against the gods.
-- Gabni: The devil of greed. Gabni has short red hair, purple eyes, black skin and a feminine body. She is described having a calculating and opportunistic personality. Gabni steals other people's valuable items and in recent times: bring financial misfortune to others. She has a room in her palace that is filled with gold, gems and other valuable items.
+Just like there are gods/goddesses, there are also devils in Rismatre. Devils are the opposites of gods/goddesses; gods/goddesses are seen as good and devils are seen as evil. Devils—like gods—controls an aspect of reality in Rismatre, most of them being seen as evil by Rismatre. Just like there are major gods, there are major devils. The major devils are:
+- Nastur: The devil of fire. Nastur has long red hair, black eyes, tan skin and an muscular physique, wearing a red ripped exomis. He is described having an arrogant and boastful personality, being easily angered. In many stories: Nastur commits a bunch of arson.
+- Enkas: The devil of lust. Enkas has long black hair pink eyes, white skin and a curvy and voluptuous body, wearing a revealing beaded net dress with a cowrie-shell hip belt. She is described having a flirty and manipulative personality. She mainly uses her body to manipulate desperate men. In many stories: she corrupts men and women to cheat on their partner(s).
+- Kansin: The devil of despair. Kansin has black short hair, yellow eyes, black skin and a athletic body, wearing a black himation. He is described having an mocking and dominating personality. Kansin derives joy from seeing others in despair; often being called the first sadist. In many stories: he brings despair to people.
+- Anul: The devil of pain. Anul has yellow short hair, red eyes, tan skin and a bulky muscular body, wearing a black-and-red toga. He is described having a cold and indifferent personality. Anul is highly egotistical, seeing himself as better than the people in Asutra and Yiutra and even seeing himself better than most gods and devils. In many stories: he inflicts pain to others for joy.
+- Pasjin: The devil of envy. Pasjin has long green hair, red eyes, white skin and a feminine body, wearing a dark green-and-black ripped stola. She is described as having an hateful and cold personality. She is known to be very hateful for seemingly no reason other than to just hate. Pasjin is very envious herself, hating the gods/goddesses and devils who live better than her. In many stories: her vicinity can spike up sudden jealousy.
+- Tandan: The devil of natural disasters. Tandan has short, messy, navy blue hair, gray eyes, white skin and a lean physique, wearing a dark red chlamys. He is described having a cold and calculating personality. He has no sympathy or empathy for anyone other than himself; often being called the first psychopath. In many stories: he brings natural disasters.
+- Vurham: The devil of manipulation. She has long straight black hair, blue eyes, tan skin and a curvy and mature body, wearing transparent linen cloth over her shoulders—covering her breasts—and over her hips; covering her genitalia. She is described as being manipulative and having a charismatic personality to corrupt others. She is described as thinking of only herself; a narcissist. In many stories: She corrupts people to go against the gods/goddesses.
+- Gabni: The devil of greed. Gabni has short red hair, purple eyes, black skin and a feminine body, wearing a purple silk robe and expensive jewelry. She is described having a calculating and opportunistic personality. Gabni steals other people's valuable items and in recent times: bring financial misfortune to others. She has a room in her palace that is filled with gold, gems and other valuable items.
 
-A god and devil can control the same thing, it's just the one represents the good side and the other represent the evil side.
+A god/goddess and devil can control the same thing. It's just one represents the good side and the other represent the evil side.
 
-The opposite to angels are demons, demons work under devils, they also share some power as their respective devil. Their purpose is to spread evil, misfortune and despair to others. In many stories: devils corrupt people, bring them despair, misfortune, etc.
+The opposite of angels are demons. Demons work under devils. They also share some power as their respective devil. Their purpose is to spread evil, misfortune and despair to others. In many stories: devils corrupt people, bring them despair, misfortune, etc.
 
-Unlike abhramic religions, there isn't a single book that tells you all about Rismatre, instead: there is an official collection of books called the **"Vagsan"** which tells you all about Rismatre. Here are all the books:
+Unlike abhramic religions, there isn't a single book that tells you all about Rismatre. Instead: there is an official collection of books called the **"Vagsan"** which tells all about Rismatre. Here are all the books:
 - Marutres: A book listing most of the sins and good acts in Rismatre.
 - Kamaras: A book detailing on all the gods and devils in Rismatre.
 - Danil: A collection of stories in Rismatre.
 - Yuni: A collection of songs in Rismatre used for worship and fun.
-- Tarbas: A collection of food recipes in Rismatre used for worship and fun.
+- Tarbas: A collection of food recipes in Rismatre used for worship and regular cooking.
 - Fuss: A guide for how to be a priests/priestess and what to do.
 - Janbak: A book detailing the justice and punishment system of Rismatre.
 - Inmal: A book detailing the culture of Rismatre and ancient afterlife Egypt.
 
 Rismatre is technically the oldest religion in EiS; coming even before Hinduism (the oldest religion in the inlife).
 
-It should be clear that all the fantastical elements of Rismatre (the gods, the devils, the stories) are all fictional inside the EiS universe (it is fiction inside fiction) but a bunch of Rismatris believe them as to be real.
+It should be clear that all the fantastical elements of Rismatre (the gods, the devils, the stories) are all fictional inside the EiS universe (it's fiction inside fiction) but a bunch of Rismatris believe them as to be real.
 
 #### The Rise Of Rismatre
 
-Rismatre was developed in ancient afterlife Egypt but it didn't stay there, it spread and it spread **quickly**.
+Rismatre was developed in ancient afterlife Egypt but it didn't stay there, it spread and it spread *quickly*.
 
 Afterlife Egypt was ruled by an country named **"Armus"**. Armus expanded into the deeper parts of the Nile along with the coast of Egypt. Armus then started to grow further; spreading into the desert of Egypt. By now, Rismatre was spread all over afterlife ancient Egypt so that really didn't make Rismatre rise, that happened when Armus met another country down south.
 
-That country was called "Sunus", located in Sudan, and it didn't follow Rismatre or knew what it was. Armus invaded and annexed Sunus to its territories and with that spread Rismatre to Sunus. The people there was fascinated by the religion and adopted it.
+That country was called "Sunus", located in Sudan. It didn't follow Rismatre or knew what it was. Armus invaded and annexed Sunus, and spread Rismatre to Sunus. The people there was fascinated by the religion and adopted it.
 
-Armus then decided to go west (where Libya is) and came across 5 different countries: Armus annexed them to and Rismatre spread there. Armus annexed another country into south of Sunus; occupying northern Ethiopia and most of Eritrea.
+Armus then decided to go west (where Libya is) and came across 5 different countries, Armus annexed them too and Rismatre spread. Armus annexed another country into south of Sunus; occupying northern Ethiopia and most of Eritrea.
 
-Armusi (people of Armus) scholars had heard about the land of the east (afterlife Middle East) and their cultures being different from other parts of the world (Africa. Afterlife Middle East is also different from inlife Middle East), so Armusi scholars decided to head east to spread about the teachings of Rismatre and so Rismatre spread all over the Middle East.
+Armusi (people of Armus) scholars had heard about the land of the east (afterlife Middle East) and their cultures being different from other parts of the known world (Africa. Afterlife Middle East is also different from inlife Middle East). So Armusi scholars decided to head east to learn more about the land and spread about the teachings of Rismatre and so Rismatre spread all over the Middle East.
 
-Then Armus itself decided it'd conquer the entire land of the east. Armus set up a campaign to take over all of the land of the east and long story short: Armus took all of the Middle East along with the western parts of Persia (Iran), Turkey and most of Balkan Europe; getting a small part of Ukraine and Moldova.
+Then Armus itself decided it'd conquer the entire land of the east. Armus set up a campaign to take over all of the land of the east and long story short: Armus took all of the Middle East along with the western parts of Persia (Iran), Turkey and most of Balkan Europe, getting a small part of Ukraine and Moldova.
 
 While Armus was a major factor in spreading Rismatre Armus wasn't the only thing causing the spread. Armusi scholars and priests/priestesses traveled different parts of the afterlife world to spread the teachings of Rismatre. A lot of people from other religions or no religions got converted to Rismatre; the major reason being most of their religions gave a sense of the afterlife but Rismatre gave a better and accurate explanation.
 
@@ -1260,7 +1260,7 @@ Soon, it wasn't only Armusi scholars and priest/priestesses who spread Rismatre,
 
 While all of this was happening, Rome in the afterlife was born in the Italian Peninsula. This might not seem to be very significant information at first but the Roman Empire is going to become Armus's worst enemy.
 
-Rome was very reluctant to adopt Rismatre as they had their own gods but they decided to combine both aspects of the Roman gods mythology and Rismatri gods and mythology into something called "Roman-Rismatre".
+Rome was very reluctant to adopt Rismatre as they had their own gods/goddesses but they decided to combine both aspects of the Roman gods mythology and Rismatri gods/goddesses and mythology into something called **"Roman-Rismatre"**.
 
 Armus was not very happy about Rome butchering their religion with adding their own gods and mythology but they didn't care much; back then Rome was just a small state, it wasn't like they could gain any influence.
 
@@ -1272,80 +1272,82 @@ This war lasted for 6 years, none of them being winners as they both took and lo
 
 Both Armus and the Roman Empire didn't last forever. Armus was the first one to go due to a civil war and the Roman Empire soon followed. But because Armus and the Roman Empire collapsed doesn't mean Rismatre collapsed. Rismatre was booming; it became the largest religion in afterlife earth.
 
-Due to Rismatre's popularity and dominance: other religions had less influence in the afterlife. Actually, many people from different religions who died and came to the afterlife converted to Rismatre.
+Due to Rismatre's popularity and dominance: other religions had less influence in the afterlife. Many people from different religions who died and came to the afterlife converted to Rismatre.
 
 #### The Fall Of Rismatre
 
-The fall started to happen around 200 CE (the afterlife countries used Armus's year system so it was Year 3,330 there). The fall didn't happen suddenly or dramatically, it happened slowly, gradually.
+The fall started to happen around 200 CE (the afterlife countries used Armus's year system so it was Year 3,330 there, Year 1=3130 BCE). The fall didn't happen suddenly or dramatically, it happened slowly, gradually.
 
-By Year 3,330, the people started to get more into science and started to understand more; they understood how things actually worked. People started to find discovers and invent things years; decades; before they were found and invented in the inlife.
+By Year 3,330, the people started to get more into science and started to understand more; they understood how things actually worked. People started to find discovers and invent things years, decades, before they were found and invented in the inlife.
 
-New scientific discoveries and inventions shouldn't have caused for Rismatre to fall, and it didn't at first; but it did spark some doubt in some people.
+New scientific discoveries and inventions shouldn't have caused for Rismatre to fall, and it didn't at first, but it did spark some doubt in some people.
 
-As more things get discovered: scientists who believed and Rismatre stopped believing in the fantastical solutions it gave; and some of the common people started to follow.
+As more things got discovered: scientists who believed and Rismatre stopped believing in the fantastical solutions it gave, and some of the common people started to stop believing too.
 
 The belief in Rismatre dwindled by each generation. Newer generations started to question the text and content in Rismatre; mostly targeting the fantastical elements. With more and more discoveries found: newer generations started to "leave" Rismatre.
 
-When humanity achieved space travel and contact with other (dead) alien species, the belief in Rismatre dwindled further as Rismatre was only based on Earth (and loosely based on space).
+When (afterlife) humanity achieved space travel and got in contact with other (dead) alien species: the belief in Rismatre dwindled further as Rismatre was only based on Earth (and loosely based on space).
 
-Then the biggest hit came to Rismatre; and all religions; the discovery of Kandra (in the afterlife; which happened way before in the inlife). Now, people knew what actually made and governs their universe and now had no reason to believe in any of the fantastical elements of Rismatre (or other religions).
+The biggest hit came to Rismatre—and all religions—was the discovery of Kandra (in the afterlife; which happened way before in the inlife). Now, people knew what actually made and governs their universe and had no reason to believe in any of the fantastical elements of Rismatre (or other religions).
 
 But because less people started to believe in Rismatre doesn't mean any new religion took its place, people just started to become more irreligious overall.
 
-I kind of lied about the *fall of Rismatre, people did stop believing in the fantastical elements of Rismatre and started to become more irreligious; I didn't like about that. But the cultural aspects of Rismatre never died, people still practiced Rismatri festivals and other cultural practices; just in a more irreligious and secular manner.
+Because of belief in Rismatre fell didn't mean its impact in afterlife culture was also suddenly gone. Unlike the belief, the culture of Rismatre stayed. Rismatri celebrations and festivals are still celebrated; just in a more irreligious and secular way.
 
 Also, Rismatre is still the largest religious group in the afterlife.
 
 ### How Afterlife Society Works
 
-Discoveries and inventions in the afterlife happened much faster because nobody could die; afterlife humanity achieved space travel when in 1000 CE (Year 4,100).
+Discoveries and inventions in the afterlife happened much faster because nobody could die; afterlife humanity achieved space travel in 1000 CE (Year 4,130).
 
 Unlike The Combine figuring out most of Kandra Physics in the inlife, Kandra Physic's discovery in the afterlife was much more decentralized; people from different nations discovered different aspects of Kandra.
 
 #### Calendar & Time
 
-When countries no longer became bound to one country and was spread all over galaxies: using Earth's calendar and time system everywhere would be highly inaccurate. To solve this problem: the afterlife people decided to use the inlife's Intergalactic Calendar and Intergalactic Time (before then they were using the Gregorian Calendar as the Intergalactic Calendar). The Intergalactic Calendar and Time was made by the "Intergalactic Travel Organization" (ITO).
+When countries no longer became bound to one planet and was spread all over galaxies: using Earth's calendar and time system over other planet's time system isn't something the other aliens would agree on using, and using only one alien's calendar and time system wasn't something humans and other aliens would agree on. So, they made a new calendar and time system called the **"Standard Calendar And Time System" (SCATS)**. In SCATS: 50 hours=1 day, 20 days=1 month, 15 months=1 year, 60 seconds=1 minute, 60 minutes=1 hour. SCATS was adopted around 1500 CE (Year 4,630).
 
-*Intergalactic Calendar*:
+However SCATS was later abandoned in favor of using the **"Intergalactic Time Coordination Management System" (ITCMS)**. ITCMS was made by the people of inlife after reaching space travel. Specifically, ITCMS was made by the **"Intergalactic Travel Organization" (ITO)** (an inlife organization).
 
-The Intergalactic Calendar is an arbitrary calendar not really based on anything. It has 10 months, each month has 30 days.
+**ITCMS Calendar**:
+
+The ITCMS Calendar is an arbitrary calendar not really based on anything. It has 10 months, each month has 30 days.
 
 The hierarchy is as follows:
-- Year (made of 10 months)
-    - Month (made of 2 sub-months, 30 days)
-        - Sub-month (made of 3 weeks, 15 days)
-            - Week (made of 5 days)
-                - Days (made of 30 hours)
+- Year (made of 10 months).
+    - Month (made of 2 sub-months, 30 days).
+        - Sub-month (made of 3 weeks, 15 days).
+            - Week (made of 5 days).
+                - Days (made of 30 hours).
 
-ITO did not give any names to the months, days or anything; they write it as "([Year No.] IY), (Month [Month No.]), (Sub-month [Sub-month No.]), (Week [Week No.]), (Day [Day No.])", this is because the ITO wanted each language to give them names so everyone could use them.
+The ITO did not give any names to the months, days or anything. They write it as: "\[Year No.] IY, Month \[Month No.], Sub-month \[Sub-month No.], Week \[Week No.], Day \[Day No.]", this is because the ITO wanted each language to give them the names so everyone could use them.
 
-In English: the month name are like ours but the last two months are now called "September-October" and "November-December". The 2 sub-month name of September-October and November-December are September, October; November, December (going first to second) respectively. The two sub-month name for the other month are called "Jupius" (first sub-month, named after the Roman god Jupiter) and "Minervus" (second sub-month, named after the Roman god "Minerva").
+In English: the month name are similar to the Gregorian calendar but the last two months are now called **"September-October"** and **"November-December"**. The 2 sub-month name of September-October and November-December are September, October; November, December (going first to second) respectively. The two sub-month name for the other months are called "Jupius" (first sub-month, named after the Roman god Jupiter) and "Minervus" (second sub-month, named after the Roman god "Minerva").
 
-The day names in english are also similar to the month names, with the last day of the week being called "Saturday-Sunday".
+The day names in english are similar to the Gregorian calendar with the last day of the week being called "Saturday-Sunday".
 
-To write down the year in the Intergalactic Calendar, write it as:
+To write down the year in the ITCMS Calendar, write it as:
 
-> [Year Number] IY
+> Y IY where Y is the year number
 
-IY means "Intergalactic Year". To write the year that was before the invention of the Intergalactic Calendar: replace IY with BIY (Before Intergalactic Year); BIY works exactly like BCE/BC.
+IY means "Intergalactic Year". To write years that was before the invention of the ITCMS: replace IY with BIY (Before Intergalactic Year); BIY works exactly like BCE/BC (BC/AD).
 
-*Intergalactic Time*:
+*ITCMS Time*:
 
-In Intergalactic Time: 30 seconds makes 1 minute, 60 minutes make up 1 hour and 30 hours make up a day.
+In ITCMS Time: 60 seconds=1 minute, 60 minutes=1 hour and 30 hours=1 day.
 
-To write time in Intergalactic Time, write it as:
+To write time in ITCMS Time, write it as:
 
-> [Hour]:[Minute] IT
+> H:M IT where H is hour and M is minute
 
-IT means Intergalactic Time". It works similarly to military time but it is now 30 hours instead of 24.
+IT means "Intergalactic Time". It works similarly to military time but it is now 30 hours instead of 24.
 
-Intergalactic Calendar and Intergalactic Time is useful for intergalactic matters but in planetary matter: people use the local (planetary) calendar and time.
+ITCMS is useful for intergalactic matters but for planetary matter: people use the local (planetary) calendar and time.
 
----
+#### Others (How Afterlife Society Works)
 
 So as you know afterlife countries went to war... How? This is the same question the early humans had to go through.
 
-Since nobody could die: how was war going to happen? To answer this question, they made up rules for how war in the afterlife should go. To win a war: the party had to annex the other, both parties agree on a treaty or one party surrenders. To win a battle: the party had to capture/immobilize all the opposing soldiers or the opposition surrenders.
+Since nobody could die: how was war going to happen? To answer this question: they made up rules for how war in the afterlife should go. To win a war: the party had to annex the other, both parties agree on a treaty or one party surrenders. To win a battle: the party had to capture/immobilize all the opposing soldiers or the opposition must surrender.
 
 After the war: all the captured soldiers was sent to their country they were serving.
 
@@ -1359,42 +1361,11 @@ So for a while: prison and jail was the go to way to punish criminals; much like
 
 However, rehabilitation centers became more popular over the years for its effectiveness for crime reduction and because it was seen as more humane. More countries adopted shorter prison sentences and rehabilitation right after.
 
-After the Great Afterlife War (see [The Great Afterlife War](#the-great-afterlife-war)), rehabilitation centers became the default way to "punish" criminals; prison became an option for only the worst and rehab right after.
+When someone dies: they appear in the afterlife's counterpart of the inlife place. That is not good. What if someone died in the road and appear in the afterlife which also has a road there? They could get hit by another vehicle and the both would get sent to the hospital. A lot of people die in the hospital, what if someone dies there and an operation is happening in the afterlife's counterpart? They'd fall upon the patient and cause more complications then they came with; plus disrupting the operation.
 
-When someone dies: they appear in the afterlife's counterpart if the inlife place. That is not good. What if someone died in the road and appear in the afterlife which also has a road there? They could get hit by another vehicle and the both would get sent to the hospital. A lot of people die in the hospital, what if someone dies there and an operation is happening in the afterlife's counterpart? They'd fall upon the patient and cause more complications then they came with; plus disrupting the operation.
-
-And this happened; people who just died appearing in places not meant for them. To solve this: countries use kandra manipulation to flag areas where souls cannot appear in, instead they are appear right outside the flagged areas, these areas are called **"Appearance Exclusion Zone" (AEZ)**.
+And this happened; people who just died appearing in places not meant for them. To solve this: People use kandra manipulation to flag areas where souls cannot appear in. They are appear right outside the flagged areas, these areas are called **"Appearance Exclusion Zone" (AEZ)**.
 
 AEZs are buildings, properties, busy roads, etc. Things that you think are probably an AEZ is probably an AEZ.
-
-### The Great Afterlife War
-
-The Great Afterlife War is a major war in the afterlife that changed how afterlife society worked from then (being similar to the two World Wars in the inlife). The Great Afterlife war was a intergalactic war that span between galaxies. The war happened around when it was the 1800s in the inlife.
-
-The war had two groups: the **"Xilian Front" (ɕi.li.ɛn)** and the **"Akten Front" (æk.ten)**. Long story short: the Akten Front won the war; multiple war crimes were committed by both sides.
-
-But the war revealed a major flaw in their society: that despite being in the afterlife; a place of eternal rest after death; the afterlife was far from that. The question was: were they going to keep letting this happen? Their answer was **no** (not really).
-
-All the participating countries from both parties created the **"Afterlife Peace and Prosperity Organization" (APPO)**. APPO's function was simple: bring peace and prosperity to the afterlife; and it's safe to say it does it's job well. It's a better UN.
-
-Almost all afterlife countries are members of APPO.
-
-APPO knew that if it wanted to be effective in its policies: they needed the same thing that gives countries their power, the military. So, APPO created the **"Gamma Force"**. The Gamma Force is one of the most elite military forces in the afterlife, their soldiers are highly trained in kandra manipulation. The Gamma Force is not located in any singular country but across multiple countries so that not one country has a major hold on the Gamma Force.
-
-The Gamma Force's job is simple: when war happens between two or more countries: monitor those areas to make the countries follow standard war rules (as previously stated) and to stop any possible war crimes. If however a country thinks another country did commit a war crime while the Gamma Force was not there: they can go to international court (held by APPO) to discuss this, whichever country is found guilty is prompted to make the opposition win that battle; refusal is met with the Gamma Force.
-
-The Gamma Force also *occasionally* ends government in countries if there is evidence they severely oppress and harm their population on purpose. 
-
-In APPO, there is the **"Financial Branch"** which monitors the international economy to keep everything stable.
-
-With the formation of APPO, work life changed significantly. APPO has stated out rules that each business/field of work needs to follow so working doesn't feel like a pain, they are called the **"Work Rules & Regulation"**. Some of those rules are:
-- There at least need to be 2 off-work days for employees; this can be broken if something majorly important is happening.
-- Employees must to not be forced to work overtime.
-- Shift hours should be in a reasonable range based on the planet's day-and-night cycle and the field of work.
-- Pay should be reasonable depending on the money revenue, the field of work and the work/effort the employee puts in. Leaves/absence for emergencies should not reduce the employee's pay.
-- Businesses/fields of work cannot disturb an employee's personal life by any means. They cannot fire a employee for their personal lives unless they ruin that business/field of work's reputation.
-
-Most countries and businesses follows APPO's work rules & regulations. If an employee believes the place they work under break any of these rules and the country's court doesn't do anything about it: they can bring it to international court.
 
 # The EiS Universe
 

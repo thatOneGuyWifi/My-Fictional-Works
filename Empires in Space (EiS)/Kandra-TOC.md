@@ -72,7 +72,7 @@
 
 #### [Calendar & Time](Kandra.md#calendar-time)
 
-### [The Great Afterlife War](Kandra.md#the-great-afterlife-war)
+#### [Others (How Afterlife Society Works)](others-how-afterlife-society-works)
 
 # [The EiS Universe](Kandra.md#the-eis-universe)
 
