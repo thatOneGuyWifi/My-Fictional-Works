@@ -585,7 +585,7 @@ Let T=54.5 ds and B=25 brl.
 
 Let T=12 ds and B=83 brl.
 
-> $\frac{12}{18.5}=0.\overline{6}$  
+> $\frac{12}{18}=0.\overline{6}$  
 > 0.668+83=83.668 (rounded)  
 > max outputs 83.668
 
@@ -1253,39 +1253,33 @@ AEZs are buildings, properties, busy roads, etc. Things that you think are proba
 
 # The EiS Universe
 
-The EiS universe is in the shape of a sphere; think of it as a perfectly round ball.
+The EiS universe is in the shape of a sphere; a perfectly round ball.
 
-In EiS: dark energy does not exist, instead something called **"Dark Glue"** replaces dark energy. Dark glue keeps the EiS universe's shape as it is; it doesn't let it expand or collapse. If dark glue didn't exist: the Big Crunch would've happened due to gravity. Due to dark glue: the EiS universe will not die and exist forever. Dark glue is calked dark glue because it holds the universe like a glue but doesn't interact with light.
+In EiS: dark energy does not exist, instead something called **"Dark Glue"** replaces dark energy. Dark glue keeps the EiS universe's shape as it is; it doesn't let it expand or collapse. If dark glue didn't exist: the Big Crunch would've happened due to gravity. Due to dark glue: the EiS universe will not die and exist forever (as long as nothing destroys it). Dark glue is called dark glue because it holds the universe like a glue but doesn't interact with light.
 
-In 1998: astronomers were trying to measure how much expansion was slowing down because even without dark energy: the universe would keep expanding, gravity would be the thing slowing the expansion until it started to shrink. What they found instead is the universe did not expand or shrink at all; it stayed completely as it was; so the scientists came up with dark glue to explain this. So the discovery of dark glue happened before the discovery of kandra.
+In 1998: astronomers were trying to measure how much the universe's expansion was slowing down because even without dark energy: the universe would keep expanding but gravity would be slowing the expansion until it started to shrink. What they found instead is that the universe did not expand or shrink at all; it stayed completely as it was. So the scientists came up with dark glue to explain this. The discovery of dark glue happened before the discovery the of kandra.
 
-The EiS universe is connected with another non-kandra universe. The connection happened due to a war between the Authoritative Combine and the Democratic Combine (the war is called the "Combine War". The war is also the reason of The Combine's collapse). A non-kandra universe was moving at speeds faster than light and entered the kandra multiverse. It was heading towards the EiS universe but was going to pass it, but due to the Combine's use of kandra manipulation: it caused a glitch where the EiS universe temporarily produced it's own gravity and the universe got caught it: causing it to slam with the EiS universe and make cause another glitch where a portal (like a wormhole) to that universe got created at the Authoritative Combine and Democratic Combine border because most of the kandra manipulation warfare happening there. Surprisingly, that is the only instance of kandra manipulation being cause of a kandra glitch, glitch from kandra manipulation have never been recorded since then.
+While kandra is the primary power system and the thing that made EiS, there is a secondary power system called **"Chargic Energy" (CE)**. In CE: There is **"Positive Energy" (PE)"** and **"Negative Energy" (NE)**. PE comes from positive charges like protons and cations and NE comes from negative charges like electrons and anions. With PE: one can make stuff, with NE: one can destroy stuff. I will not be going further into Chargic Energy as this document is about Kandra.
 
-Kandra fixed the gravity production from the EiS universe but not the portal as it determined the glitch is not major enough.
+Chargic Energy however did not initially exist in EiS, it was brought there. How? EiS's Kandra glitched into grabbing a piece of close-by reality and injecting it into EiS, that close-by reality being Chargic Energy.
 
-That universe gave a new alien species called "demons" (called demons because they look like demons; not that they are actually demons) and Chargic Energy, the secondary power system of EiS (but we will not get into it in this document). Kandra made demons into a part of kandra because kandra recognizes as any life inside it should be a part of it.
-
-Chargic Energy; though separate from kandra; follows kandra inside the EiS universe.
-
-The EiS universe in EiS is called "Erison" (named after The Combine scientist who discovered kandra) and the non-kandra universe is called "Delmos" (named after the demon who introduced Chargic Energy to EiS), together they are called the "Erison-Delmos dual-universe" or "EiS dual-universe" (this name is not canon inside EiS).
-
-In the EiS dual-universe: the future does not exist, only the present and past does; this means there is no "fate" or "destiny" in EiS and actions have effects.
+In EiS: the future does not exist, only the present and past does; this means there is no "fate" or "destiny" in EiS and actions have effects on the future.
 
 # Kandra Can Make Mistakes
 
-Sometimes, even kandra can make mistakes, these mistakes are called **"Kandra Glitch(es)"**. Kandra glitches doesn't happen often; that would be chaos; kandra glitches happen rarely but when they happen: they have a structure to them.
+Sometimes, even kandra can make mistakes, these mistakes are called **"Kandra Glitch(es)"**. Kandra glitches doesn't happen often; that would be chaos. Kandra glitches happen rarely but when they happen: they have a structure to them.
 
 Kandra glitches are usually minor so they really don't concern kandra and usually do not get "fixed" by kandra.
 
-Kandra glitches are rare but they are found quite often, so an organization called **"Anomalous Phenomena Research Organization" (APRO)"** was made to study them. APRO was originally a department of The Combine but after it got split into the Authoritative & Democratic Combine: it turned into an international organization; operating on multiple space nations.
+Kandra glitches are rare but they are found quite often, so an organization called the **"Anomalous Phenomena Research Organization" (APRO)"** was made to study them. APRO was originally a department of The Combine but after it got split into two countries called Authoritative & Democratic Combine: it turned into an international organization; operating on multiple space nations.
 
 APRO gives name to the anomalies they find, and they have a structure in naming anomalies, the structure is:
 
-> ANP-\[Safety Symbol]\[Special ID]
+> ANP-si where s is the Safety Symbol and i is the Special ID
 
 (ANP means "ANomalous Phenomenon").
 
-Safety Symbol indicates how safe or dangerous the anomaly is, the symbols are:
+Safety Symbol indicates how safe or dangerous the anomaly is. The symbols are:
 - S: safe.
 - P: might have potential harmful effects but safe.
 - M: mildly harmful.
@@ -1296,9 +1290,9 @@ Safety Symbol indicates how safe or dangerous the anomaly is, the symbols are:
 
 Special IDs are usually two numbers (but can be more).
 
-APRO also gives the anomalies nicknames because trying to remember what is what with the structured names can be complicated; the structured names are called **"Anomaly IDs"**.
+APRO also gives the anomalies nicknames because trying to remember what is what with the structured names can be complicated. The structured names are called **"Anomaly IDs"**.
 
-APRO is informally call the "real life SCP Foundation" (in EiS) because both deal with anomalies.
+APRO is informally called the "real life SCP Foundation" (in EiS) because both deal with anomalies.
 
 # Kandra Manipulation
 
