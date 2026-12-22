@@ -1296,7 +1296,7 @@ APRO is informally called the "real life SCP Foundation" (in EiS) because both d
 
 # Kandra Manipulation
 
-Now that we are familiar with what kandra is, it's time to get to the main part of the document—the reason I even made this—the power system; aka **"Kandra Manipulation"**. As the name implies: kandra manipulation is manipulating kandra to do what you want it to do; however manipulating kandra is easier said than done.
+Now that we are familiar with what kandra is, it's time to get to the main part of the document, the meat and juice of the document, the reason I even made this power system, aka **"Kandra Manipulation"**. As the name implies: kandra manipulation is manipulating kandra to do what one wants it to do; however manipulating kandra is easier said than done.
 
 Technically: anything that is made out of kandra or is related/connected to kandra can use kandra manipulation but practically: only intelligent life (like humans or alien species) are the only ones who can manipulate kandra because objects don't have wants and animals don't even know what kandra is.
 
@@ -1304,91 +1304,80 @@ Let's begin by understanding what stability is.
 
 ## Stability
 
-What is stability? To put it simply: stability is the connection you have with a kandra force; the more stability you have with a kandra force means the more connected you are with a kandra force; think of it as having a "friend", the more close you are with your friend: the more stable your friendship is (and more things you can get away with). Stability is a property of a person (specifically: their soul).
+What is stability? To put it simply: stability is the connection one has with a kandra force; the more stability one has with a kandra force: the more connected one is with that kandra force. Think of it as having a "friend"; the more close you are with your friend: the more stable your friendship is (and more things you can get away with). Stability is a property of a person; specifically: their soul.
 
-Despite stability being the connection you have with a kandra force, you'll see how stability is used more as a resource later in the document.
+Despite stability being the connection one has with a kandra force, you'll see how stability is used more as a resource later in the document.
 
 Stability is the very thing that even lets someone do kandra manipulation; without stability: a person cannot perform kandra manipulation.
 
-Now you might be asking: how does one even gain stability with a kandra force? What's the training method? For someone to gain stability with a kandra force: they have to fully focus on the thing the kandra force controls; for example: if someone wants to gain stability with the kandra-gravitational force: they have to fully focus on thinking about gravity. Visualizing can help someone stay focused.
+For someone to gain stability with a kandra force: they have to fully focus on the thing the kandra force controls; for example: if someone wants to gain stability with the kandra-gravitational force: they have to fully focus on thinking about gravity. Visualizing about the thing can help someone stay focused.
 
-Sounds easy right? And to be honest: it kinda is. But this doesn't mean gaining stability is a piece of cake: focusing fully on something isn't exactly easy; your mind (probably) tends to wander off and that stops you from gaining stability.
+Sounds easy right? Well, it depends on one's focus; most people's mind can't fully focus on something for too long and tends to wander off to other thoughts. People who can keep their focus for longer will have a easier time gaining stability than people who can't. But one doesn't have to worry too much. If one loses focus mid-gaining: the time doesn't reset to 0, it stops where the focusing stopped and is continued when focused on again.
 
-You will notice gaining stability when you feel something when focusing—that is you gaining stability—the more stability you have: the more intense the feeling gets, the feeling is called **"Kanfel" (kandra + feel)**. The feeling is not describable/must be experienced; like how you cannot fully describe how physical pain feels like to someone who is born with Congenital insensitivity to pain (CIP, someone who cannot feel physical pain). Most of our world is shaped by subjective experiences and kandra manipulation is no different. Stability with different forces each feel different. Kanfelling can actually help you keep focus.
+When one gains stability: they can feel the stability inside them (MBE). The more stability one has: the more intense the feeling is. Stability with different kandra forces feels different. One can only feel stability when they focus on the force of said stability; they cannot feel it if their mind is somewhere else. This is because a person doesn't get overwhelmed by the constant feeling.
 
-When you stop focusing on the thing that the kandra force controls: you also stop feeling the stability (kanfelling). You will feel it again when focusing back on the thing the kandra force controls.
+Another way to gain stability is by fully focusing on thinking about the ID of a kandra force. Kandra forces have IDs; we will get to them later (or you can see CALL in [Universal Roots](#universal-roots)).
 
-Another way to gain stability is by fully focusing on thinking about the ID of a kandra force. Kandra forces have IDs; we will get to them later.
+Stability is measured in stb (**st**a**b**ility) and follows the metric system. There is something called the **"Kandra Force Value Hierarchy (KFVH)**. It's a hierarchy that states: the broader the force: the more value the force has, and the more value a force has: the more time it takes to gain 1 stb. Let's say: a kandra force has 1 val (val measures value), then it would take 1 seconds to gain 1 stb, a kandra force that has 10 val would take 10 seconds to gain 1 stb.
 
-Stability is measured in stb (**st**a**b**ility) and follows the metric system. 1 second of focusing = 1 stb gained, however this isn't entirely true. There is something called the **"Kandra Force Value Hierarchy (KFVH)**. It's a hierarchy that states: the broader the force: the more value the force has, and the more value a force has: the more time it takes to gain 1 stb. Let's say: a kandra force's has 1 val (val measures value), then it would take 2 seconds to gain 1 stb. Value is added to time (1 s + 1 val = 2 s); so if a kandra force has 2 val: it would take 3 seconds to gain 1 stb.
+A fundamental force has 300 val (5 minutes) and each force below has a lesser val; so a sub force of a fundamental force will have less value and a sub force of that sub force has a lesser value and so on. There is a pattern on how the value decreases of each sub force, it's: $300-10F$ where F is the number of forces below the sub force is from the fundamental force. A sub force below a fundamental force has 290 val, a sub force that is 2 forces below has 280 val and so on. The value of a kandra force cannot be 0 or a negative number; so after going down 30 sub forces: the value of every sub force is 1.
 
-A fundamental force has 299 val (which means 300 s or 5 min = 1 stb) and each force below has a lesser val; so a sub force of a fundamental force will have less value and a sub force of that sub force has a lesser value and so on. There is a pattern on how the value decreases of each sub force, it's: 299-(10×[number of forces below the sub force is]); so a sub force below a fundamental force has a value of 289, a sub force that is 2 forces below will have the value of 279 and so on. The value of a kandra force cannot a negative number; so after going down 30 sub forces: the value will be 0.
+There is a way to fasten up gaining stability and that is by something called **"Familiarity"**. Familiarity is when a kandra force gets familiar with someone, which: reduces the time for gaining stability. A person gains familiarity by gaining stability. 2 minutes of gaining stability=1 fam (fam measures familiarity). Just like stability, familiarity is a property of someone (their soul).
 
-There is a way to fasten up gaining stability and that is by something called **"Familiarity"**. Familiarity is when a kandra force gets familiar with you, which: reduces the time for gaining stability. A person gains familiarity by gaining stability, 2 minutes of gaining stability = 1 fam (fam measures familiarity). Just like stability, familiarity is a property of you (your soul).
+Familiarity divides the time by itself; so if one is gaining stability with a fundamental force and they have 15 fam: it would take 20 second to gain 1 stb instead of 5 minutes.
 
-Familiarity divides the time by itself; so if you gaining stability with a fundamental force and you have 15 fam: it would take 20 second to gain 1 stb instead of 5 minutes.
+Note that the familiarity gained is only for the kandra force one were gaining stability with; if one was gaining stability with the kandra-gravitational force and gained familiarity from it: the familiarity won't work for not any other force other than the kandra-gravitational force. The same is said for stability as well; if one gains stability with the kandra-gravitational force: they won't get it for any others. One can have multiple stabilities and familiarities.
 
-Note that the familiarity you gain is only for the kandra force you were gaining stability with; if you were gaining stability with the kandra-gravitational force and you gain familiarity from it, then: the familiarity will only work for the kandra-gravitational force, not any others. The same is said for stability as well; if you gain stability with the kandra-gravitational force: you won't get it for any others. You can have multiple stabilities and familiarities.
+If one gains stability with a force: one can use all the forces below said force; if one gained stability with the kandra-biology force: they can manipulate all the sub forces below like the kandra-human force, kandra-blood force, etc.
 
-However, if you gain stability with a force: you can use all the forces below the force you gained stability for; so if you gained stability with the kandra-biology force: you can manipulate all the sub forces below like kandra-human force, kandra-blood force, etc.
-
-Familiarity however is a bit different from stability; of course there is their different function but they also last differently. For stability: once you gain it: you won't lose it until you use it. For familiarity: for every 60 hours (roughly 3 days or 2 days and 12 hours) you don't gain stability: you will lose 1 fam.
+Familiarity is a bit different from stability. Of course there is their different functions but they also last differently. For stability: once one gain it: they won't lose it until used. For familiarity: for every 216 ks (kilo-seconds. Roughly 3 days or 2 days and 12 hours) one doesn't gain stability: they will lose 1 fam.
 
 There is a formula to calculate how my stability you gain, that formula is:
 
-$S = \frac{T\times max\left(1,F\right)}{V+1}$
+$S=\frac{T\times max\left(1,F\right)}{V}$
 
-Where S means the total stability gained (measured in stb), T means the time spent on gaining stability (measured in seconds), V means the value of a kandra force (measured in val) and F means the familiarity you have with that force (measured in fam). max() prevents F being 0 otherwise S also becomes 0.
-
-It can also be written as:
-
-$S = \frac{T\times max\left(1,F\right)}{max\left(1,\left(299+1\right)-10\times D\right)}$
-
-Where D is how many forces down a force is and max() prevents the denominator from being 0 or a negative number. But people usually use the first formula
+Where S (Stability) is the total stability gained (measured in stb), T (Time) is the time spent on gaining stability (measured in seconds), V (Value) is the value of a kandra force (measured in val) and F (Familiarity) is the familiarity one has with that force (measured in fam). The max() prevents F=0 otherwise S=0.
 
 You might be asking: didn't you say familiarity divides the total time it takes for 1 stb? Why are we multiplying familiarity with time? Now you could write it as:
 
-$\frac{T}{\frac{V+1}{F}}$
+$S=\frac{T}{\frac{V}{F}}$
 
-But we could simplify that to: $T\times \frac{F}{V+1}$ which further simplified is $\frac{T\times F}{V+1}$ and add max(1,F) to prevent the formula being 0.
+But we could simplify that to: $S=T\times \frac{F}{V}$ which further simplified is $S=\frac{T\times F}{V}$ and add $max(1,F)$ to prevent the formula being 0.
 
-Now let's do some examples:
+Let's do some examples:
 
-*Example #1*:
+*Example #1 (Standard)*:
 
-Let's say: you gain stability for 10 minutes with the kandra-gravitational force and you have 15 fam. We know kandra-gravitational force has 299 val since it is a fundamental force.
+Let V=300 val, T=10 minutes, F=15 fam.
 
-> convert 10 minutes into seconds: 600 s  
+> convert minutes into seconds: 600 s  
 > max outputs 15 fam  
 > 600×15=9,000  
-> 299+1=300  
-> $\frac{9000}{300} = 30$
+> $\frac{9000}{300}=30$
 
-**Ans**: S = 30 stb.
+**Answer**: S=30 stb.
 
-*Example #2*:
+*Example #2 (F=0)*:
 
-Let's say: you gain stability for 8 minutes with a kandra force with the value of 199 val and you have 0 fam.
+Let V=200 val, T=8 minutes, F=0 fam.
 
-> convert 8 minutes into seconds: 480 s  
+> convert minutes into seconds: 480 s  
 > max outputs 1  
 > 480×1=480  
-> 199+1=200  
-> $\frac{480}{200} = 2.4$
+> $\frac{480}{200}=2.4$
 
-**Ans**: S = 2.4 stb.
+**Answer**: S=2.4 stb.
 
-*Example #3*:
+*Example #3 (V=1)*:
 
-Let's say: you gain stability for 5 minutes with a kandra force with the value of 0 val and you have 15 fam.
+Let V=1, T=5 minutes, F=15 fam.
 
-> convert 5 minutes into seconds: 300 s  
+> convert minutes into seconds: 300 s  
 > max outputs 15 fam  
 > 300×15=4,500  
-> 0+1=1  
 > $\frac{4500}{1} = 4500$
 
-**Ans**: S = 4,500 stb.
+**Answer**: S = 4,500 stb.
 
 ---
 
@@ -1576,17 +1565,17 @@ When two or more factors are called and they both have the same identifier name,
 
 The ID of a kandra force follows this structure:
 
-> \[fundamental force]\[how many forces down]\[placement]
+> FDP where F is the fundamental force, D is how many forces down and P is placement
 
-\[fundamental force] means what fundamental force the force lies in. 0 means mass, 1 means energy, 2 means gravity, 3 means space, 4 means time, 5 means electromagnetism, 6 means information.
+F means what fundamental force the force lies in. 0 means mass, 1 means energy, 2 means gravity, 3 means space, 4 means time, 5 means electromagnetism, 6 means information.
 
-\[how many forces down] means how many forces down the kandra factor is; if it's only down by a fundamental force: it's just 0.
+D means how many forces down the kandra factor is; if it's only down by a fundamental force: it's just 0.
 
-\[placement] seems odd but it's relatively straightforward. Every kandra force has a placement, the leftmost force is 0 while every force after is an increment of 1.
+P seems odd but it's relatively straightforward. Every kandra force has a placement, the leftmost force is 0 while every force after is an increment of 1.
 
 The ID of a kandra factor follows this structure:
 
-> \[force ID]ArgSep\[Unique ID]
+> fArgSepU where f is the force ID and U is the Unique ID
 
 Every factor has a random set of numbers, that is the factor's unique ID.
 
@@ -1903,9 +1892,9 @@ In viewing a factor: the makespace/ansofilya of the factor shows up.
 
 ## Running A Kandra Factor
 
-Natural factors are always running, so we don't need to run them. Artificial factors on the other hand don't automatically run when created: they needed to be ran manually (MBE).
+Natural factors are always running. Artificial factors on the other hand don't automatically run when created: they needed to be ran manually (MBE).
 
-Running a factor costs stability. The amount of stability a factor needs depends on the overall change done by the factor. The more change = more stability required. The rule however goes much more deeper than simple more change done = more stability needed. There are 8 factors (not referring to kandra factors) that affect how much stability is required to run a kandra factor, those are: size, concept, intensity, change, speed, activation time, run time and distance.
+Running a factor costs stability. The amount of stability a factor needs depends on the overall change done by the factor. The more change: the more stability required. The rule however goes much more deeper than simple more change done = more stability needed. There are 8 factors (not referring to kandra factors) that affects how much stability is required to run a kandra factor. Those are: size, concept, intensity, change, speed, activation time, run time and distance.
 
 - **Size**: The total width, length and depth (x, y, z) of a shape in meters = the amount of stability required. That means if the shape is less than 1 meter: it will also cost less.
 
