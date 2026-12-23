@@ -1446,18 +1446,18 @@ Mathematical Operations are a special class of ansofs, used for mathematical ope
 
 |Ansof|Operation|Desc|
 |-----|---------|----|
-|<img src="images/Kandra/Ansof/addition.png">|addition (+)|Looks like a wavy plus sign|
-|<img src="images/Kandra/Ansof/subtraction.png">|subtraction (-)|Looks like a wavy minus sign|
-|<img src="images/Kandra/Ansof/multiplication.png">|multiplication (×)|Looks like a triangle without the horizontal line and a dot in the middle|
-|<img src="images/Kandra/Ansof/division.png">|division (÷)|Looks like a cane/candy cane|
-|<img src="images/Kandra/Ansof/equal.png">|equal (=)|Looks like ":"|
-|<img src="images/Kandra/Ansof/exponent.png">|exponent/power of (^)|Looks like an upside down capital E|
-|<img src="images/Kandra/Ansof/root.png">|root (√), root with no number defaults to a square root|Looks like a flipped root symbol|
-|<img src="images/Kandra/Ansof/greater_than.png">|greater than (>)|Looks like a right triangle without the horiztonal line pointed right|
-|<img src="images/Kandra/Ansof/less_than.png">|less than (<)|Looks like a right triangle without the horizontal line pointed left|
-|<img src="images/Kandra/Ansof/gte.png">|greater than or equal (≥)|greater than ansof symbol + equal ansof symbol inside|
-|<img src="images/Kandra/Ansof/lte.png">|less than or equal (≤)|less than ansof symbol + equal ansof symbol inside|
-|<img src="images/Kandra/Ansof/grouper.png">|Grouper ((), [], {}). Whatever inside them ia done first|Looks like a flipped elonged S|
+|<img src="images/Kandra/Ansof/addition.png" width="100" height="100">|addition (+)|Looks like a wavy plus sign|
+|<img src="images/Kandra/Ansof/subtraction.png" width="100" height="100">|subtraction (-)|Looks like a wavy minus sign|
+|<img src="images/Kandra/Ansof/multiplication.png" width="100" height="100">|multiplication (×)|Looks like a triangle without the horizontal line and a dot in the middle|
+|<img src="images/Kandra/Ansof/division.png" width="100" height="100">|division (÷)|Looks like a cane/candy cane|
+|<img src="images/Kandra/Ansof/equal.png" width="100" height="100">|equal (=)|Looks like ":"|
+|<img src="images/Kandra/Ansof/exponent.png" width="100" height="100">|exponent/power of (^)|Looks like an upside down capital E|
+|<img src="images/Kandra/Ansof/root.png" width="100" height="100">|root (√), root with no number defaults to a square root|Looks like a flipped root symbol|
+|<img src="images/Kandra/Ansof/greater_than.png" width="100" height="100">|greater than (>)|Looks like a right triangle without the horiztonal line pointed right|
+|<img src="images/Kandra/Ansof/less_than.png" width="100" height="100">|less than (<)|Looks like a right triangle without the horizontal line pointed left|
+|<img src="images/Kandra/Ansof/gte.png" width="100" height="100">|greater than or equal (≥)|greater than ansof symbol + equal ansof symbol inside|
+|<img src="images/Kandra/Ansof/lte.png" width="100" height="100">|less than or equal (≤)|less than ansof symbol + equal ansof symbol inside|
+|<img src="images/Kandra/Ansof/grouper.png" width="100" height="100">|Grouper ((), [], {}). Whatever inside them ia done first|Looks like a flipped elonged S|
 
 Negative numbers are written as: subtraction ansof + \[ansof number]; pretty much how we write negative numbers.
 
@@ -1811,7 +1811,7 @@ The activate suffix is almost always seen with SET. It sets the activation time 
 
 *Syntax*: SETruntime\[s] where s is time in seconds
 
-The runtime suffix is almost always seen with SET. It sets the run time of a factor; the default is 10 minutes.
+The runtime suffix is almost always seen with SET. It sets the run time of a factor; the default is 6 hecto-seconds (600 seconds or 10 minutes).
 
 ---
 
@@ -1906,42 +1906,57 @@ Something interesting happens when the formula reaches a point, we will use 1000
 
 The lowest a concept can cost is 30 stb so after a certain point: concepts will cost 30 stb, this is called the **"Final Point"**. The final point can be described as: when the formula gives a number less than 30 after reassessment: the formula stops and all the concepts below will cost 30 stb. The formula $1000-10A$ does not have a reassessment point but has a final point; after doing down 97 forces: the formula stops.
 
-*Intensity*: Intensity is related to concept. Intensity means how intense the concept is; for example: changing the gravity of earth by ×2. It also works the other way too; i.e, decreasing the number, for example: dividing earth's gravity by 2. Intensity can be described as changing the base number of a concept. The cost of intensity is based on whether if the base increases or decreases, if it is a increase, then: the changed base will be the cost, if it is a decrease, then: the cost will be the base number × the operand (if division), base number ^ the operand (if root) or base number + the operand (if subtraction. Operand means the number changing the base number. Any negative numbers will be absoulted).
+*Intensity*: Intensity is related to concept. Intensity means how intense the concept is; for example: changing the gravity of earth by ×2. Intensity also takes in the decreasing intensity of a concept; for example: dividing earth's gravity by 2. Intensity is best described as a change to the base number. Calculating the cost of increased intensity and decreased intensity uses different methods but are fundamentally the same. For increased intensity: the changed base number is the cost. For decreased intensity: b is the base number and o is the operand (the number changing the base). If b is subtracted: b+o, if b is divided: b×o, if b is rooted: b^o. Any negative numbers are absoulted.
 
-*Change*: Change is also related to concept. Change means changing a part of a concept; for example: creating gravity inside of a vacuum (the gravity doesn't have mass tied to it) or inversing the effects of gravity (making it a repellent). The cost of change is the same as the cost of the concept being changed; let's say a concept costs 1000 stb and we change that concept, the cost of change will be 1000; a total of 2000 since we add concept cost and change cost (along with all the other costs). Costs can stack; for example: if you change two concepts: one costing 1000 and another costing 700: then the total will be (1000+1000)+(700+700)=3400 
-But here is the thing: if the change does less overall change (if the gravity in the vacuum in our previous example only affects 1 person): then it will actually make running the factor cost *less*. Remember costs depends on overall change done, if less overall change is done: the cost is less. This change is called **"Inverse Change"**. Inverse Changes cuts the cost of the used concept by half; for example: if the concept being inverse changed cost 1000, the cost will be: $\frac{1000}{2}=500$.
-*Speed*: Speed does not measure the change of speed in something; intensity does that. Speed measures the speed of something which normally wouldn't have speed but does because of the factor. The cost of speed is how much speed is added, measured in km/h.
+*Change*: Change is also related to concept. Change means changing a part of a concept; for example: creating gravity inside of a vacuum (the gravity doesn't have mass tied to it) or inversing the effects of gravity (making it a repellent). The cost of change is the same as the cost of the concept being changed; the total cost being c+h or c×2 (can also be written as 2c) where c is concept and h is change. Let's say a concept costs 1000 stb and someone changes that concept: the cost of change will be 1000; a total of 2000. Costs can stack; for example: if someone changes two concepts: one costing 1000 and another costing 700: then the total will be (1000+1000)+(700+700)=3400 
+If the change does less overall change (if the gravity in the vacuum in our previous example only affects 1 person): then it will actually make running the factor cost *less*. Costs of running (artificial) kandra factors depends on overall change done. If less overall change is done: the cost is less. This change is called **"Inverse Change"**. Inverse Changes cuts the cost of the used concept by half; for example: if the concept being inverse changed cost 1000, the cost will be: $\frac{1000}{2}=500$.
+*Speed*: Speed does not measure the change of speed in something; intensity does that. Speed measures the speed of something which normally wouldn't have speed but does because of the factor. The cost of speed is how much speed is added, measured in km/ks.
 
-*Activation Time*: A factor takes 5 seconds to activate, you can set the activation time (with SET ACTIVATE) to more or less than 5 seconds. If >5: more stability will be required, if <5: that will reduce the cost to run the factor.
+*Activation Time*: A factor takes 5 seconds to activate but it can be changed (as previously shown in [Creating A Kandra Factor](#creating-a-kandra-factor)). If <5: more stability will be required, if >5: that will reduce the cost to run the factor.
 
-When <5: The cost will depend on the further down you go from five. Let's say: you set activation time to 4 seconds, the cost will be 1 stb; you set activation time to 3 seconds, the cost will be 2 stb; 2 seconds, 3 stb; 1 second 4 stb. The formula you can use for this is 5 - \[set activation seconds] = \[cost] or $5-B=C$.
-The next level down is 0.9-0.1, then 0.09-0.01 and so on. Let's use the formula 5-B=C here. Let B = 0.9, our pattern says C should equal 5 but 5-0.9=4.1, which isn't correct (B should be 5). So we use another formula for when B > 1. We use the formula $5+9(n-1)+(9-10^{n}B)$ where n means how many zeros are in B.
+When <5: It will cost $5-B=C$ where B is the set activation time and C is the cost. If the activation time is 4: C=1, if the activation time is 3: C=2 and so on until 0. Now, B doesn't stop at just 0, the next number below is 0.9 and it continues until 0.1, then 0.09-0.01, then 0.009-0.001 and so on. When B<1: the formula $5+9(n-1)+(9-10^{n}B)$ is used where n is how many zeros are in B.
 
-When >5: It lowers the cost of running the factor by \[cost of factor] - (\[set activation second] - 5) or $C-(B-5)$
+When >5: It will cost $S-(B-5)=C$ where S is the cost of the factor. This lowers cost because increasing activation time lowers cost (as previously mentioned).
 
-*Run Time*: A factor runs for 10 minutes, you can set the run time (with SET TIME) to more or less than 10 minutes. If <10 minutes: more stability required, if >10: the cost of running a factor is reduced.
+*Run Time*: A factor runs for 6 hecto-seconds (10 minutes) but it can be changed. If >6 minutes: more stability is required, if <6: the cost of running a factor is reduced.
 
-When <10: the formula $5-B=C$ works here to but it's inversed, 5 is 10 ($B-10=C$) and instead of going down: it's going up and it's measured in minutes.
+When <6: It will cost $B-6=C$ where B is set run time. If the runtime is 9 hecto-seconds: C=3,if the runtime is 12 hecto-seconds: C=6 and so on.
 
-When >10: the formula $C-(10-B)$ (for B≥1) and $C-(10+9(n-1)+(9-10^{n}B))$ (for B<1) works. Those formulas are basically the formulas for activation time but modified for run time.
+When >6: It will cost $S-(6-B)=C$ where S is the cost of the factor for B≥1 and $S-(6+9(n-1)+(9-10^{n}B))=C$ for B<1. This lowers cost because decreasing run time lowers cost (as previously mentioned).
 
-*Distance*: The further away a factor is activated from the user: the more stability it costs, measured in meters (you can say the user is the origin).
+A factor can also run permanently with SETruntime\[0]. It costs $C^2$ where C is the cost of the factor.
 
-Users can select multiple factors (from factor hub) to run multiple factors at the same time.
+*Distance*: The further away a factor is activated from the user: the more stability it costs, measured in meters (the user is the origin).
 
-When the user runs a kandra factor: thee user run a local instance of the factor. What that means is if the factor has local effects (the factor doesn't change a part of the universe everywhere; which is most factors): the factor will run where the user is running it. So, the factor can be run at different places by different users simultaneously.
+Users can select multiple factors (from FactorIndex) to run multiple factors at the same time.
 
-If the user does not have enough stability to run the factor, the factor won't run. If there are errors inside the factor: the factor won't run.
+When an artificial factor with local effects is ran: an instance of that factor is ran. So an artificial factor can be run differently by different users granted that the factor has local effects and not universal ones.
 
-A factor runs for 10 minutes (usually, when run time is not changed) and the user has to run it again after the 10 minutes. However: factors can be ran permanently/forever by SET TIME 0. The cost of a permanent running factor is \[base cost of the factor]^2.
+If the user doesn't have enough stability to run the factor: the factor won't run. If there are errors inside the factor: the factor won't run.
 
 Stopping a factor is called releasing a factor.
 
 The formula to calculate the total cost of running a factor is:
 
-$$
-\boxed{C = (X + Y + Z) + \begin{cases} 1000 - 10A - 100D & \text{if no change} \newline (1000 - 10A - 100D) \times 2 & \text{if change} \newline (1000 - 10A - 100D) \div 2 & \text{if -change} \end{cases} + \begin{cases} I & \text{if increase} \newline \begin{cases} J - O & \text{if subtraction} \newline J \div O & \text{if division} \newline \sqrt[O]{J} & \text{if root} \end{cases} & \text{if decrease} \end{cases} + V + \begin{cases} 5 - B & \text{if } B \geq 1 \newline 5 + 9(n-1) + (9 - 10^n B) & \text{if } B < 1 \end{cases} + (R - 10) + M}
-$$
+```math
+\boxed{
+  C=(X+Y+Z)+\begin{cases}
+    1000-10A-100D & \text{if no change} \\
+    (1000-10A-100D)\times 2 & \text{if change} \\
+    (1000-10A-100D)\div 2 & \text{if -change}
+  \end{cases}+\begin{cases}
+    I & \text{if increase} \\
+    \begin{cases}
+      J-O & \text{if subtraction} \\
+      J\div O & \text{if division} \\
+      \sqrt[O]{J} & \text{if root}
+    \end{cases} & \text{if decrease}
+  \end{cases}+V+\begin{cases}
+    5-B & B\geq 1 \\
+    5+9(n-1)+(9-10^nB) & B<1
+  \end{cases}+(R-6)+M
+}
+```
 
 $$
 \boxed{\text{if } B > 5 \text{: } C = (X + Y + Z) + \begin{cases} 1000 - 10A - 100D & \text{if no change} \newline (1000 - 10A - 100D) \times 2 & \text{if change} \newline (1000 - 10A - 100D) \div 2 & \text{if -change} \end{cases} + \begin{cases} I & \text{if increase} \newline \begin{cases} J - O & \text{if subtraction} \newline J \div O & \text{if division} \newline \sqrt[O]{J} & \text{if root} \end{cases} & \text{if decrease} \end{cases} + V + (R - 10) + M - (B - 5)}
