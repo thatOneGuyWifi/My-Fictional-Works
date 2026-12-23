@@ -1958,17 +1958,65 @@ The formula to calculate the total cost of running a factor is:
 }
 ```
 
-$$
-\boxed{\text{if } B > 5 \text{: } C = (X + Y + Z) + \begin{cases} 1000 - 10A - 100D & \text{if no change} \newline (1000 - 10A - 100D) \times 2 & \text{if change} \newline (1000 - 10A - 100D) \div 2 & \text{if -change} \end{cases} + \begin{cases} I & \text{if increase} \newline \begin{cases} J - O & \text{if subtraction} \newline J \div O & \text{if division} \newline \sqrt[O]{J} & \text{if root} \end{cases} & \text{if decrease} \end{cases} + V + (R - 10) + M - (B - 5)}
-$$
+```math
+\text{if } B>5\text{: } \boxed{
+  C=(X+Y+Z)+\begin{cases}
+    1000-10A-100D & \text{if no change} \\
+    (1000-10A-100D)\times 2 & \text{if change} \\
+    (1000-10A-100D)\div 2 & \text{if -change}
+  \end{cases}+\begin{cases}
+    I & \text{if increase} \\
+    \begin{cases}
+      J-O & \text{if subtraction} \\
+      J\div O & \text{if division} \\
+      \sqrt[O]{J} & \text{if root}
+    \end{cases} & \text{if decrease}
+  \end{cases}+V+(R-6)+M-(B-5)
+}
+```
 
-$$
-\boxed{\text{if } R < 10 \text{: } C = (X + Y + Z) + \begin{cases} 1000 - 10A - 100D & \text{if no change} \newline (1000 - 10A - 100D) \times 2 & \text{if change} \newline (1000 - 10A - 100D) \div 2 & \text{if -change} \end{cases} + \begin{cases} I & \text{if increase} \newline \begin{cases} J - O & \text{if subtraction} \newline J \div O & \text{if division} \newline \sqrt[O]{J} & \text{if root} \end{cases} & \text{if decrease} \end{cases} + V + \begin{cases} 5 - B & \text{if } B \geq 1 \newline 5 + 9(n-1) + (9 - 10^n B) & \text{if } B < 1 \end{cases} + M - \begin{cases} 10 - R & \text{if } R \geq 1 \newline 10 + 9(m-1) + (9 - 10^m R) & \text{if } R < 1 \end{cases}}
-$$
+```math
+\text{if } R<6 \text{: }\boxed{
+  C=(X+Y+Z)+\begin{cases}
+    1000-10A-100D & \text{if no change} \\
+    (1000-10A-100D)\times 2 & \text{if change} \\
+    (1000-10A-100D)\div 2 & \text{if -change}
+  \end{cases}+\begin{cases}
+    I & \text{if increase} \\
+    \begin{cases}
+      J-O & \text{if subtraction} \\
+      J\div O & \text{if division} \\
+      \sqrt[O]{J} & \text{if root}
+    \end{cases} & \text{if decrease}
+  \end{cases}+V+\begin{cases}
+    5-B & B\geq 1 \\
+    5+9(n-1)+(9-10^nB) & B<1
+  \end{cases}+M-\begin{cases}
+    6-B & R\geq 1 \\
+    6+9(n-1)+(9-10^{n}B) & R<1
+  \end{cases}
+}
+```
 
-$$
-\boxed{\text{if } R = 0 \text{: } C = \left( (X + Y + Z) + \begin{cases} 1000 - 10A - 100D & \text{if no change} \newline (1000 - 10A - 100D) \times 2 & \text{if change} \newline (1000 - 10A - 100D) \div 2 & \text{if -change} \end{cases} + \begin{cases} I & \text{if increase} \newline \begin{cases} J - O & \text{if subtraction} \newline J \div O & \text{if division} \newline \sqrt[O]{J} & \text{if root} \end{cases} & \text{if decrease} \end{cases} + V + \begin{cases} 5 - B & \text{if } B \geq 1 \newline 5 + 9(n-1) + (9 - 10^n B) & \text{if } B < 1 \end{cases} + M \right)^2}
-$$
+```math
+\text{if } R=0 \text{: } \boxed{
+  \left(C=(X+Y+Z)+\begin{cases}
+    1000-10A-100D & \text{if no change} \\
+    (1000-10A-100D)\times 2 & \text{if change} \\
+    (1000-10A-100D)\div 2 & \text{if -change}
+  \end{cases}+\begin{cases}
+    I & \text{if increase} \\
+    \begin{cases}
+      J-O & \text{if subtraction} \\
+      J\div O & \text{if division} \\
+      \sqrt[O]{J} & \text{if root}
+    \end{cases} & \text{if decrease}
+  \end{cases}+V+\begin{cases}
+    5-B & B\geq 1 \\
+    5+9(n-1)+(9-10^nB) & B<1
+  \end{cases}+(R-6)+M\right)^2
+}
+```
 
 *(Note that when B=5 and R=10, their part gives 0)*
 
