@@ -1993,7 +1993,7 @@ The formula to calculate the total cost of running a factor is:
     5+9(n-1)+(9-10^nB) & B<1
   \end{cases}+M-\begin{cases}
     6-B & R\geq 1 \\
-    6+9(n-1)+(9-10^{n}B) & R<1
+    6+9(m-1)+(9-10^{m}B) & R<1
   \end{cases}
 }
 ```
@@ -2018,104 +2018,103 @@ The formula to calculate the total cost of running a factor is:
 }
 ```
 
-*(Note that when B=5 and R=10, their part gives 0)*
 
-C means the total cost of running the factor. The first group (X+Y+Z) is for size; X means the width, Y means the length and Z means the depth. The first piecewise function is concept+change grouped together; A means how many forces and D means how many concepts down. The second piecewise function is intensity; I means the final number and J means the base number and O means the operand being performed on J. V means the speed. The third piecewise function is for activation time; B means the set activation time and n means how many zeros there are in B. The second group is for run time; R means the set run time. M means the distance. m means the same thing as n but m belongs to run time (if R>10).
+*(Note that when B=5 and R=6: their part gives 0)*
 
-When there are combinations: modify the formula accordingly. If there are more than one change and intensity, add the changes and intensities to the cost. Yeah, this formula is long.
+C (Cost) means the total cost of running the factor, measured in stb. The first group (X+Y+Z) is the size, X means the width, Y means the length and Z means the depth, all measured in meters. The first piecewise function is concept+change grouped together, A means how many forces down and D means how many concepts down. The second piecewise function is the intensity, I means the final number (after increased intensity), J means the base number (in decreased intensity) and O means the operand being performed on J. V means the speed, measured in km/ks. The third piecewise function is for activation time, B means the set activation time and n means how many zeros there are in B, measured in seconds. The second group is for run time, R (Run time) means the set run time. M means the distance, measured in hecto-seconds. m in if R<6 means the same thing as n but m belongs to run time.
+
+Yeah, these 4 formulas are *long*.
+
+When there are combinations of the 4 formulas: modify the formula accordingly. If there are more than one change and intensity: add the changes and intensities to the cost.
 
 Let's do some examples:
 
-- *Example #1 (Base Formula, no set activation and run time)*:
+*Example #1 (Base Formula, no set activation and run time)*:
 
-Let's say: the kandra factor creates a shape with the with the width and dept of of 1 centimeter and the length of 1 meter. It moves at 10 km/h. The concept costs 900 stb with no change and Intensity is 42. No set activation or run time. The factor runs 30 centimeters away from the user.
+Let X=0.01 m, Y=1 m, Z=0.01 m, A=0, D=1, I=42, V=10 and M=0.3.
 
-X=0.01, Y=1, Z=0.01, A=0, D=1, I=42, V=10, M=0.3
-
-> Activation time and run time gives 0.  
+> Activation time and run time gives 0  
 > 0.01+1+0.01=1.02  
 > 1000-10×0-100×1=900  
 > 1.02+900+42+10+0+0+0.3=953.32
 
-*Ans*: C=953.32 stb
+**Answer**: C=953.32 stb.
 
-- *Example #2  (Base Formula)*:
+*Example #2  (Base Formula)*:
 
-Let's say: the kandra factor creates a shape of a cube with all sides being 10 centimeters. The concept cost is 1000 stb with change and intensity is 5.81 (the base being 9.81). The speed is 5 km/h. The set activation time is 3 seconds and the set run time is 14 minutes. Distance is 5 centimeters away from the user.
-
-X=0.1, Y=0.1, Z=0.1, A=0, D=0, J=9.81, O=4, V=5, B=3, R=14, M=0.05
+Let X=0.1, Y=0.1, Z=0.1, A=0, D=0, J=9.81, O=4, V=5, B=3, R=10 and M=0.05. Change applied. Subtracted decreased intensity.
 
 > 0.1+0.1+0.1=0.3  
 > 1000×2=2000  
 > 9.81-4=5.81  
 > 5-3=2  
-> 14-10=4  
+> 10-6=4  
 > 0.3+2000+5.81+5+2+4+0.05=2,017.16
 
-*Ans*: C=2,017.16 stb
+**Answer**: C=2,017.16 stb.
 
-- *Example #3 (Base Formula, inverse change)*:
+*Example #3 (Base Formula, inverse change)*:
 
 Let's use our previous example but instead of the concept being changed, it's being inverse changed.
 
-> $\frac{1000}{2} = 500$  
+> $\frac{1000}{2}=500$  
 > 0.3+500+5.81+5+2+4+0.05=517.16
 
-*Ans*: C=517.16 stb
+**Answer**: C=517.16 stb.
 
-- *Example #4 (R<10 and B>5 Formula)*:
+*Example #4 (R<6 and B>5 Formula)*:
 
-This formula will combine both R<10 and B>5 formula to show an example of modifying the formula. Let's use example #2 but R=5 and B=12.
+This formula will combine both the R<6 and B>5 formulas to show an example of modifying the formula. Let's use example #2 but R=1 and B=12.
 
 > 12-5=7  
-> 10-5=5  
+> 6-1=5  
 > 0.3+2000+5.81+5-7-5+0.05=1,999.16
 
-*Ans*: C=1,999.16 stb
+**Answer**: C=1,999.16 stb.
 
-- *Example #5 (R>10 Formula, R<1 and B<1)*:
+*Example #5 (R<6 Formula, R<1 and B<1)*:
 
 Let's use example #2 but R=0.7 and B=0.9
 
 n=1, m=1
 
-> $10+9(1-1)+(9-10^1\times 0.7)=12$  
+> $6+9(1-1)+(9-10^1\times 0.7)=8$  
 > $5+9(1-1)+(9-10^1\times 0.9)=5$  
-> 0.3+2000+5.81+5+5-12+0.05=2,004.16
+> 0.3+2000+5.81+5+5-8+0.05=2,008.16
 
-*Ans*: C=2,004.16 stb
+**Answer**: C=2,008.16 stb.
 
-- *Example #6 (R=0 Formula)*:
+*Example #6 (R=0 Formula)*:
 
 Let's use example #2 but R=0.
 
-> $(0.3+2000+5.81+5+2+4+0.05)^2=4068934.4656$
+> $(0.3+2000+5.81+5+2+4+0.05)^2=4,068,934.4,656$
 
-*Ans*: C=4068934.4656 stb
+**Answer**: C=4,068,934.4,656 stb.
 
 ## Amplifying A Kandra Factor
 
-In addition to giving stability to run a factor, an user can add extra stability to the factor (MBE). This will amplify the factor/effects of the factor. What that means is: amplifying will increase all the numbers inside the factor.
+In addition to giving stability to run a factor, users can add extra stability to the factor (MBE). This will amplify the factor/effects of the factor. What that means is: amplifying will increase all the numbers inside the factor.
 
-If there is only one number: the number will be increased by the stability; for example: the user adds an additional 500 stb, the number will be increased (added) by 500. If there is more than one number (which there usually is): the extra stability will be divided by the amount of numbers in the factor and the result will increase all the numbers; for example: the user adds an additional of 500 stb and there are 4 mentions of numbers inside the factor, 500÷4=125 so all numbers will be increased by 125.
+If there is only one number (applicable for amplification) inside the entire factor: the number will be increased by the stability; for example: the user adds an additional 500 stb, the number will be increased (added) by 500. If there is more than one number (which there usually are): the extra stability will be divided by the amount of numbers in the factor and the result will increase all the numbers; for example: the user adds an additional of 500 stb and there are 4 mentions of numbers inside the factor, 500÷4=125 so all numbers will be increased by 125.
 
-The keyword DEAMP decreases (subtracts) the number after in when amplifying. The keyword NOAMP doesn't amplify the number after it at all; that number also won't be included when extra stability is being divided by the mentions of number.
+Any numbers within notAMP's scope decreases (subtracts) the numbers when amplifying. Any numbers within noAMP's scope will not be included and will not be counted in the division process
 
 ## Editing A Kandra Factor
 
-When editing a kandra factor: the editor has access to makespace. In editing: an ansof can be either added or deleted; adding an ansof works the same as in creating a factor and deleting a factor costs the cost of ansof being deleted; this only applies for deleting ansofs from the original ansofilya, not added ones in editing. Replacing an ansof is just deleting and adding a new ansof.
+In editing: an ansof can be either added or deleted. Adding and deleting an ansof 0.01 stb. Replacing an ansof is just deleting and adding a new ansof.
 
-After editing: the editor can save the changes or discard them. If someone edits a kandra factor they do not own or is not an administrator of: then a copy of the factor is made with those changes that you own—the rest of the ansofilya being counted to the cost along with the edited changes—the original factor itself doesn't change; only the owner or an admin can edit the original factor.
+After editing: the editor can save the changes or discard them (MBE). If someone edits a kandra factor they do not own or is not an administrator of: a copy of the factor is made with those changes, costing the edited ansofilya. Only the owner and admins can edit the original factor.
 
-But, there is actually a third option other than saving and discarding, that option is called **"Edit-Run"** (MBE). In edit-run: the edited factor is run instead of being saved, this results in the edited factor to run and the edit itself costing no stability but the cost of edited factor is changed based on the edit (so it can cost more or less). After the factor is released, the changes are removed; or more precisely *never saved*. Running a factor happens locally so the change get made only in that instance in edit-run. Edit-run is really useful for various situations; especially in combat.
+But, there is actually a third option other than saving and discarding, that option is called **"Edit-Run"** (MBE). In edit-run: the edited factor is run instead of being saved. This results in the edited factor to run without it being saved and the edit itself costing no stability, however the edited run cost is taken in account. The changes are not saved after release. Edit-run is really useful for various situations; especially in combat.
 
 ## Resolving Conflicting Kandra Factors
 
-When two kandra factors have the same effect but with different values and run at the same time, in the same place, then: the two factors conflict with eachother. So there is a way to resolve this, with something called **"Refinement"**.
+When two kandra factors have the same effect but with different values and run at the same time, in the same place: the two factors conflict with eachother. So there is a way to resolve this, with something called **"Refinement"**.
 
 In refinement: extra stability is added when run. Refinement is like amplifying a factor but instead of increasing the values in a factor, refining at the surface does nothing (MBE, think of refinement and amplifying as separate arms). But, the more refined factor takes priority over the less refined one.
 
-If neither factor is refined or equally refined, then: the factor that was made first will take priority; and if they were made at the same time (some how): no factor runs.
+If neither factor is refined or equally refined: the factor that was made first will take priority, and if they were made at the same time (some how): no factor runs.
 
 Refined factors overpower different less refined factors so refining a factor can be useful for nullifying the effects of another factor.
 
