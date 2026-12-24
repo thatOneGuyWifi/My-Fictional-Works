@@ -2031,7 +2031,7 @@ Let's do some examples:
 
 *Example #1 (Base Formula, no set activation and run time)*:
 
-Let X=0.01 m, Y=1 m, Z=0.01 m, A=0, D=1, I=42, V=10 and M=0.3.
+Let X=0.01 m, Y=1 m, Z=0.01 m, A=0, D=1, I=42, V=10 km/ks and M=0.3 m.
 
 > Activation time and run time gives 0  
 > 0.01+1+0.01=1.02  
@@ -2042,7 +2042,7 @@ Let X=0.01 m, Y=1 m, Z=0.01 m, A=0, D=1, I=42, V=10 and M=0.3.
 
 *Example #2  (Base Formula)*:
 
-Let X=0.1, Y=0.1, Z=0.1, A=0, D=0, J=9.81, O=4, V=5, B=3, R=10 and M=0.05. Change applied. Subtracted decreased intensity.
+Let X=0.1 m, Y=0.1 m, Z=0.1 m, A=0, D=0, J=9.81, O=4, V=5 km/ks, B=3 s, R=10 hs and M=0.05 m. Change applied. Subtracted decreased intensity.
 
 > 0.1+0.1+0.1=0.3  
 > 1000×2=2000  
@@ -2064,7 +2064,7 @@ Let's use our previous example but instead of the concept being changed, it's be
 
 *Example #4 (R<6 and B>5 Formula)*:
 
-This formula will combine both the R<6 and B>5 formulas to show an example of modifying the formula. Let's use example #2 but R=1 and B=12.
+This formula will combine both the R<6 and B>5 formulas to show an example of modifying the formula. Let's use example #2 but R=1 hs and B=12 s.
 
 > 12-5=7  
 > 6-1=5  
@@ -2086,7 +2086,7 @@ n=1, m=1
 
 *Example #6 (R=0 Formula)*:
 
-Let's use example #2 but R=0.
+Let's use example #2 but R=0 hs.
 
 > $(0.3+2000+5.81+5+2+4+0.05)^2=4,068,934.4,656$
 
@@ -2122,27 +2122,36 @@ All natural kandra factors have a refinement of 1000 stb.
 
 ## Kandra Restrictions
 
-An user can restrict a part of themselves for reducing the stability needed to run a factor or amplifying a kandra factor (set in ansofilya) without adding stability or both, this is called **"Kandra Restriction"**. It's similar to binding vows from Jujutsu Kaisen (JJK).
+Users can restrict a part of themselves for reducing the cost of running a kandra factor or amplifying a kandra factor (set in ansofilya) without needing stability. This is called **"Kandra Restriction"**. It's similar to binding vows from Jujutsu Kaisen (JJK).
 
-A kandra restriction can be embedded into the factor itself (with RESTRICT) or be called by a factor (with CALL "\[name]/\[ID]", kandra restrictions follow the same id structure as a kandra factor). SET RESTRICTION sets the factor to a kandra restriction and can be called by any kandra factor.
+A kandra restriction can be embedded into the factor itself (with RESTRICT) or can be called by a factor (with CALL, kandra restrictions follow the same id structure as a kandra factor).
 
-There are 4 types of kandra restrictions:
+There are 5 types of kandra restrictions:
 - *Bodily Restriction*: restricting a function of a body part(s) or anything bodily related. Bodily restriction also includes anything relating with mental/mind/brain aswell.
-- *Factor/Stability Restriction*: Restricting the use of a factor to use another one for an amount of time or restricting the use of stability with a kandra force for an amount of time.
+- *Factor Restriction*: Restricting the use of a factor to use another factor for an amount of time.
+- *Stability Restriction*: Restricting the use of stability with a kandra force (different from the run kandra factor's kandra force) for an amount of time.
 - *Conditional Restriction*: Having to meet a condition(s) to run/amplify a factor or a factor is ran/amplified until a condition(s) is met.
-- *Action Restriction*: Restricting an action that the user might do; for example: not eating ice-cream for 10 days. Action restriction are unique from the others, the effects of the other restrictions happen immediately after the kandra restriction is running but that's not the case with action restrictions as they can be broken. However breaking a kandra restriction can have consequences, those consequences being not being able to use the factor for an amount of time; depending on the factor.
+- *Action Restriction*: Restricting an action that the user might do; for example: not eating ice-cream for 10 days. Action restriction are unique from the others. The effects of the other restrictions happen immediately after the kandra restriction is ran, but that's not the case with action restrictions as they can be broken. However breaking a kandra restriction can have consequences: those consequences being not being able to use the factor for an amount of time; depending on the factor.
 
 ### How Much Each Kandra Restriction Gives
 
-- **Bodily Restriction**: Bodily Restriction works similarly to concept force cost—10,000-10×A—but instead of costing that much, it gives you that much. The most important functions (that won't kill the user after being instantly restricted) will decrease the total stability cost by 10,000 or amplify the factor by 10,000. And the hierarchy follows as: most important gives more andess important gives less, A here meaning how many function layer (functions that gives the same amount) down. If the effects are set to last after the factor is released for an amount of time, then it gives: \[base] + \[time in hours].
+*Bodily Restriction*: Bodily Restriction works similarly to concept force cost—10,000-10A—but instead of costing that much, it gives that much. The most important functions (that won't kill the user after being instantly restricted) will decrease the total stability cost by 10,000 or amplify the factor by 10,000. And the hierarchy follows. A is how many function layers (functions layers meaning body functions that gives the same amount) down (counting the top-most layer, which is 10,000-10×0). If the effects are set to last after the factor is released for an amount of time, it gives: $b+t$ where b is what the restriction will give and t is time time in ks (kilo-seconds).
 
-- **Factor/Stability Restriction**: Factor restriction gives you \[cost of running the factor being restricted] + \[time in hours]. A factor being restricted must first be run by the user. Also, when restricting a factor: there is already a set amount of hours the factor can't be ran for, calculated by: \[cost]÷50=\[time restricted in hours]; this is to prevent restricting a factor that costs a lot and the user usually doesn't use to reduce the stability of/amplify the factor they are using repeatedly. Only adding extra hours to the already restricted hours will be counted for \[time in hours]. Factors that are already restricted can't be restricted until they are out of restriction. Stability restriction gives you \[value of force]×100+\[time in hours] (the ×100 gives more so restricting a factor and stability can be similar). There is a set time you can't use stability with a force after restricting it—similar to factor restriction—calculated by: \[value]×100÷50=\[time in hours] and any extra time is counted in \[time in hours]
+*Factor Restriction*: Factor restrictions give $c+t$ where c is the run cost of the restricted factor and t is the time in kilo-seconds. The factor being restricted must be run by the user to restrict it. I am lying, kind of. t is not the set of time—in kilo-seconds—the factor is restricted for, that's already decided. When doing factor restriction: the amount of time the restricted factor cannot be used for is decided by $\frac{C}{50}=T$ where C is the cost of running the restricted factor and T is the time in kilo-seconds. t is just added on T; for example: if T=12 and t=3: the restricted factor is unusable for 15 kilo-seconds (4 hours and 10 minutes). A restricted factor cannot be restricted again until restriction is lifted.
 
-- **Conditional Restriction**: A condition will have a value called the conditional value (measured in cv). Conditional value is decided by: time and difficulty
+*Stability Restriction*: Stability restriction works very similar to factor restrictions as they are basically the same but one is factor and one is stability. Stability restriction gives $100v+t$ where v is the value of the stability and t is time in kilo-seconds (the 100 makes stability restriction give more). The stability being restricted must had by the user. Like factor restriction: the amount of time a restricted stability cannot be used is decided, decided by $\frac{100V}{T}$ where V is the value of the restricted factor and T is the time in kilo-seconds. t is added to T. A stability that is already restricted cannot be restricted again until the restriction is lifted.
 
-*Time*: When a kandra factor is ran/amplified for an amount of time (like only in the day): the less time the factor can be ran/amplified: the more the run cost is reduced/the factor is amplified. The hours you cannot use the factor for will be what time gives. The scope (if days, months or years are counted.) is decided by the condition; so in the example of using the factor in the day: day happens every day so only day is counted.
+*Conditional Restriction*: A condition will have a value called the conditional value (measured in cv). Conditional value is decided by: time and difficulty
 
-*Difficulty*: Difficulty is how hard it is to meet the condition; measured in df. The more df = the more difficult. For reference: clapping your hands is around 10 df, performing a precise throe is around 500 df. df cannot be negative as there is some difficultly with everything.
+Time: When a kandra factor is ran/amplified for an amount of time (like only in the day). The less time the factor can be ran/amplified: the more the run cost is reduced/the factor is amplified. The kilo-seconds the factor cannot be used for is what time gives; for example: if the factor cannot be used for 36 ks: time gives 36 ks.
+
+Difficulty: Difficulty is how hard the condition is to be met, measured in df. The more df: the more difficult. For reference: clapping hands is around 10 df, performing a precise throw is around 500 df. df cannot be negative as everything has some level of difficultly.
+
+The formula for calculating conditional value is:
+
+$C=T+D$
+
+Where C (Conditional value) is the conditional value, measured in cv. T (Time) is the time in kilo-seconds and D (Difficulty) is the difficultly, measured in df.
 
 \[Conditional Value] = \[Time] + \[Difficulty (df)]
 
