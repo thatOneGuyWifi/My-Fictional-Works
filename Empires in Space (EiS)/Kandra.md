@@ -2145,7 +2145,7 @@ There are 5 types of kandra restrictions:
 
 Time: When a kandra factor is ran/amplified for an amount of time (like only in the day). The less time the factor can be ran/amplified: the more the run cost is reduced/the factor is amplified. The kilo-seconds the factor cannot be used for is what time gives; for example: if the factor cannot be used for 36 ks: time gives 36 ks.
 
-Difficulty: Difficulty is how hard the condition is to be met, measured in df. The more df: the more difficult. For reference: clapping hands is around 10 df, performing a precise throw is around 500 df. df cannot be negative as everything has some level of difficultly.
+Difficulty: Difficulty is how hard the condition is to be met, measured in df (**d**i**f**ficultly). The more df: the more difficult. For reference: clapping hands is around 10 df, performing a precise throw is around 500 df. df cannot be negative as everything has some level of difficultly.
 
 The formula for calculating conditional value is:
 
@@ -2153,50 +2153,54 @@ $C=T+D$
 
 Where C (Conditional value) is the conditional value, measured in cv. T (Time) is the time in kilo-seconds and D (Difficulty) is the difficultly, measured in df.
 
-\[Conditional Value] = \[Time] + \[Difficulty (df)]
+*Action Restriction*: The action being restricted will have an action value assigned to it. The action value (measured as av) + how long the action will be restricted (measured in kilo-seconds) will reduce the required stability or amplify it. Action value is relative to the user. Two factors (not referring to kandra factors) decide the action value, they are: frequency and likeability.
 
-- **Action Restriction**: The action being restricted will have an action value assigned to it. And the action value (measured as av) + how long the action will be restricted (measured in hours) will reduce the required stability or amplify it. Importance value of an action is relative to the user. Two factors (not referring to kandra factors) decide the importance value, they are: frequency and likeability.
-
-*Frequency*: The simplified rule is: more frequent = more important. But calculating it is a bit more complicated than that. \[iv from frequency] = \[average frequency of action]/hour. Finding the average frequency means getting a total amount of the action done by user in their entire life and how long they are living (usually measured in Intergalactic Years but technically could be measured in any unit since hour is the base unit).
+Frequency: The more frequent: the more stability cost reduced or the more the factor is amplified. However calculating it is a bit more complicated than that. To find frequency, one needs to: find how many instances the action was done in their life, divide it by the time they have lived in hebdo-seconds (Hs. Obsolete metric prefix that measured $10^7$), convert the number into kilo-seconds (per kilo-seconds), and add that number with the amount of kilo-seconds the action is restricted for.
 
 Let's say: the user is restricting the action to eat ice-cream for 10 days.
 
-- Step #1: Find the average. The user ate 580,987 ice-creams his entire life, he is 22 y/o. 580,987÷22=26,408.5
-- Step #2: Convert 26,408.5 into hours. An Intergalactic Year has 9,000 hours so 26,408.5÷9,000=2.9342778 (rounded)
-- Step #3: av=2.9342778/hour. Since the restriction is being done for 10 (intergalactic calendar) days: convert days into hours; 10 days = 300 hours. 2.9342778+300=302.9342778
+- Step #1: Find the average. The user ate 580,987 ice-creams his entire life, he is 22 y/o which is 69.3792. $\frac{580,987}{69.3792}=8,374.0804$ (rounded).
+- Step #2: Convert 8,374.0804 into kilo-seconds. $\frac{8,374.0804}{1,000}=8.3740804$ (rounded).
+- Step #3: 8.3740804/ks. Since the restriction is being done for 10 days which is 864 ks: 8.3740804+846=854.
 
-av=302.9342778.
+Frequency=854.3740804
 
-*Likeability*: The rule is similar to frequency's; thee more liked the action is by the user = more stability reduced. Likeability is measured in lk (LiKeability). 0 lk means action is neither liked or disliked by user; they feel neutral about it. \[pos] lk means the action is liked/loved by the user. \[neg] lk means the action is disliked/hated by the user.
+Likeability: The more liked the action is by the user: the more stability cost reduced or the more the factor is amplified. Likeability is measured in lk (**l**i**k**eability). 0 lk means action is neither liked or disliked by user; they feel neutral about it. +lk means the action is liked/loved by the user. -lk means the action is disliked/hated by the user.
 
-For reference for \[pos] lk: usually having a favorite food is around 30 lk, usually obsessing over an action is around 1000 lk, usually having fun is around 100 lk.
+For reference for +lk: usually having a favorite food is around 30 lk, usually obsessing over an action is around 1,000 lk, usually having fun is around 100 lk.
 
-For reference for \[neg] lk: usually having to do chores is -10 lk, usually despising an action is -1000 lk, usually having to work in the heat is around -300 lk.
+For reference for -lk: usually having to do chores is -10 lk, usually despising an action is -1,000 lk, usually having to work in the heat is around -300 lk.
 
-\[Action restriction] = \[frequency (av) + \[likeability (lk)].
+The formula for calculating action value is:
 
-If the action restriction is broken: the user cannot use the factor for \[iv of the action restriction] hours. So someone breaking the action restriction from the example cannot use the factor for: 2 hours, 56 minutes and 3.4 seconds.
+$A=F+L$
+
+Where A (Action value) is the action value, measured in av. F is frequency and L is likeability, measured in lk.
+
+If the action restriction is broken: the user cannot use the factor for A ks where A is the action value of the factor.
 
 ---
 
-If the kandra restriction turns running cost into a negative number: the running cost will be 0 instead (C≠\[neg]).
+If the kandra restriction turns running cost into a negative number: the running cost will be 0 instead (run cost cannot be negative).
 
-If the kandra restriction both reduces cost and amplifies the factor: then the number gotten from the restriction is divided by 2 and the solution is given to reduce the cost and amplify the factor.
+If the kandra restriction both reduces cost and amplifies the factor: the number gotten from the restriction is divided by 2 and the result is given to reduce the cost and amplify the factor.
 
-### Birth Kandra Restriction
+### Birth Kandra Restrictions
 
-Birth kandra restriction are kandra restrictions that gets assigned to a person in birth. Having a birth kandra restriction is entirely random; some people have it, most don't.
+Birth kandra restrictions are kandra restrictions that gets assigned to a person at birth. Having a birth kandra restriction is entirely random; some people have it, most don't.
 
-Birth kandra restrictions differ from regular kandra restrictions as birth kandra restriction restricts come with kandra factors made specifically for that restriction the user can use. Birth kandra restriction factors also do not require any stability to use; the restriction being the price.
+Birth kandra restriction creates a special private factor with an embedded kandra restriction where the person given the birth kandra restriction is the owner (despite being created by kandra). Kandra factors made by kandra for birth kandra restriction is called **"Birth Restriction Kandra Factor"** or birth restriction factor.
+
+Birth restriction factors are special from other factors as they do not require stability, the restriction itself being the cost. Only the owner of the birth restriction factor can have access to it. Owners of birth restrictions factors cannot give access of their birth restriction factors to others unlike any normal private factor. Birth restriction factors also cannot edited nor copied, they can only be viewed and ran.
 
 Birth kandra restrictions are usually bodily or conditional restrictions
 
-That said: what if a person bypasses their birth kandra restriction and uses the birth kandra restriction factor without seemingly no cost? Nothing happens; seriously, they aren't punished or anything.
+If someone bypasses their birth restriction factor, using the factor without being effected by the factor: nothing happens; seriously, nothing is done.
 
 People with birth kandra restrictions don't realize they have one unless it's obvious or if they find it out.
 
 ## Making Objects Do Kandra Manipulation
 
-Since anything that is made of kandra or relating to kandra can perform kandra manipulation: objects can technically do this aswell.
+Since anything that is made of kandra or relating to kandra can perform kandra manipulation: objects can technically do that aswell.
 
 This is done by making a kandra factor that lets the specified object trigger the designated kandra factor. So a person still has to make one. Making the trigger permanent requires the kandra factor which lets the object trigger the designated kandra factor be run permanently.
