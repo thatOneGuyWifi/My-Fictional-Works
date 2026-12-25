@@ -113,3 +113,9 @@
 ### [Birth Kandra Restrictions](Kandra.md#birth-kandra-restrictions)
 
 ## [Making Objects Do Kandra Manipulation](Kandra.md#making-objects-do-kandra-manipulation)
+
+## [Reality Barrier](Kandra.md#reality-barrier)
+
+## [Techniques](Kandra.md#techniques)
+
+### [List Of Framework Techniques](Kandra.md#list-of-framework-techniques)

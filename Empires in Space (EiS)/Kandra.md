@@ -1407,7 +1407,7 @@ Ansofilya Made Understandable (AMU) is a pseudo-language that translates ansofil
 
 AMU is most commonly used to: first write out ansofilya, experiment on them—making the ansofilya use the least stability, making them most efficient as possible, etc—before actually making the kandra factor. AMU is also commonly used to read kandra factor's ansofilya as AMU is easier to read than ALS.
 
-Ansofilya Made Understandable was made by Molven Faz, a kandra researcher in The Combine. Molven Faz also made **"RealityeEditor"**, RealityeEditor is a dedicated IDE/editor made for AMU. It shows the stability cost to make a factor, the stability cost to run a factor and shows errors/warnings; there are other editors for AMU but RealityeEditor is the most popular one. Why it's called RealityeEditor instead of RealityEditor is because Molven found the extra e at the end of Realitye to be more fancy. Molven Faz also made **"AMUIndex"**: a list of all natural factors and most public artificial ones written in AMU. Most people when they make a public artificial factor publishes it to AMUIndex. AMUIndex also has a list of most if not all the kandra forces. Files that end in .amu means it's AMU file.
+Ansofilya Made Understandable was made by Molven Faz, a kandra researcher in The Combine. Molven Faz also made **"RealityeEditor"**, RealityeEditor is a dedicated IDE/editor made for AMU. It shows the stability cost to make a factor, the stability cost to run a factor and shows errors/warnings; there are other editors for AMU but RealityeEditor is the most popular one. Why it's called RealityeEditor instead of RealityEditor is because Molven found the extra e at the end of Realitye to be more fancy. Molven Faz also made **"AMUIndex"**: a list of most natural factors and public artificial ones written in AMU. Most people when they make a public artificial factor publishes it to AMUIndex. AMUIndex also has a list of most if not all the kandra forces. Files that end in .amu means it's AMU file.
 
 AMU basically follows ansofilya's syntax with only the words being replaced (sort of) and there being comments (see further). In AMU: roots are written in ALL CAPS, affixes are written in lowercase, prefixes and suffixes stacked together are separated by an hyphen and dependencies are written as brackets with it's arguments inside the brackets and each dependency being a brackets, required dependencies are written in square brackets and optional ones are written in parenthesis; "prefix-prefixROOTsuffix-suffix\[a, b, c](d, e, f)" is how would write an ansofate.
 
@@ -1843,7 +1843,7 @@ When someone starts to creates a kandra factor: they enter **"Makespace Mode"**.
 
 Every kandra factor has owners, and owners can decide whether their kandra factor will be public or private. Owners can do *anything* to their factors; editing the factor, deleting the factor, setting the factor public/private, anything.
 
-All natural factors are public and owned by kandra itself while artificial public factors are owned by their creators. Public factors can be viewed, ran, edited and copied by anyone. When creating a kandra factor: it is public by default.
+Most natural factors are public and owned by kandra itself while artificial public factors are owned by their creators. Public factors can be viewed, ran, edited and copied by anyone. When creating a kandra factor: it is public by default.
 
 Private factors on the other hand, can be seen as the opposite to public factors. All private factors are artificial factors; set by SETprivate. Private factors *cannot* be viewed, ran, edited and copied by anyone other than the owner themselves.
 
@@ -2189,9 +2189,9 @@ If the kandra restriction both reduces cost and amplifies the factor: the number
 
 Birth kandra restrictions are kandra restrictions that gets assigned to a person at birth. Having a birth kandra restriction is entirely random; some people have it, most don't.
 
-Birth kandra restriction creates a special private factor with an embedded kandra restriction where the person given the birth kandra restriction is the owner (despite being created by kandra). Kandra factors made by kandra for birth kandra restriction is called **"Birth Restriction Kandra Factor"** or birth restriction factor.
+Birth kandra restriction creates a special private factor with an embedded kandra restriction. Kandra factors made by kandra for birth kandra restriction is called **"Birth Restriction Kandra Factor"** or birth restriction factor.
 
-Birth restriction factors are special from other factors as they do not require stability, the restriction itself being the cost. Only the owner of the birth restriction factor can have access to it. Owners of birth restrictions factors cannot give access of their birth restriction factors to others unlike any normal private factor. Birth restriction factors also cannot edited nor copied, they can only be viewed and ran.
+Birth restriction factors are special from other factors as they do not require stability, the restriction itself being the cost. Only the owner of the birth restriction factor can have access to it. Owners of birth restrictions factors cannot give access of their birth restriction factors to others unlike any normal private factor. Birth restriction factors also cannot edited nor copied nor even deleted, they can only be viewed and ran.
 
 Birth kandra restrictions are usually bodily or conditional restrictions
 
@@ -2204,3 +2204,90 @@ People with birth kandra restrictions don't realize they have one unless it's ob
 Since anything that is made of kandra or relating to kandra can perform kandra manipulation: objects can technically do that aswell.
 
 This is done by making a kandra factor that lets the specified object trigger the designated kandra factor. So a person still has to make one. Making the trigger permanent requires the kandra factor which lets the object trigger the designated kandra factor be run permanently.
+
+## Reality Barrier
+
+A reality barrier is a barrier that takes the shape of its user's outline (similar to a soulspace) with the effect of not letting any other reality other than its own pass. A reality barrier will not let effects from other realities that has no equivalent in its own reality to pass. The effects/phenomena of another reality can only pass a reality barrier if that effect/phenomena exists in its own reality.
+
+Basically, reality barriers stop magic from other realities to pass except its own reality's magic and normal physical phenomena (if the realities shares the same physics).
+
+In EiS: there are two reality barriers: kandra reality barrier and chargic energy reality barrier.
+
+A kandra reality barrier will not let any effects of chargic energy to pass and a chargic energy reality barrier will not let any kandra effects to pass.
+
+Creating a kandra reality barrier is an MBE but it's described as having stability flow out of you. A kandra reality barrier requires 500 stb and it lasts for 6 hs (10 minutes). Both kandra reality barrier and chargic energy reality barrier extend 5 cm away from the user (in all axises/direction). A kandra reality barrier looks clear with iridescent patches all over it; it kinda looks like a soap bubble. A chargic energy reality barrier on the other looks semi-transparent with green and red flowing all over the place.
+
+Someone with both a kandra reality barrier and chargic energy reality barrier basically cannot be touched by anything other than normal physics because a kandra barrier only lets kandra pass and a chargic energy only lets chargic energy to pass. Using both will not let any kandra effects to pass (thanks to the chargic energy reality barrier) nor will it let chargic energy effects to pass (thanks to the kandra reality barrier) nor any other reality to pass (thanks to both).
+
+## Techniques
+
+Techniques and kandra factors are interchangeable but there is a difference between them. Techniques can mean a singular kandra factor or multiple kandra factors used in a specific way/order. Techniques can also mean a kandra factor used in a specific way/order.
+
+The term technique is usually used in combat but techniques can also be applied elsewhere.
+
+**"Framework Techniques"** are techniques (kandra factors) who's purpose is for other techniques to use them. They're similar to frameworks in programming. Framework techniques does something that other techniques use by adding their own twist to it. Think of framework techniques as a structural base and techniques build around/in said structural base. Techniques use framework techniques so that they don't have to waste stability writing the same functions the framework techniques already provide. CALL is used to use a framework technique
+
+Framework techniques on their own really don't anything when run because they're meant for other techniques to use them.
+
+Techniques/kandra factor that use a framework technique are named:
+
+> t: n where t is the name of the framework technique and n is the name of the kandra factor.
+
+Here are 5 widely used framework techniques
+
+### List Of Framework Techniques
+
+**Spacial Creation**:
+
+Spacial Creation works similarly to "Domain Expansions" from Jujutsu Kaisen (JJK). Spacial Creation creates a region where kandra manipulation is done with no stability cost and can amplify the effects of the kandra manipulation (Stability is still required to run the technique, of course).
+
+Spacial Creation usually takes the shape of a dome but can take any shape. There are four types of Spacial Creation. They are:
+- Isolated: nothing can enter inside and nothing can exit outside.
+- Open: anything can enter inside or outside (costing the least stability out of the four).
+- Closed: anything can enter inside but nothing can exit outside (costing the most out of the four)
+- Revers-Closed: anything can exit outside but nothing cannot enter inside (costs the same as closed).
+
+Created by: **Yenshi Moto**.
+
+---
+
+**Manipulation From The Limb**:
+
+Manipulation From The Limb creates of kandra manipulation around a body part; usually the arms/hands. It's effect is done to who/what touches it.
+
+There are two types of Manipulation From The Limb:
+- Standard: it's used around a limb
+- Non-standard: it's not used around a limb but a different body part.
+
+Created by: **"Jegap Noq"**.
+
+---
+
+**Infectious Extension**:
+
+Infectious Extension extends a technique's effect's reach to whoever/whatever comes in contact with it. The one effected can spread the effect to others by contact like an infection.
+
+Created by: **"Ojban Lohre"**.
+
+---
+
+**Unforeseen Trap**:
+
+Unforeseen Trap creates a region of kandra manipulation attached onto the surface of something (being 2D in nature). Anything that touches it gets hit by the technique's effect.
+
+Created by: **"Pintem Mov"**
+
+---
+**Cloudic Attack**:
+
+Cloudic Attack creates a thin bright beam of light—called the "trigger"—that launches upwards and explodes, creating a cloud in the sky. This cloud—called the "core"—releases its effects downwards.
+
+The trigger is usually a beam of light and the core is usually a cloud but the both can be of any shape.
+
+The core can be of any color or design.
+
+There are two types of Cloudic Attack:
+- Non-moving: the core stays still in one area.
+- Moving: the core moves.
+
+Created by: **"Banve Gelash"**.
