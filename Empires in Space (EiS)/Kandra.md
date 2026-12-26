@@ -2245,7 +2245,7 @@ Spacial Creation usually takes the shape of a dome but can take any shape. There
 - Isolated: nothing can enter inside and nothing can exit outside.
 - Open: anything can enter inside or outside (costing the least stability out of the four).
 - Closed: anything can enter inside but nothing can exit outside (costing the most out of the four)
-- Revers-Closed: anything can exit outside but nothing cannot enter inside (costs the same as closed).
+- Reverse-Closed: anything can exit outside but nothing cannot enter inside (costs the same as closed).
 
 Created by: **Yenshi Moto**.
 
