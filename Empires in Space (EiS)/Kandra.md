@@ -2291,3 +2291,33 @@ There are two types of Cloudic Attack:
 - Moving: the core moves.
 
 Created by: **"Banve Gelash"**.
+
+## Kandra Manipulation Combat Power Ranking System (KMCPRS)
+
+The Kandra Manipulation Combat Power Ranking System (KMCPRS) is a ranking system made to rank kandra manipulators in how powerful they are in combat/fighting. The KMCPRS was not made by The Combine like most things relating to kandra but by another space-nation called **"Magvious"**.
+
+In KMCPRS: kandra manipulators are given a **"KMCPRS Rank"**, the KMCPRS Rank being a number. The higher the KMCPRS Rank: the more powerful/dangerous the kandra manipulator is in combat.
+
+KMCPRS Rank is decided by a kandra manipulator using techniques of theirs to the fullest power, it doesn't mean the fullest potential power of the technique but rather the fullest power the kandra manipulator can achieve with the technique; the technique can have higher potential than the kandra manipulator can achieve. Each technique is given a **"Technique Rank"** based on the kandra manipulator's fullest usage and KMCPRS Rank is decided by the sum of all the Technique Ranks of the user.
+
+Technique Rank itself is decided by 5 measurements (mainly 4). Those being: Destruction Capacity, Body Function Effect, Aftereffects, Psychological Effect And Miscellaneous.
+
+*Destruction Capability*: Destruction Capability measures how much property damage/destruction a kandra manipulator did with their technique. The formula for calculating Destruction Capability is:
+
+$C=\frac{M}{5}+20D+50T$
+
+C (destruction Capability) is the Destruction Capability measurement. M is the mass destroyed by the technique, measured in kg. D (Damaged property) is damaged property and T (desTroyed property) is destroyed property.
+
+Each damaged property gives 20 points while each destroyed property gives 50 points. M is divided by 5 as to not give a giant KMCPRS Rank.
+
+Damaged property is described as property that have been dealt damage to but can still perform their given function/job. Destroyed property is described as property that have been damaged so bad that it cannot fulfill its original function/job or any function/job for that matter. Property is described as any firm solid substance that is not an organism.
+
+---
+
+**IGNORE THESE PLEASE**:
+
+Body Function Stopage: sum of all body functions stopped÷5. Body function value is similar to bodily restriction but 1000-10A
+
+Aftereffects: sum of all hazardous substances/effects made by a kandra factor and exists after it was released with their lethality %. 0%: not lethal 100%: will die. % is gotten from different ways from different sources.
+
+Psychological Effects: sum of all domains impaired with severity and duration multiplied.
