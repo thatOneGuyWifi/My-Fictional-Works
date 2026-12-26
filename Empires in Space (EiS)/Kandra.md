@@ -2300,7 +2300,7 @@ In KMCPRS: kandra manipulators are given a **"KMCPRS Rank"**, the KMCPRS Rank be
 
 KMCPRS Rank is decided by a kandra manipulator using techniques of theirs to the fullest power, it doesn't mean the fullest potential power of the technique but rather the fullest power the kandra manipulator can achieve with the technique; the technique can have higher potential than the kandra manipulator can achieve. Each technique is given a **"Technique Rank"** based on the kandra manipulator's fullest usage and KMCPRS Rank is decided by the sum of all the Technique Ranks of the user.
 
-Technique Rank itself is decided by 5 measurements (mainly 4). Those being: Destruction Capacity, Body Function Effect, Aftereffects, Psychological Effect And Miscellaneous.
+Technique Rank itself is decided by 5 measurements (mainly 4). Those being: Destruction Capacity, Body Function Effects, Psychological Effects, Aftereffects And Miscellaneous.
 
 *Destruction Capability*: Destruction Capability measures how much property damage/destruction a kandra manipulator did with their technique. The formula for calculating Destruction Capability is:
 
@@ -2312,12 +2312,22 @@ Each damaged property gives 20 points while each destroyed property gives 50 poi
 
 Damaged property is described as property that have been dealt damage to but can still perform their given function/job. Destroyed property is described as property that have been damaged so bad that it cannot fulfill its original function/job or any function/job for that matter. Property is described as any firm solid substance that is not an organism.
 
----
+*Body Function Effects*: body function effect measures how badly a body function of an average person has been hindered/damaged from a technique. Each body function has a value that works similar to body restriction value and the concept cost in running a kandra factor. $4000-10A$ where 4000 are essentials bodily functions that keeps one alive and it goes down (note that it doesn't have function levels like bodily restriction).
 
-**IGNORE THESE PLEASE**:
+Alongside value, each body function also has severity. Severity measures how severely damaged a body function got. There are 5 levels: level 0 means no damage done, gives 0 points; level 1 means damage is done but not that noticeable, gives 10 points, level 2 means mild damage done, gives 20 points, level 3 means noticeable damage done, gives 30 points, level 4 means severe damage done, gives 40 points, level 5 means the function has stopped working, gives 50 points.
 
-Body Function Stopage: sum of all body functions stopped÷5. Body function value is similar to bodily restriction but 1000-10A
+The formula for calculating body function effect is:
 
-Aftereffects: sum of all hazardous substances/effects made by a kandra factor and exists after it was released with their lethality %. 0%: not lethal 100%: will die. % is gotten from different ways from different sources.
+$B=\frac{\sum_{i=1}^{n}(V_i\cdot S_i)}{5}$
 
-Psychological Effects: sum of all domains impaired with severity and duration multiplied.
+B (Body function effects) is the sum of the products of each value and its paired severity divided by 5. V (Value) is value, S (severity) is severity and n means the amount of body functions damaged. The sigma means add all V and S, i is the starting point and n is the ending point. The 5 again is added to not make a giant KMCPRS Rank.
+
+*Psychological Effects*: psychological effects measures how difficult an average person is seen struggling with specific tasks caused by a technique without any physical damage. It's just body function effect but for the mind. It measures how severely each domain is effected for how long. Domain means an aspect of life, like working, eating, having fun, etc. Severity also uses the level system like body function effects. The formula for psychological effects is similar to body function effects. It is:
+
+$P=\frac{\sum_{i=1}^{n}(D_i\cdot S_i\cdot T_i)}{5}$
+
+P (Psychological effects) is the sum of the products of each domain, its severity, and its duration divided by 5. D (Domain is domain) is domain; S (Severity) means severity; T (duraTion) means how long the effect lasts for each domain, measured in minutes and n means how many domains ar effected.
+
+*Aftereffects*: aftereffects measures all hazardous substance's/effect's lethality percentage of a technique after it has been released. It measures the sum of all hazardous substances/effects with their lethality percentage. 0% means not lethal at all and 100% means it will kill an average person.
+
+*Miscellaneous*: apart from the main 4. Miscellaneous measures factors (not referring to kandra factors) in a technique that does not fit into the 4 categories but still has noticeable effect in combat. Measurements can differ as this isn't one clean category.
