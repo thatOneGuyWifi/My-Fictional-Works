@@ -572,11 +572,11 @@ Let's do some examples:
 
 Let T=54.5 ds and B=25 brl.
 
-> $\frac{54.5}{18}=3.0\overline{7}$    
-> 3.078+25=28.078 (rounded)  
-> max outputs 28.078
+> $\frac{54.5}{18}=3.02\overline{7}$    
+> 3.0278+25=28.0278 (rounded)  
+> max outputs 28.0278
 
-**Answer**: 28.078 ex (rounded).
+**Answer**: 28.0278 ex (rounded).
 
 *Example #2*:
 
@@ -2158,9 +2158,9 @@ Let's say: the user is restricting the action to eat ice-cream for 10 days.
 
 - Step #1: Find the average. The user ate 580,987 ice-creams his entire life, he is 22 y/o which is 69.3792. $\frac{580,987}{69.3792}=8,374.0804$ (rounded).
 - Step #2: Convert 8,374.0804 into kilo-seconds. $\frac{8,374.0804}{1,000}=8.3740804$ (rounded).
-- Step #3: 8.3740804/ks. Since the restriction is being done for 10 days which is 864 ks: 8.3740804+846=854.
+- Step #3: 8.3740804/ks. Since the restriction is being done for 10 days which is 864 ks: 8.3740804+864=872.3740804
 
-Frequency=854.3740804
+Frequency=872.3740804
 
 Likeability: The more liked the action is by the user: the more stability cost reduced or the more the factor is amplified. Likeability is measured in lk (**l**i**k**eability). 0 lk means action is neither liked or disliked by user; they feel neutral about it. +lk means the action is liked/loved by the user. -lk means the action is disliked/hated by the user.
 
