@@ -1,6 +1,3 @@
-> [!NOTE]
-> This document is not finished and still currently under development
-
 See Tables Of Content in [Kandra-TOC.md](Kandra-TOC.md)
 
 # Introduction
@@ -2314,20 +2311,158 @@ Damaged property is described as property that have been dealt damage to but can
 
 *Body Function Effects*: body function effect measures how badly a body function of an average person has been hindered/damaged from a technique. Each body function has a value that works similar to body restriction value and the concept cost in running a kandra factor. $4000-10A$ where 4000 are essentials bodily functions that keeps one alive and it goes down (note that it doesn't have function levels like bodily restriction).
 
-Alongside value, each body function also has severity. Severity measures how severely damaged a body function got. There are 5 levels: level 0 means no damage done, gives 0 points; level 1 means damage is done but not that noticeable, gives 10 points, level 2 means mild damage done, gives 20 points, level 3 means noticeable damage done, gives 30 points, level 4 means severe damage done, gives 40 points, level 5 means the function has stopped working, gives 50 points.
+Alongside value, each body function also has severity. Severity measures how severely damaged a body function got. There are 5 levels: level 0 means no damage done, gives 0 points; level 1 means damage is done but not that noticeable, gives 5 points, level 2 means mild damage done, gives 10 points, level 3 means noticeable damage done, gives 15 points, level 4 means severe damage done, gives 20 points, level 5 means the function has stopped working, gives 25 points.
 
 The formula for calculating body function effect is:
 
-$B=\frac{\sum_{i=1}^{n}(V_i\cdot S_i)}{5}$
+$B=\frac{\sum_{i=1}^{n}(V_i\cdot S_i)}{10}$
 
-B (Body function effects) is the sum of the products of each value and its paired severity divided by 5. V (Value) is value, S (severity) is severity and n means the amount of body functions damaged. The sigma means add all V and S, i is the starting point and n is the ending point. The 5 again is added to not make a giant KMCPRS Rank.
+B (Body function effects) is the sum of the products of each value and its paired severity divided by 10. V (Value) is value, S (severity) is severity and n means the amount of body functions damaged. The sigma means add all V and S, i is the starting point and n is the ending point. The 10 again is added to not make a giant KMCPRS Rank.
 
 *Psychological Effects*: psychological effects measures how difficult an average person is seen struggling with specific tasks caused by a technique without any physical damage. It's just body function effect but for the mind. It measures how severely each domain is effected for how long. Domain means an aspect of life, like working, eating, having fun, etc. Severity also uses the level system like body function effects. The formula for psychological effects is similar to body function effects. It is:
 
-$P=\frac{\sum_{i=1}^{n}(D_i\cdot S_i\cdot T_i)}{5}$
+$P=\frac{\sum_{i=1}^{n}(D_i\cdot S_i\cdot T_i)}{10}$
 
-P (Psychological effects) is the sum of the products of each domain, its severity, and its duration divided by 5. D (Domain is domain) is domain; S (Severity) means severity; T (duraTion) means how long the effect lasts for each domain, measured in minutes and n means how many domains ar effected.
+P (Psychological effects) is the sum of the products of each domain, its severity, and its duration divided by 5. D (Domain is domain) is domain; S (Severity) means severity; T (duraTion) means how long the effect lasts for each domain, measured in minutes and n means how many domains are effected.
 
-*Aftereffects*: aftereffects measures all hazardous substance's/effect's lethality percentage of a technique after it has been released. It measures the sum of all hazardous substances/effects with their lethality percentage. 0% means not lethal at all and 100% means it will kill an average person.
+*Aftereffects*: aftereffects measures all hazardous substance's/effect's lethality, destructive capacity and/or psychological effect of a technique after it has been released with their duration. It measures the sum of all hazardous substances/effects with their destruction capacity, lethality, psychological effect and duration. It uses a mixture of destruction capacity's formula, body function effects and psychological effects formulas with its own variation.
+
+Destruction Capacity's formula is mostly the same with some few number changes:
+
+$C=\frac{M}{10}+5D+25T$
+
+Lethality measures how damaged an essential body function got so it only kept the severity of it. Level 0 gives 0 points, level 1 gives 2 points, level 2 gives 4 points, level 3 gives 6 points, level 4 gives 8 points, level 5 gives 10 points.
+
+Psychological effect measurement is similar to body function effect's part, the severities of all domains impacted. Using body function effect's severity if aftereffects.
+
+So the formula for aftereffects is
+
+$A=\frac{\sum_{i=1}^{n}(C_i+B_i+P_i)T_i}{10}$
+
+A (Aftereffects) is the sum of all hazardous substance's/effect's destruction capability, body function effects and psychological effects multiplied by its duration divided by 5. C is destruction capability, B is body function effect's severities, P is the psychological effect's severities, T is the hazardous substance's/effect's duration and n is the amount of hazardous substances/effects.
 
 *Miscellaneous*: apart from the main 4. Miscellaneous measures factors (not referring to kandra factors) in a technique that does not fit into the 4 categories but still has noticeable effect in combat. Measurements can differ as this isn't one clean category.
+
+So a Technique Rank can be measured as $C+B+P+A\pm M$. M (Miscellaneous) is plus or minus because it can either effect combat positively or negatively.
+
+Note that any birth restriction factors should be included in one's overall KMCPRS Rank, it will follow normal Technique Rank measurements.
+
+Apart from KMCPRS Rank, KMCPRS has 10 classes. Classes are categories of combat power level. What that basically means that each class are power levels; higher classes being more powerful than lower classes. Think of them as those F class, D class, C class, B class, A class, S class systems you see in fantasy RPGs/works.
+
+This is a list of all the classes in KMCPRS, from weakest to strongest:
+- 1-CR: weakest class, can't do anything meaningful.
+- 2-CR: can bring down an average person.
+- 3-CR: on-par with a skilled fighter that doesn't use kandra manipulation.
+- 4-CR: can bring down a skilled fighter that doesn't use kandra manipulation.
+- 5-CR: can bring down multiple skilled fighters that doesn't use kandra manipulation.
+- 6-CR: can bring down an entire town population.
+- 7-CR: can bring down a small army.
+- 8-CR: can bring down 30 small armies.
+- 9-CR: can bring down an entire continent population.
+- 10-CR: Absolute pinnacle of the system. Can bring down an entire planet population.
+
+CR means "Class Rank". These are just rough descriptions of the classes's power levels.
+
+# More About Kandra
+
+Kandra has some level of sapience, it's semi-conscious you can say. It knows people call it kandra. So the personalities of kandra can act as actual personalities aswell. However, kandra doesn't have as level of sentience of living organism.
+
+Worshiping kandra isn't going to do anything, it will not bring any good not bad to anyone; it's simply pointless. While kandra can be seen as "god" it's more accurate to still say it's just the physics of EiS and a substance if reality.
+
+Calling kandra manipulation "magic" can be misleading. People in EiS do not consider kandra manipulation "magic". Kandra manipulation is rooted in science and has a lot of scientific backing (in EiS) to simply call it "magic".
+
+# Outside Space
+
+Outside a universe lies Outside Space. Outside Space is a lawless place where laws of physics are not applied. However, this doesn't mean when someone/something exits their universe: weird and unpredictable stuff happens. When someone/something enters Outside Space: they will still carry their universe's reality; so the laws of physics (of their respective universe) will apply to them.
+
+# Glossary
+
+- Kandra: a substance of reality that made the Empires in Space (EiS) universe (see [Introduction](#introduction)).
+- Empires in Space (EiS): fictional universe with its own history (see [Introduction](#introduction)).
+- Kandra Force: a specialized form of kandra that controls/governs an aspect of reality/physical concept [Kandra Forces](#kandra-forces).
+- Kandra Factor: a property of kandra forces that run functions of reality corresponding to its kandra force [Kandra Factors](#kandra-factors).
+- Natural Kandra Factors: kandra factors made by kandra itself (see [Kandra Factors](Kandra.md#kandra-factors)).
+- Artificial Kandra Factors: kandra factors made by individuals (see [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)).
+- Pre-universal Period: the period where universes were not made yet (see [Origins And Discovery](#origins-and-discovery)).
+- Kandra Ultimeta: kandra before it split into different universes (see [Origins And Discovery](#origins-and-discovery)).
+- Enfe Gahivno: a rule that state the kandra multiverse is finite but infinite in growth (see [Origins And Discovery](#origins-and-discovery)).
+- The Combine: the space nation that has discovered kandra (see [Origins And Discovery](Kandra.md#origins-and-discovery)).
+- Semi-worlds: a plane of existence that exists within a singular universe (see [The Afterlife](#the-afterlife)).
+- Inlife: a semi-world of EiS where the "living" live (see [The Afterlife](#the-afterlife)).
+- Afterlife: a semi-world of EiS where the "dead" live (see [The Afterlife](#the-afterlife)).
+- Kandra Soul/Soul: an afterlife physical substance that resides in an organism with the job of giving it consciousness and putting in the afterlife when dead (see [The Soul And Soulspace](#the-soul-and-soulspace)).
+- Soulspace: a special branch of the afterlife which anchors the soul to its organism (see [The Soul And Soulspace](#the-soul-and-soulspace)).
+- Tuvlums: a tube/pipe shaped metaphysical/afterlife organ that maintains the soulspace (see [How An Organism Dies](#how-an-organism-dies)).
+- SoulSpace Death (SSD): the process of the Soulspace dying (see [How An Organism Dies](#how-an-organism-dies)).
+- Syovos: an metaphysical/afterlife organ that connects the soul to the brain (see [The Syovos](#the-syovos)).
+- Attached Souls: souls that are anchored to a soulspace (see [Attached Souls And Detached Souls](#attached-souls-and-detached-souls)).
+- Detached Souls: souls that are *not* anchored to a soulspace (see [Attached Souls And Detached Souls](#attached-souls-and-detached-souls)).
+- Pseudo-soul: a killable soul (see [Life Birth And Soul Qualifications](#life-birth-and-soul-qualifications) 
+- Inlife Interaction Power (IIP): the power a detached soul has over interacting with the inlife (see [Interacting With The Inlife](#interacting-with-the-inlife)).
+- touchability IIP (tIIP): the ability to touch something or get touched by something in the inlife (see [Interacting With The Inlife](#interacting-with-the-inlife)).
+- audible IIP (aIIP): the ability to make sounds in the inlife (see [Interacting With The Inlife](#interacting-with-the-inlife)).
+- visual IIP (vIIP): the ability to bee seen in the inlife (see [Interacting With The Inlife](#interacting-with-the-inlife)). 
+- IIP Expander: a property of the soul which increases IIPE (see [How To Train IIP](#how-to-train-iip)).
+- Body Relaxation Level (brl): affects IIP Expander training based on body relaxation (see [IIP Expander Training](#iip-expander-training)).
+- IIP Expansion (IIPE): a property of the soul which increases IIP. 208 kIIPE=1 IIP (see [IIP Expander Training](#iip-expander-training)).
+- Selective IIP Concentration (SIIPC): concentrating IIP to a body part(s) (see [IIP Expander Training](#iip-expander-training)).
+- Entire Body IIP (EBIIP): concentrating IIP to the entire body (see [IIP Expander Training](#iip-expander-training)).
+- Multiple SIIPC: SIIPC but across multiple areas (see [IIP Expander Training](#iip-expander-training)).
+- Inlife Contact Expansion (ICE): an additional way to increase IIPE by being in contact with the inlife (see [Inlife Contact Expansion](#inlife-contact-expansion-ice)).
+- Possession Power Index (PPI): the power a detached soul has over possessing a soulspace (see [Possession](#possession)).
+- SoulSpace Possession Counter Action System (SSPCAS): The system of the soulspace protecting itself from possession (see [Possession](#possession)).
+- External SSPCAS (E-SSPCAS): a copy of an organism's soulspace with details with its job of protecting the soulspace from invading souls (see [External SoulSpace Possession Counter Action System (E-SSPCAS)](#external-soulspace-possession-counter-action-system-e-sspcas)).
+- Internal SSPCAS (I-SSPCAS): the soulspace's inner working defense system against invading souls (see [Internal SoulSpace Possession Counter Action System (I-SSPCAS)](#internal-soulspace-possession-counter-action-system-i-sspcas)).
+- Possession Counter Action Cells (PCA Cells): I-SSPCAS's main defense. 1 mm orbs that work against the invading soul (see [Internal SoulSpace Possession Counter Action System (I-SSPCAS)](#internal-soulspace-possession-counter-action-system-i-sspcas)).
+- PPI Slash: a slash made by PPI meant to kill PCA cells (see [Possession Power Index (PPI)](#possession-power-index-ppi)).
+- PPI Shield: a shield made by PPI to protect the invading soul against PCA Cells (see [Possession Power Index (PPI)](#possession-power-index-ppi)).
+- Possession Activation Substance Organ (PAS Organ): An organ (typically the heart) which gives PAS (see [How To Gain PPI And Train It](Kandra.md#how-to-gain-ppi-and-train-it)).
+- Possession Activation Substance (PAS): A substance which gives PPI once it's processed by a PAS Node (see [How To Gain PPI And Train It](Kandra.md#how-to-gain-ppi-and-train-it))..
+- PAS Node: 3 cm pink spherical balls that process PAS i to PPI (see [How To Gain PPI And Train It](Kandra.md#how-to-gain-ppi-and-train-it)).
+- Unabsorbed PAS: PAS not absorbed by PAS (see [How To Gain PPI And Train It](Kandra.md#how-to-gain-ppi-and-train-it)).
+- Absorbed PAS: PAS absorbed by PAS (see [How To Gain PPI And Train It](Kandra.md#how-to-gain-ppi-and-train-it)).
+- Arkensis Substance (AS): An afterlife substance that behaves exotically (see [Arkensis Substance (AS)](Kandra.md#arkensis-substance-as)).
+- Arkensis Base: the base which different properties latch onto (see [Arkensis Substance (AS)](Kandra.md#arkensis-substance-as)).
+- Rismatre: the oldest religion in the afterlife. Developed in ancient afterlife Egypt (see [About Rismatre](Kandra.md#about-rismatre)).
+- Standard Calendar And Time System (SCATS): the old system of coordinating intergalactic time before Intergalactic Time Coordination Management System (ITCMS) in the afterlife (see [Calendar & Time](Kandra.md#calendar-time)).
+- Intergalactic Time Coordination Management System (ITCMS): The current system of coordinating intergalactic time (see [Calendar & Time](Kandra.md#calendar-time)).
+- Intergalactic Travel Organization (ITO): The organization that made ITCMS (see [Calendar & Time](Kandra.md#calendar-time)).
+- Appearance Exclusion Zone (AEZ): Areas where a soul cannot spawn when transitioned to the afterlife (see [Others (How Afterlife Society Works)](others-how-afterlife-society-works)).
+- Dark Glue: A force which keeps the EiS universe from changing its size (see [The EiS Universe](Kandra.md#the-eis-universe)).
+- Chargic Energy (CE): secondary power system of EiS (see [The EiS Universe](Kandra.md#the-eis-universe)).
+- Kandra Glitches: mistakes made by kandra (see [Kandra Can Make Mistakes](Kandra.md#kandra-can-make-mistakes)).
+- Anomalous Phenomena Research Organization (APRO): an organization made to study kandra glitches (see [Kandra Can Make Mistakes](Kandra.md#kandra-can-make-mistakes)).
+- Kandra Manipulation: manipulating kandra to make it do what one wants it to do (see [Kandra Manipulation](Kandra.md#kandra-manipulation)).
+- Stability: how stable/good one's connection is with a kandra force. Mainly used as a currency (see [Stability](Kandra.md#stability)).
+- Familiarity: how familiar one is with a kandra force. More familiar: more stability (see [Stability](Kandra.md#stability)).
+- Ansofilya: the content/code of a kandra factor (see [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)).
+- Ansofilya Logographic Script (ALS): The "writing system" used to write/create kandra factors (see [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)).
+- Ansof: a single character inside ALS (see [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)).
+- Root: ansofs that does something on its own and/or have affixes attached to it (see [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)).
+- Affixes: ansofs that are attached to roots to modify their function (see [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)).
+- Dependencies: values the root and affixes take. Positioned at the right end (see [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)).
+- Ansofate: a root with its affixes and dependencies (see [Creating A Kandra Factor](Kandra.md#creating-a-kandra-factor)).
+- Ansofilya Made Understandable (AMU): pseudo-programming language made to make ALS more readable (see [Ansofilya Made Understandable (AMU)](Kandra.md#ansofilya-made-understandable-amu)).
+- RealityeEditor: an IDE meant for AMU (see [Ansofilya Made Understandable (AMU)](Kandra.md#ansofilya-made-understandable-amu)).
+- AMUIndex: A list of most natural kandra factors and public artificial kandra factors (see [Ansofilya Made Understandable (AMU)](Kandra.md#ansofilya-made-understandable-amu)).
+- Universal Ansofs: ansofs accessible by all stabilities (see [Ansofilya Made Understandable (AMU)](Kandra.md#ansofilya-made-understandable-amu) and/or [List Of Universal Ansofs](Kandra.md#list-of-universal-ansofs)).
+- Makespace: visualization of ansofilya by stability (see [Makespace](Kandra.md#makespace)).
+- Public Kandra Factors: kandra factors that can be viewed/ran/edited/copied by anyone (see [Public And Private Factors](Kandra.md#public-and-private-factors)).
+- Private Kandra Factors: kandra factors that can be viewed/ran/edited/copied by only a certain group of people (see [Public And Private Factors](Kandra.md#public-and-private-factors)).
+- FactorIndex: a visitation made by stability to view, run, edit or copy kandra factors (see [FactorIndex](Kandra.md#factorindex)).
+- Amplification: amplifies a kandra factor's effect (see [Amplifying A Kandra Factor](Kandra.md#amplifying-a-kandra-factor)).
+- Edit-Run: the edited kandra factor will run without its edit being saved in the kandra factor (see [Editing A Kandra Factor](Kandra.md#editing-a-kandra-factor)).
+- Refinement: refines a kandra factor (see [Resolving Conflicting Kandra Factors](Kandra.md#resolving-conflicting-kandra-factors)).
+- Kandra Restriction: restricting a part of oneself for reducing cost of running a kandra factor, amplifying a kandra factor without stability or both (see [Kandra Restrictions](Kandra.md#kandra-restrictions)).
+- Bodily Restriction: restricting a body/mental function for reducing the cost of running a kandra factor or amplifying a kandra factor without stability or both (see [Kandra Restrictions](Kandra.md#kandra-restrictions)).
+- Factor Restriction: restricting one kandra factor for another kandra factor's run cost reduced or amplifying that kandra factor without stability or both (see [Kandra Restrictions](Kandra.md#kandra-restrictions)).
+- Stability Restriction: restricting stability with one kandra force for reducing the cost of running a kandra factor (in another kandra force) or amplifying a kandra factor without stability or both (see [Kandra Restrictions](Kandra.md#kandra-restrictions)).
+- Conditional Restriction: having to meet a condition to run the kandra factor or the kandra factor runs until a given condition for reducing the cost of running a kandra factor or amplifying a kandra factor without stability or both (see [Kandra Restrictions](Kandra.md#kandra-restrictions)).
+- Action Restriction: restricting an action one does for reducing the cost of running a kandra factor or amplifying a kandra factor without stability or both (see [Kandra Restrictions](Kandra.md#kandra-restrictions)).
+- Birth Kandra Restriction: a kandra factor with an embedded restriction given to someone at birth (see [Birth Kandra Restrictions](Kandra.md#birth-kandra-restrictions)).
+- Birth Kandra Restriction Factor: kandra factor made by kandra for a birth kandra restriction (see [Birth Kandra Restrictions](Kandra.md#birth-kandra-restrictions)).
+- Reality Barrier: a barrier around someone that will not let realities other than its own to pass (see [Reality Barrier](Kandra.md#reality-barrier)).
+- Techniques: a term for kandra factors in combat. More specifically: a technique is the usage of a kandra factor or multiple kandra factors in a specific way/order (see [Techniques](Kandra.md#techniques)).
+- Framework Techniques: techniques that give a structure/framework other techniques can use (see [Techniques](Kandra.md#techniques)).
+- Kandra Manipulation Combat Power Ranking System (KMCPRS): a ranking system that ranks kandra manipulators based on combat prowess with their techniques (see [Kandra Manipulation Combat Power Ranking System (KMCPRS)](Kandra.md#kandra-manipulation-combat-power-ranking-system-kmcprs)).
+- Outside Space: a lawless space that exists outside universes (see [Outside Space](Kandra.md#outside-space)).

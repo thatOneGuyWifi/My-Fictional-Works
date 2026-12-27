@@ -119,3 +119,11 @@
 ## [Techniques](Kandra.md#techniques)
 
 ### [List Of Framework Techniques](Kandra.md#list-of-framework-techniques)
+
+## [Kandra Manipulation Combat Power Ranking System (KMCPRS)](Kandra.md#kandra-manipulation-combat-power-ranking-system-kmcprs)
+
+# [More About Kandra](Kandra.md#more-about-kandra)
+
+# [Outside Space](Kandra.md#outside-space)
+
+# [Glossary](Kandra.md#glossary)
