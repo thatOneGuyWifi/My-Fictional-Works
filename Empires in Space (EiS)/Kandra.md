@@ -1222,7 +1222,9 @@ To write time in ITCMS Time, write it as:
 
 IT means "Intergalactic Time". It works similarly to military time but it is now 30 hours instead of 24.
 
-ITCMS is useful for intergalactic matters but for planetary matter: people use the local (planetary) calendar and time.
+ITCMS is useful for intergalactic matters but for planetary matters: people use the local (planetary) calendar and time.
+
+ITCMS was created in the year 2250 CE/AD.
 
 #### Others (How Afterlife Society Works)
 
