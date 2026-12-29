@@ -1933,7 +1933,7 @@ When an artificial factor with local effects is ran: an instance of that factor 
 
 If the user doesn't have enough stability to run the factor: the factor won't run. If there are errors inside the factor: the factor won't run.
 
-Stopping a factor is called releasing a factor.
+Stopping a factor is called releasing a factor. Users can release their running kandra factor anytime even if it's still running (MBE).
 
 The formula to calculate the total cost of running a factor is:
 
