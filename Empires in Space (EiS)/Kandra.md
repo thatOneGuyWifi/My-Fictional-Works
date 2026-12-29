@@ -2325,7 +2325,7 @@ B (Body function effects) is the sum of the products of each value and its paire
 
 $P=\frac{\sum_{i=1}^{n}(D_i\cdot S_i\cdot T_i)}{10}$
 
-P (Psychological effects) is the sum of the products of each domain, its severity, and its duration divided by 5. D (Domain is domain) is domain; S (Severity) means severity; T (duraTion) means how long the effect lasts for each domain, measured in minutes and n means how many domains are effected.
+P (Psychological effects) is the sum of the products of each domain, its severity, and its duration divided by 10. D (Domain is domain) is domain; S (Severity) means severity; T (duraTion) means how long the effect lasts for each domain, measured in minutes and n means how many domains are effected.
 
 *Aftereffects*: aftereffects measures all hazardous substance's/effect's lethality, destructive capacity and/or psychological effect of a technique after it has been released with their duration. It measures the sum of all hazardous substances/effects with their destruction capacity, lethality, psychological effect and duration. It uses a mixture of destruction capacity's formula, body function effects and psychological effects formulas with its own variation.
 
@@ -2341,7 +2341,7 @@ So the formula for aftereffects is
 
 $A=\frac{\sum_{i=1}^{n}(C_i+B_i+P_i)T_i}{10}$
 
-A (Aftereffects) is the sum of all hazardous substance's/effect's destruction capability, body function effects and psychological effects multiplied by its duration divided by 5. C is destruction capability, B is body function effect's severities, P is the psychological effect's severities, T is the hazardous substance's/effect's duration and n is the amount of hazardous substances/effects.
+A (Aftereffects) is the sum of all hazardous substance's/effect's destruction capability, body function effects and psychological effects multiplied by its duration divided by 10. C is destruction capability, B is body function effect's severities, P is the psychological effect's severities, T is the hazardous substance's/effect's duration and n is the amount of hazardous substances/effects.
 
 *Miscellaneous*: apart from the main 4. Miscellaneous measures factors (not referring to kandra factors) in a technique that does not fit into the 4 categories but still has noticeable effect in combat. Measurements can differ as this isn't one clean category.
 
